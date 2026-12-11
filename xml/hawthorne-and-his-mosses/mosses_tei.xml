@@ -2755,7 +2755,7 @@
                 <metamark change="#ms1" facs="#f000_z002" function="folio-number" n="1"
                     place="upper_right" rend="pencil">1</metamark><lb/>
                 <head><add type="compositorial" hand="#comp" rend="pencil">Lyman
-                    </add>
+                    </add><lb/>
                     Hawthor<del type="overwritten" hand="#HM">e</del><add type="overwritten" hand="#HM">ne</add> &amp; his Mosses,<lb/>
                     -- // -- <lb/>-- // --</head>
                 <head>By a Virginian spending July in Vermont.</head>
@@ -2943,7 +2943,7 @@
                     <quote rend="inexact" subtype="marked">dismissed me with but misty reminiscences, as if <lb /> I had been dreaming of
                     him</quote></p>
                 <p><metamark function="query">x</metamark> What a mild<!-- wild? --> moonlight of contemplative <lb /><metamark function="query">x</metamark> humor bathes that Old Manse<add hand="#HM" place="inline" change="#StBa" rend="no-caret">!--</add> the
-                    rich and <lb /><metamark function="query">x</metamark> rare distilment of a <gap rend="blank"/><add rend="gap-filling" hand="#ESM">spicy and slowly-oozing heart</add><add hand="#HM" place="inline" change="#StBa" rend="no-caret">.</add><lb /><metamark function="query">x</metamark> <add hand="#HM" change="#StBa" rend="overwritten">N</add><del rend="overwritten" hand="#HM">n</del>o
+                    rich and <lb /><metamark function="query">x</metamark> rare distilment of a <gap rend="blank"/><add place="inline" rend="gap-filling" hand="#ESM">spicy and slowly-oozing heart</add><add hand="#HM" place="inline" change="#StBa" rend="no-caret">.</add><lb /><metamark function="query">x</metamark> <add hand="#HM" change="#StBa" rend="overwritten">N</add><del rend="overwritten" hand="#HM">n</del>o
                     ro<retrace>lli</retrace>cking<gap rend="blank"/> <metamark change="#StC" facs="#f003_z015" function="caret"
                         place="inline" rend="caret">^</metamark><add change="#StC" facs="#f003_z016"
                         hand="#ESM" place="above" rend="caret">rudeness,</add> no gross fun fed on
