@@ -67,9 +67,6 @@ tei-actor {
 tei-add[place=above] {
   vertical-align: super;
 }
-tei-add[place=inline]:before {
-  content: "«";
-}
 tei-add[place=inline]:after {
   content: "»";
 }
