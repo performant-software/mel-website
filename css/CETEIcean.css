@@ -1,3 +1,6 @@
+/* Add TEI overrides inside this wrapper to outrank EditionCrafter's built-in styles. */
+:root :is(.editioncrafter, body) {
+
 /* language support */
 /* render Arabic, Persian, Ottoman, Hebrew  as rtl */
 [lang = "ar"],
@@ -1850,6 +1853,18 @@ tei-xr {
 /* z */
 tei-zone {
   /* Empty Rule Set */
+}
+
+}
+
+/* Language attributes can also be set on the page's root or body. */
+:is(html, body):is([lang="ar"], [lang="ota"], [lang="fa"], [lang="he"], [lang*="-Arab-AR"]) {
+  direction: rtl;
+  text-align: right;
+}
+:is(html, body):is([lang="en"], [lang="fr"], [lang="de"], [lang="it"], [lang*="ar-Latn-"], [lang*="ota-Latn-"]) {
+  direction: ltr;
+  text-align: left;
 }
 
 /* styles for html shell and html elements in TEI (e.g.,<a> and <img>) */
