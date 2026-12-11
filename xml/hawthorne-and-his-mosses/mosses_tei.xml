@@ -2956,9 +2956,9 @@
                     <pb facs="#f004" />
                     <metamark function="folio" n="5" place="top">5</metamark>
                 </p>
-                <p>so richly <del change="#StBa" facs="#f004_z000" hand="#ESM" rend="strikethrough">reliable
-                    relishable</del> relishable, that it <del change="#StBa" facs="#f004_z001"
-                        hand="#HM" rend="strikethrough">would</del> <add change="#StBa"
+                <p>so richly <del change="#StBa" facs="#f004_z000" hand="#ESM" rend="strikethrough"><del change="#StBa" facs="#f004_z000" hand="#ESM" rend="overwritten">reliable
+                    <add change="#StBa" facs="#f004_z000" hand="#ESM" rend="overwritten">relishable</add></del> relishab<retrace>le</retrace>, that it <del change="#StBa" facs="#f004_z001"
+                        hand="#HM" rend="overwritten">would</del> <add change="#StBa"
                         facs="#f004_z002" hand="#HM" place="above" rend="no-caret">were</add> <lb />
                     hardly <del change="metadata#StB" facs="#f004_z004" hand="#HM"
                         rend="double-strikethrough">be</del> inappropriate in an angel. <del
