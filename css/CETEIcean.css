@@ -1299,10 +1299,6 @@ tei-quotation {
   /* Empty Rule Set */
 }
 tei-quote {
-tei-font-style:italic;
-}
-/*
-tei-quote {
   quotes: "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d";
 }
 tei-quote:before {
