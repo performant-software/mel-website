@@ -36,7 +36,7 @@
             </sourceDesc>
         </fileDesc>
         <profileDesc>
-            <creation><!&#x2014; manuscript revisions and genetic stages &#x2014;>
+            <creation><!-- manuscript revisions and genetic stages -->
                 <listChange>
                     <change xml:id="StA">Stage A: Manuscript draft (not known to survive)
                     </change>
@@ -2747,7 +2747,7 @@
         </body>
     </text>
 
-    <text xml:id="transcription"> <!&#x2014; DIPLO text &#x2014;>
+    <text xml:id="transcription"> <!-- DIPLO text -->
         <body>
 
             <div type="leaf">
@@ -2763,9 +2763,9 @@
                 <p>A papered chamber in a fine<lb /> old farm-house &#x2014; a mile from any other
                     dwelling,<lb /> and dipped to the eaves in foliage &#x2014; surrounded by<lb />
                     mountains, old woods, and <retrace hand="#ESM">Indian</retrace> ponds, &#x2014; this, surely, is<lb /> the place to
-                    write of Hawthorne. <metamark function="compositorial">X</metamark><!&#x2014; double-check... new para mark? by ESM? &#x2014;> Some charm is in<lb /><metamark function="blank-filling">-</metamark> this northern air, for love and duty
+                    write of Hawthorne. <metamark function="compositorial">X</metamark><!-- double-check... new para mark? by ESM? --> Some charm is in<lb /><metamark function="blank-filling">-</metamark> this northern air, for love and duty
                     seem both <gap rend="blank" cert="medium"/><add hand="#ESM">impelling</add><lb /><metamark function="blank-filling">-</metamark> to the task. A man of a deep &amp; noble nature has
-                    seized<lb /><metamark function="blank-filling">-</metamark> me in this seclusion. His wild, w<del rend="overwritten" hand="#ESM">[x]</del><add rend="overwritten" hand="#ESM">i</add>tch voice <!&#x2014; add rev narrative about 'witch' &#x2014;>rings thro' me;<lb /> <metamark function="blank-filling">-</metamark>
+                    seized<lb /><metamark function="blank-filling">-</metamark> me in this seclusion. His wild, w<del rend="overwritten" hand="#ESM">[x]</del><add rend="overwritten" hand="#ESM">i</add>tch voice <!-- add rev narrative about 'witch' -->rings thro' me;<lb /> <metamark function="blank-filling">-</metamark>
                     or, in softer cadences, I seem to hear it in the songs of<lb />the hill-side
                     birds, that sing in the larch trees at my<lb /> window.</p>
                 <p>Would that all excellent books were foundlings,<lb /> without father or mother,
@@ -2854,7 +2854,7 @@
                     book-stores &#x2014; <lb /> heard of it often &#x2014; even had it rec<retrace>om</retrace>mended to me <lb />
                     by a tasteful friend, as a rare, quiet book, perhaps <lb /> too deserving of
                     popularity to be popular. But there are <lb /> so many books called "excellent",
-                    and so much</p> <!&#x2014; did HM add the comma after 'excellent'? NN says so, we are not so sure... &#x2014;>
+                    and so much</p> <!-- did HM add the comma after 'excellent'? NN says so, we are not so sure... -->
             </div>
 
             <div type="leaf" n="3">
@@ -2870,7 +2870,7 @@
                         facs="iiifmossesmanifest.json#f002_add-however" hand="#HM" place="above">
                     however,</add> that all this <lb /> while, the book, like wine, was only
                     improving in <lb /> flavor and body. At any rate, it so chanced <lb /> that this
-                    long procrastination eventuated in a happy <lb /><metamark>x</metamark> result.<gap rend="long-space"/><!&#x2014; double-check &#x2014;>   At breakfast the other
+                    long procrastination eventuated in a happy <lb /><metamark>x</metamark> result.<gap rend="long-space"/><!-- double-check -->   At breakfast the other
                     day, a mountain <lb /> <del change="#StA" hand="#ESM" rend="wipe-out">girl</del><add change="#StA" hand="#ESM">girl</add>, a cousin of mine, who for the last two weeks <lb />
                     has every morning helped me to strawberries and <lb /> raspberries<add change="#StC" hand="#HM" rend="no-caret" place="inline">,&#x2014;</add>which, <del rend="overwritten"
                         change="#StB" facs="iiifmossesmanifest.json#f002" hand="#ESM">the</del> <add rend="overwritten" hand="#ESM" place="inline" change="#StB">like</add>
@@ -2879,7 +2879,7 @@
                     roses and pearl<del hand="#ESM" change="#StA" rend="wipe-out">es</del><add hand="#ESM" change="#StA">s</add> in the fairy-tale, <lb /> seemed to fall into the saucer from
                     those strawberry- <lb /> beds her cheek<add hand="#HM" cert="low">,&#x2014;</add>this delightful creature, this
                     charming <lb /> Cherry says to me&#x2014; "I see you spend your mornings <lb /> in the
-                    hay-mow<add hand="#HM" resp="#NN" cert="low">;</add><!&#x2014; NN records this as an HM rev but we disagree &#x2014;> and yesterday I found there <add hand="#HM" place="inline" change="#StBa">'</add><del hand="#HM" rend="multistrike" change="#StBa">"</del>Dwight's <lb /> Travels in New England<add hand="#HM" place="inline" change="#StBa">'</add><del hand="#HM" rend="multistrike" change="#StBa">"</del><add cert="low" resp="#NN">.</add>
+                    hay-mow<add hand="#HM" resp="#NN" cert="low">;</add><!-- NN records this as an HM rev but we disagree --> and yesterday I found there <add hand="#HM" place="inline" change="#StBa">'</add><del hand="#HM" rend="multistrike" change="#StBa">"</del>Dwight's <lb /> Travels in New England<add hand="#HM" place="inline" change="#StBa">'</add><del hand="#HM" rend="multistrike" change="#StBa">"</del><add cert="low" resp="#NN">.</add>
                     Now I have something far <lb /> better than that,&#x2014; something more congeni<retrace>al</retrace> to
                     our <lb /> summer on these hills. Take these raspberries, and <lb /> then I will
                     give you some moss."<add change="#StBa" hand="#HM" place="inline">&#x2014;</add> "Moss"<add change="#StBa" hand="#HM" place="inline">!</add> said I.&#x2014; "Yes, <lb /> and you must take it to
@@ -2895,9 +2895,9 @@
                         facs="iiifmossesmanifest.json#f002_add-cousinCherry" hand="#HM"
                         place="above">cousin Cherry</add> <del change="#StB"
                         facs="iiifmossesmanifest.json#f002_delete-she" hand="#HM">she</del> "yes, it
-                    is that flowery <lb /> Hawth<retrace>orne</retrace>"<add change="#StBa" hand="#HM" place="inline">.&#x2014;</add> <metamark function="close-para">&#x2014;></metamark></p>
+                    is that flowery <lb /> Hawth<retrace>orne</retrace>"<add change="#StBa" hand="#HM" place="inline">.&#x2014;</add> <metamark function="close-para">--></metamark></p>
                 <p><add change="#StBa" hand="#HM" place="inline">&#x2014;</add>"Hawthorne and Mosses" said I "no more<add change="#StBa" hand="#HM" place="inline" cert="low">:</add> <lb />
-                    it is morning: it is July in the country: and I</p><!&#x2014; double-check b/c we cannot say who/if added the colons &#x2014;>
+                    it is morning: it is July in the country: and I</p><!-- double-check b/c we cannot say who/if added the colons -->
             </div>
 
             <div type="leaf">
@@ -2912,7 +2912,7 @@
                     hill-side breeze blowing over me <del change="#StB" facs="#f003_z004"
                         hand="#HM">from</del> <lb /> <add change="#StC" facs="#f003_z005"
                         hand="#HM" place="margin" rend="no-caret">thro'</add> the wide barn door,
-                    and soothed by the hum of the <lb /> bees in the meadows around, how <add rend="blank-filling" hand="#ESM" cert="medium">magically</add> <!&#x2014; this is weird... make a note, saying that it appears 'amply' was written before 'magically' &#x2014;> <lb /><metamark function="query">x</metamark> 
+                    and soothed by the hum of the <lb /> bees in the meadows around, how <add rend="blank-filling" hand="#ESM" cert="medium">magically</add> <!-- this is weird... make a note, saying that it appears 'amply' was written before 'magically' --> <lb /><metamark function="query">x</metamark> 
                     stole over me this <del change="#StBa" facs="#f003_z006" hand="#HM"
                         rend="overwritten">mossy</del><add change="#StBa" facs="#f003_z006"
                         hand="#HM" place="inline" rend="overwritten">Mossy</add> <del change="#StBa"
@@ -2926,7 +2926,7 @@
                         hand="#HM" rend="single-stroke">and</del> <metamark change="#StC"
                         facs="#f003_z010" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StC" facs="#f003_z009" hand="#HM" place="above" rend="caret">or</add>
-                    amusement, or instruction &#x2014; these could be <lb /> <!&#x2014; rev narrative note on series of quote marks &#x2014;>"picked up anywhere &#x2014; but it
+                    amusement, or instruction &#x2014; these could be <lb /> <!-- rev narrative note on series of quote marks -->"picked up anywhere &#x2014; but it
                     was for me to <lb /> "give them rest. Rest, in a life of trouble! What <lb />
                     "better could be done for <del change="#StC" facs="#f003_z011" hand="#HM"
                         rend="multistroke">those</del> weary and <lb />"world-worn spirits? what
@@ -2936,13 +2936,13 @@
                         place="inline" rend="caret">^</metamark><add change="#StC" facs="#f003_z013"
                         hand="#HM" place="above" rend="caret">half-</add>buried in the <lb /> new
                     clover <del change="#StC" facs="#f003_z014" hand="#HM">of the hay-mow</del>, I
-                    watched this Hawthorne's <lb /> <quote rend="inexact" subtype="unmarked">Assyrian dawn, and Paphian sunset and moon-<lb /><!&#x2014; render as 'moonrise' in reading text &#x2014;>
+                    watched this Hawthorne's <lb /> <quote rend="inexact" subtype="unmarked">Assyrian dawn, and Paphian sunset and moon-<lb /><!-- render as 'moonrise' in reading text -->
                     rise, from the summit of our Eastern Hill</quote>.</p>
                 <p>The soft ravishments of the man spun me round <lb /> about in a web of dreams,
                     and when the book was <lb /> closed, when the spell was over, this wizard <lb />
                     <quote rend="inexact" subtype="marked">dismissed me with but misty reminiscences, as if <lb /> I had been dreaming of
                     him</quote></p>
-                <p><metamark function="query">x</metamark> What a mild<!&#x2014; wild? &#x2014;> moonlight of contemplative <lb /><metamark function="query">x</metamark> humor bathes that Old Manse<add hand="#HM" place="inline" change="#StBa" rend="no-caret">!&#x2014;</add> the
+                <p><metamark function="query">x</metamark> What a mild<!-- wild? --> moonlight of contemplative <lb /><metamark function="query">x</metamark> humor bathes that Old Manse<add hand="#HM" place="inline" change="#StBa" rend="no-caret">!&#x2014;</add> the
                     rich and <lb /><metamark function="query">x</metamark> rare distilment of a <gap rend="blank"/><add place="inline" rend="gap-filling" hand="#ESM">spicy and slowly-oozing heart</add><add hand="#HM" place="inline" change="#StBa" rend="no-caret">.</add><lb /><metamark function="query">x</metamark> <add hand="#HM" change="#StBa" rend="overwritten">N</add><del rend="overwritten" hand="#HM">n</del>o
                     ro<retrace>lli</retrace>cking<gap rend="blank"/> <metamark change="#StC" facs="#f003_z015" function="caret"
                         place="inline" rend="caret">^</metamark><add change="#StC" facs="#f003_z016"
@@ -2987,11 +2987,11 @@
                         target="note_406c96d0c60f47e4b8396dea51c91e00"> and odd-fellows</ref><add
                         change="#StBa" facs="#f004_z010" hand="#HM" place="inline">
                         <ref target="note_406c96d0c60f47e4b8396dea51c91e00">.</ref>
-                    </add>"<!&#x2014; <note
+                    </add>"<!-- <note
                         type="editorial" xml:id="note_406c96d0c60f47e4b8396dea51c91e001">HM left a
                     marginal score in this passage on page 10 of his copy of Mosses from an Old
                     Manse. Even though HM corrected "humorous" to "humourists" he neglected to
-                    correct the fist word of the quotation, which should have been "they stretch..."</note>&#x2014;>And
+                    correct the fist word of the quotation, which should have been "they stretch..."</note>-->And
                     then, as surrounded <lb /> by these grotesque forms, and hushed in the <lb />
                     noon-day repose of this Hawthorne's <del change="#StBa" facs="#f004_z011"
                         hand="#HM" rend="strikethrough">spirit,</del> <metamark change="#StBa"
@@ -3789,7 +3789,7 @@
                 </p>
             </div>
 
-            <div type="leaf" n="14-2"> <!&#x2014; NN notes, “Leaf 14½ is a composite one in two segments.
+            <div type="leaf" n="14-2"> <!-- NN notes, “Leaf 14½ is a composite one in two segments.
                 The upper segment (10.4 by 19.5 cm), as just stated, is Duyckinck’s editorial patch
                 that replaced Melville’s revision patch (now Leaf 14). It was irregularly scissored
                 and torn from a different paper stock and fastened to the lower segment by dabs of
@@ -3798,7 +3798,7 @@
                 as just stated, it was EM Leaf 14, the top of which Melville replaced. At its top
                 Duyckinck added in ink his page number “14½” and his doubly underlined heading
                 “Hawthorne and His Mosses / By a Virginian Spending July in Vermont / (Concluded
-                from the last number.)”.” (NN PT, 658)&#x2014;>
+                from the last number.)”.” (NN PT, 658)-->
                 <pb facs="#f014" />
                 <metamark change="#StD" facs="#f014_z055" function="folio" n="14-2"
                     place="top right margin">14 1/2</metamark>
