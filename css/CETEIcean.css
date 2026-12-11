@@ -70,6 +70,12 @@ tei-add[place=above] {
 tei-add[place=below] {
   vertical-align: sub;
 }
+tei-add[place=inline]:before {
+  content: none
+}
+tei-add[place=inline]:after {
+  content: none
+}
 tei-addName {
   /* Empty Rule Set */
 }
