@@ -923,12 +923,12 @@ tei-listApp {
 }
 
 /* sourceDesc lists */
-tei-listBibl {
+/*tei-listBibl {
   display:block;
   list-style-type: none;
   margin-left: .5 em;
   margin-top: .5em;
-}
+}*/
 tei-listBibl > tei-head {
   font-size: 120%;
   font-weight: bold;
@@ -1313,7 +1313,6 @@ tei-quote[next]:after {
 tei-quote[prev]:before {
   content: "" !important;
 }
-tei-*/
 /* r */
 tei-app tei-rdg {
   /*perhaps choice */
