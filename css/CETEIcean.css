@@ -1318,6 +1318,11 @@ tei-app tei-rdg {
   /*perhaps choice */
   content: "" !important;
 }
+
+tei-metamark[rend="caret"] {
+  vertical-align: sub;
+}
+
 tei-rdgGrp {
   /* Empty Rule Set */
 }
