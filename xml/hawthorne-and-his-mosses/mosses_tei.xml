@@ -2756,7 +2756,7 @@
                     place="upper_right" rend="pencil">1</metamark><lb/>
                 <head><add type="compositorial" hand="#comp" rend="pencil">Lyman
                     </add><lb/>
-                    Hawthor<del type="overwritten" hand="#HM">e</del><add type="overwritten" hand="#HM">ne</add> &amp; his Mosses,<lb/>
+                    Hawthor<del type="overwritten" hand="#HM">e</del><add type="overwritten" hand="#HM" place="inline">ne</add> &amp; his Mosses,<lb/>
                     &#x2014; // &#x2014;</head>
                 <head>By a Virginian spending July in Vermont.</head>
                 <p>&#x2014; // &#x2014;</p>
