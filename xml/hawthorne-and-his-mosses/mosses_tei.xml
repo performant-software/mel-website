@@ -2957,7 +2957,7 @@
                     <metamark function="folio" n="5" place="top">5</metamark>
                 </p>
                 <p>so richly <del change="#StBa" facs="#f004_z000" hand="#ESM" rend="strikethrough"><del change="#StBa" facs="#f004_z000" hand="#ESM" rend="overwritten">reliable
-                    <add change="#StBa" facs="#f004_z000" hand="#ESM" rend="overwritten">relishable</add></del> relishab<retrace>le</retrace>, that it <del change="#StBa" facs="#f004_z001"
+                    <add change="#StBa" facs="#f004_z000" hand="#ESM" rend="overwritten">relishable</add></del></del> relishab<retrace>le</retrace>, that it <del change="#StBa" facs="#f004_z001"
                         hand="#HM" rend="overwritten">would</del> <add change="#StBa"
                         facs="#f004_z002" hand="#HM" place="above" rend="no-caret">were</add> <lb />
                     hardly <del change="metadata#StB" facs="#f004_z004" hand="#HM"
@@ -2971,7 +2971,7 @@
                         rend="overwritten">Old</add> Manse seems the visible type of the <lb /> fine
                     mind that has described <del change="#StBa" facs="#f004_z007" hand="#HM"
                         rend="double-strikethrough">of</del> it. Those <lb /> twisted, and contorted
-                    old trees, "that stretch out <lb />
+                    old trees, <quote rend="inexact" subtype="marked">that stretch out <lb />
                     their crooked branches, and take such hold of the <lb /> imagination, that we
                     remember them as humor-<metamark change="#StBa" facs="#f004_z009"
                             function="caret" place="inline" rend="guideline">^</metamark><add
@@ -2984,7 +2984,7 @@
                         ous
                     </del> and odd-fellows<add
                         change="#StBa" facs="#f004_z010" hand="#HM" place="inline">.
-                    </add>"<!-- <note
+                    </add></quote><!-- <note
                         type="editorial" xml:id="note_406c96d0c60f47e4b8396dea51c91e001">HM left a
                     marginal score in this passage on page 10 of his copy of Mosses from an Old
                     Manse. Even though HM corrected "humorous" to "humourists" he neglected to
@@ -2993,18 +2993,18 @@
                     noon-day repose of this Hawthornes' <del change="#StBa" facs="#f004_z011"
                         hand="#HM" rend="strikethrough">spirit,</del> <metamark change="#StBa"
                         facs="#f004_z012" function="caret" place="inline" rend="guideline">^</metamark><add
-                        change="#StBa" facs="#f004_z013" hand="#HM" place="above" rend="caret">spell</add>,
+                        change="#StBa" facs="#f004_z013" hand="#HM" place="above" rend="caret">spell,</add>
                     how <metamark change="#StBa" facs="#f004_z014" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f004_z015"
                         hand="#HM" place="above" rend="caret">aptly</add> <lb /> <del change="#StBa"
                         facs="#f004_z016" hand="#HM" rend="strikethrough">aptly</del> might the
-                    still fall of his ruddy thoughts <lb /> into your soul be symbolized by "the
+                    still fall of his ruddy thoughts <lb /> into your soul be symbolized by <quote>the
                     thump of <lb /> a great apple, in the <del change="#StB" facs="#f004_z017"
                         hand="#HM" rend="strikethrough">silent</del> <metamark change="#StBa"
                         facs="#f004_z018" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StBa" facs="#f004_z019" hand="#HM" place="above" rend="caret">
                     stillest</add> afternoon, falling <lb /> without a breath of wind, from the mere <lb />
-                    necessity of perfect ripeness"<add change="#StBa" facs="#f004_z020" hand="#HM"
+                        necessity of perfect ripeness</quote><add change="#StBa" facs="#f004_z020" hand="#HM"
                         place="inline" rend="no-caret">!</add> For no less ripe <lb /> than ruddy
                     are the apples of <metamark change="#StBa" facs="#f004_z021" function="caret"
                         place="inline" rend="caret">^</metamark><add change="#StBa"
@@ -3013,8 +3013,8 @@
                         facs="#f004_z023" hand="#HM" rend="crossout">&#x2014;</del><metamark
                         change="#StBa" facs="#f004_z024" function="new-paragraph" place="inline"
                         rend="bracket">[</metamark>"Buds and Bird-voices"&#x2014; <lb /> What a delicious
-                    thing is that!<note xml:id="note_206e1e44058d4527bf81d600b35bd0891">HM may have
-                    added these dashes?</note><ref target="note_206e1e44058d4527bf81d600b35bd0891">&#x2014;</ref>"Will
+                    thing is that!<!--  HM may have
+                    added these dashes?-->&#x2014;"Will
                     the world <lb /> ever be so decayed, that Spring may not renew <lb /> its
                     greenness<add change="#StBa" facs="#f004_z025" hand="#HM" place="inline"
                         rend="no-caret">?</add>"<add change="#StBa" facs="#f004_z026" hand="#HM"
