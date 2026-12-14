@@ -3012,7 +3012,7 @@
                     and fancies in <lb /> this sweet Man of Mosses. <del change="#StBa"
                         facs="#f004_z023" hand="#HM" rend="crossout">&#x2014;</del><metamark
                         change="#StBa" facs="#f004_z024" function="new-paragraph" place="inline"
-                        rend="bracket">[</metamark>"Buds and Bird-voices"&#x2014; <lb /> What a delicious
+                        rend="bracket">[</metamark>"Buds and Bird-Voices"&#x2014; <lb /> What a delicious
                     thing is that!<!--  HM may have
                     added these dashes?-->&#x2014;"Will
                     the world <lb /> ever be so decayed, that Spring may not renew <lb /> its
@@ -3023,10 +3023,10 @@
                     Was ever <lb /> the hearth so glorified into an altar before? <lb /> The mere
                     title of that piece is better than any <lb /> common work in fifty folio
                     volumes. How <lb /> <del change="#StBa" facs="#f004_z029" hand="#HM"
-                        rend="strikethrough">excellent</del> <metamark change="#StBa"
+                        rend="strikethrough">excellent,</del> <metamark change="#StBa"
                         facs="#f004_z028" function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f004_z030" hand="#HM" place="above" rend="caret">
-                    exquisite</add> is this:&#x2014; "Nor did it lessen the charm <lb /> "of his soft,
+                    exquisite</add><!-- textual note needed? --> is this:&#x2014; "Nor did it lessen the charm <lb /> "of his soft,
                     familiar courtesy and helpfulness, <lb /> that the mighty spirit, were
                     opportunity offered <lb /> him, would run riot through the peaceful <lb />
                     house, wrap its inmates in his terrible embrace, <lb />and leave nothing of them
