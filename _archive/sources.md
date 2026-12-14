@@ -1408,3 +1408,74 @@ a.                                  |  Account of a Polar Expedition to Rescue S
 774                                 |  The Young Man's Own Book: A Manual of Politeness, Intellectual Improvement and Moral Deportment, Calculated to Form the Character on a Solid Basis and to Insure Bespectability and Success in Life (1832).                                                                                                                                                                                                                                                                                        |  T: 178, 455
 *775.                               |  Zschokke, Heinrich, The Bravo of Venice, trans. M. G. Lewis, in Vathek: An Arabian Tale .. . With Notes, Critical and Expository. The Castle of Otranto. By Horace Walpole. The Bravo of Venice [by Heinrich Zschokke] Translated by M. G. Lewis (London: Bentley, 1849), Standard Novels, no. 41. [*Sealts #54]                                                                                                                                                                                   |  Unspec: 303
 -                                   |  Sources 775                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+{: #sources}
+
+<!-- Sources filter: search box + Melville-work menu. Edit LABELS to name the codes. -->
+<script>
+(function () {
+  var table = document.getElementById('sources');
+  if (!table) return;
+
+  // Names shown in the menu; any code not listed here appears as the bare code.
+  var LABELS = {
+    T: 'Typee', O: 'Omoo', M: 'Mardi', R: 'Redburn', WJ: 'White-Jacket',
+    MD: 'Moby-Dick', P: 'Pierre', IP: 'Israel Potter', CM: 'The Confidence-Man',
+    BP: 'Battle-Pieces', C: 'Clarel', JM: 'John Marr', TIM: 'Timoleon',
+    WW: 'Weeds and Wildings', BB: 'Billy Budd', Unspec: 'Unspecified'
+  };
+
+  // Build the controls above the table.
+  var box = document.createElement('div');
+  box.className = 'source-filters';
+  box.innerHTML =
+    '<input id="src-q" type="search" placeholder="Search author, title or code…" aria-label="Search sources"> ' +
+    '<select id="src-code" aria-label="Filter by Melville work"><option value="">All Melville works</option></select> ' +
+    '<span id="src-count" aria-live="polite"></span>';
+  table.parentNode.insertBefore(box, table);
+
+  var q = document.getElementById('src-q');
+  var sel = document.getElementById('src-code');
+  var count = document.getElementById('src-count');
+  var rows = Array.prototype.slice.call(table.querySelectorAll('tbody tr'));
+  var CODE = /\b([A-Z][A-Z0-9]{0,3}|Unspec)\s*:/g;
+  var tally = {};
+
+  // Read each row's codes once, and count them for the menu.
+  rows.forEach(function (tr) {
+    var cell = tr.cells[2] ? tr.cells[2].textContent : '';
+    var codes = [], m;
+    CODE.lastIndex = 0;
+    while ((m = CODE.exec(cell))) {
+      if (codes.indexOf(m[1]) === -1) codes.push(m[1]);
+    }
+    codes.forEach(function (c) { tally[c] = (tally[c] || 0) + 1; });
+    tr.setAttribute('data-codes', ' ' + codes.join(' ') + ' ');
+    tr.setAttribute('data-text', tr.textContent.toLowerCase());
+  });
+
+  // Menu: most-cited works first.
+  Object.keys(tally).sort(function (a, b) { return tally[b] - tally[a]; }).forEach(function (c) {
+    var o = document.createElement('option');
+    o.value = c;
+    o.textContent = (LABELS[c] ? LABELS[c] + ' (' + c + ')' : c) + ' — ' + tally[c];
+    sel.appendChild(o);
+  });
+
+  function apply() {
+    var term = q.value.trim().toLowerCase();
+    var code = sel.value;
+    var shown = 0;
+    rows.forEach(function (tr) {
+      var ok = (!term || tr.getAttribute('data-text').indexOf(term) !== -1) &&
+               (!code || tr.getAttribute('data-codes').indexOf(' ' + code + ' ') !== -1);
+      tr.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    count.textContent = 'Showing ' + shown + ' of ' + rows.length;
+  }
+
+  q.addEventListener('input', apply);
+  sel.addEventListener('change', apply);
+  apply();
+})();
+</script>
