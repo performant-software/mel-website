@@ -67,15 +67,14 @@ tei-actor {
 }
 /* add */
 /* Could add other [place=] variations */
-tei-add[place=above] {
+tei-add[place="above"] {
   vertical-align: super;
 }
-tei-add[place=below] {
+tei-add[place="below"] {
   vertical-align: sub;
 }
-tei-add[place=inline]:before {
+tei-add[place="inline"]:before {
   content: none;
-  display: block;
 }
 tei-add[place=inline]:after {
   content: none;
@@ -1855,8 +1854,6 @@ tei-xr {
 /* z */
 tei-zone {
   /* Empty Rule Set */
-}
-
 }
 
 /* Language attributes can also be set on the page's root or body. */
