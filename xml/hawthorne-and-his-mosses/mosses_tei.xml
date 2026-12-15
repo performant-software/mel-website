@@ -3081,7 +3081,7 @@
                         rend="no-caret">.</add> <add change="#StBa" facs="#f005_z016" hand="#HM"
                         place="inline" rend="mended">Still</add> <del change="#StBa"
                         facs="#f005_z016" hand="#HM" rend="mended">still</del> <del change="#StBa"
-                        facs="#f005_z017" hand="#HM" rend="multi-stroke">more?</del> more. Such <metamark
+                        facs="#f005_z017" hand="#ESM" rend="multi-stroke">more</del> more. Such <metamark
                         change="#StBa" facs="#f005_z018" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StBa" facs="#f005_z019" hand="#HM"
                         place="above" rend="caret">touches</add> <del change="#StBa"
