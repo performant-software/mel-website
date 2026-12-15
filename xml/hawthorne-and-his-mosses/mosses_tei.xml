@@ -3051,17 +3051,17 @@
                         change="#StBa" facs="#f005_z001" hand="#HM" place="inline" rend="no-caret">;</add>
                     He was kindly to the race of man."</p>
                 <p>But he has still other apples, <del change="#StBa" facs="#f005_z003"
-                        hand="metadata#HM">all</del> not <lb /> quite so ruddy, though full as
-                    ripe;&#x2014;apples, that <lb /> have been left to wither on the tree, after the <lb />
+                        hand="HM">all</del> not <lb /> quite so ruddy, though full as
+                    ripe<add change="#StBa"
+                        facs="#f005_z005" hand="#HM" place="inline">;&#x2014;</add>apples, that <lb /> have been left to wither on the tree, after the <lb />
                     pleasant autumn gathering is past. The <del change="#StBa" facs="#f005_z004"
-                        hand="metadata#HM">Sketch</del> <lb /> sketch of "<del change="#StBa"
+                        hand="#ESM">Sketch</del> <lb /> sketch of "<del change="#StBa"
                         facs="#f005_z005" hand="#ESM" rend="mended">the</del><add change="#StBa"
                         facs="#f005_z005" hand="#ESM" place="inline" rend="mended">The</add> Old
                     Apple Dealer is conceived in <lb /> the subtlest spirit of sadness; he whose
-                    "subdued <lb /> and nerveless boyhood prefigured his abortive <lb /> prime,
-                    which, likewise, contained within itself <lb /> the prophecy and image of <add
-                        change="#StBa" facs="#f005_z006" hand="#ESM" place="inline" rend="no-caret">
-                    his</add> lean and torpid <lb /> age" Such <metamark change="#StBa"
+                    <quote>subdued <lb /> and nerveless boyhood prefigured his abortive <lb /> prime,
+                    which, likewise, contained within itself <lb /> the prophecy and image of <retrace>
+                        his</retrace> lean and torpid <lb /><metamark function="query">x</metamark> age</quote> Such <metamark change="#StBa"
                         facs="#f005_z007" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StBa" facs="#f005_z008" hand="#ESM" place="above" rend="caret">
                     touches</add> <del change="#StBa" facs="#f005_z009" hand="#ESM"
