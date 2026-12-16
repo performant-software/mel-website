@@ -3026,11 +3026,11 @@
                         rend="strikethrough">excellent,</del> <metamark change="#StBa"
                         facs="#f004_z028" function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f004_z030" hand="#HM" place="above" rend="caret">
-                    exquisite</add><!-- textual note needed? --> is this:&#x2014; "Nor did it lessen the charm <lb /> "of his soft,
+                    exquisite</add><!-- textual note needed? --> is this:&#x2014; "Nor did it lessen the charm <lb /> <quote>of his soft,
                     familiar courtesy and helpfulness, <lb /> that the mighty spirit, were
                     opportunity offered <lb /> him, would run riot through the peaceful <lb />
                     house, wrap its inmates in his terrible embrace, <lb />and leave nothing of them
-                    save their whitened</p>
+                        save their whitened</quote></p>
             </div>
 
             <div type="leaf">
@@ -3038,7 +3038,7 @@
                     <pb facs="#f005" />
                     <metamark facs="#f005_z000" function="folio" n="6" place="top" rend="pencil">6</metamark>
                 </p>
-                <p>bones. This possibility of mad destruction only <lb /> made his domestic kindness
+                <p><quote>bones. This possibility of mad destruction only <lb /> made his domestic kindness
                     the more beautiful <lb /> and touching. It was so sweet of him, being <lb />
                     endowed with such power, to dwell, day after <lb /> day, and one long, lonesome
                     night after <lb /> another, on the dusky hearth, only now &amp; then <lb />
@@ -3049,7 +3049,7 @@
                     pretty certain to do more, but his warm heart <lb /> atoned for all<del
                         change="#StBa" facs="#f005_z001" hand="#HM" rend="mended">.</del><add
                         change="#StBa" facs="#f005_z001" hand="#HM" place="inline" rend="no-caret">;</add>
-                    He was kindly to the race of man."</p>
+                    He was kindly to the race of man.</quote></p>
                 <p>But he has still other apples, <del change="#StBa" facs="#f005_z003"
                         hand="HM">all</del> not <lb /> quite so ruddy, though full as
                     ripe<add change="#StBa"
@@ -3085,14 +3085,14 @@
                         change="#StBa" facs="#f005_z018" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StBa" facs="#f005_z019" hand="#HM"
                         place="above" rend="caret">touches</add> <del change="#StBa"
-                        facs="#f005_z020" hand="#ESM" rend="caret">words</del> as these, <lb /> &#x2014;
+                        facs="#f005_z020" hand="#ESM" rend="caret">words</del> as these, <lb /> <add change="#StBa" hand="#HM" place="inline">&#x2014;</add>
                     and many, very many <metamark change="#StBa" facs="#f005_z021" function="caret"
                         place="inline" rend="guideline">^</metamark><add change="#StBa"
                         facs="#f005_z022" hand="#HM" place="above" rend="caret">similar ones,</add> <del
                         change="#StBa" facs="#f005_z023" hand="#HM" rend="strikethrough">more</del>,
                     all through his <lb /> chapters<metamark change="#StBa" facs="#f005_z024"
                         function="caret" place="inline" rend="caret">^</metamark><add change="#StBa"
-                        facs="#f005_z025" hand="#HM" place="above" rend="caret">&#x2014;</add>furnish
+                        facs="#f005_z025" hand="#HM" place="above" rend="caret">&#x2014;</add> furnish
                     clews, whereby we enter a</p>
             </div>
 
@@ -3257,10 +3257,10 @@
                         <del change="#StBa" facs="#f007_z024" hand="#HM" rend="strikethrough">There</del>
                     </restore> <del
                         change="#StBa" facs="#f007_z025" hand="#HM" rend="strikethrough">There</del>
-                    are <lb /> other sketches, still more charged with <lb /> ponderous import.<note>It
+                    are <lb /> other sketches, still more charged with <lb /> ponderous import.<!-- It
                     appears that HM initially had a comma, followed by an em-dash, before "The
                     Christmas Banquet," and then rubbed out the dash and comma to render a full stop
-                    before adding the bracket to indicate a new paragraph.</note> <metamark
+                    before adding the bracket to indicate a new paragraph. --> <metamark
                         change="#StBa" facs="#f007_z026" function="new-para" place="inline"
                         rend="bracket">[</metamark>"The Christmas Banquet"<add change="#StBa"
                         facs="#f007_z027" hand="#HM" place="inline" rend="overwritten">
