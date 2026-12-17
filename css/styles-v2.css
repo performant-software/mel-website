@@ -218,12 +218,17 @@ h4 {
   display: inline-block;
 }
 
-.search-query,
-.navbar-form .form-control,
-.navbar-form input[type="search"],
-.navbar-form input[type="text"] {
-  background-color: #fff; /* or #000 if you want a black search box */
-  color: #000;            /* or #fff if using a black background */
+.nav > li h4 {
+  background-color: #000;
+  color: #fff;
+  margin: 0;
+  padding: 8px 10px;
+}
+
+.search-query {
+  background-color: #fff; /* white input box so it's easy to type in */
+  color: #000;            /* black text when typing */
+  border: 1px solid #ccc;
 }
 
 .pad-top-20 {
