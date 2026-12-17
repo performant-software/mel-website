@@ -217,24 +217,29 @@ h4 {
   text-align: center;
   display: inline-block;
 }
-.nav > li h4 {
-  background-color: #000;
-  color: #fff;
+.nav > li form {
   margin: 0;
-  padding: 8px 10px;
-  font-size: inherit;
-  font-weight: inherit;
-  letter-spacing: normal;
+  padding: 15px 15px; /* matches Bootstrap's default nav link padding */
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 20px;  /* matches Bootstrap's default nav link line-height */
 }
 
-.nav > li h4 label {
+.nav > li form label {
+  color: #fff;
   font-weight: inherit;
   margin: 0;
+  text-transform: uppercase;
 }
+
 .search-query {
-  background-color: #fff; /* white input box so it's easy to type in */
-  color: #000;            /* black text when typing */
+  background-color: #fff;
+  color: #000;
   border: 1px solid #ccc;
+  height: 24px;
+  padding: 2px 6px;
+  font-size: 0.9em;
 }
 
 .pad-top-20 {
