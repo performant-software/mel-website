@@ -3130,7 +3130,7 @@
                         facs="#f006_z014" hand="#HM" place="inline" rend="overwritten">,</add> <add
                         change="#StBa" facs="#f006_z015" hand="#HM" place="inline" rend="no-caret">which
                     tho' bathing a whole country <lb /> in one softness, still reveals the
-                    distinctive <del change="#StBa" hand="#HM" rend="strikethrough">features &amp;</del>
+                            distinctive <del change="#StBa" hand="#HM" rend="strikethrough">feature<del change="#StBa" hand="#HM" rend="crossout">s</del> &amp;</del>
                     hue<del change="#StBa" hand="#HM" rend="crossout">s</del> of <metamark
                             change="#StBa" function="caret" place="inline" rend="caret">^</metamark></add><add
                         change="#StBa" hand="#HM" place="above" rend="caret">every</add><add
