@@ -3120,12 +3120,12 @@
                     depict it in <lb />others. All over <metamark change="#StBa" facs="#f006_z010"
                         function="caret" place="inline" rend="caret">^</metamark><add change="#StBa"
                         facs="#f006_z011" hand="#HM" place="above" rend="caret">him,</add>
-                    Hawthorne's melancholy rests <lb /><metamark change="#StBa" facs="#f006_z012"
+                    Hawthorne's melancholy rests <lb /><del change="#StBa" facs="#f006_z013" hand="#HM" rend="strikethrough"><metamark change="#StBa" facs="#f006_z012"
                         function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f006_z013" hand="#HM" place="above" rend="caret">
-                        <del change="#StBa" facs="#f006_z013" hand="#HM" rend="strikethrough">upon
-                    him</del>
-                    </add> like an Indian Summer<del change="#StBa"
+                        upon
+                    him</add></del>
+                     like an Indian Summer<del change="#StBa"
                         facs="#f006_z014" hand="#HM" rend="overwritten">.</del><add change="#StBa"
                         facs="#f006_z014" hand="#HM" place="inline" rend="overwritten">,</add> <add
                         change="#StBa" facs="#f006_z015" hand="#HM" place="inline" rend="no-caret">which
