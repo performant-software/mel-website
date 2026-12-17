@@ -3150,7 +3150,7 @@
                         rend="caret">^</metamark><add change="#StBa" facs="#f006_z020" hand="#HM"
                         place="above" rend="caret">deemed</add> <del change="#StBa" facs="#f006_z021"
                         hand="#HM" rend="strikethrough">recognized as</del> a pleasant <lb />
-                    writer, with a pleasant style, &#x2014; a sequestered, <lb /> harmless man, from whom
+                    writer, with a pleasant style<add hand="#HM" change="#StBa" place="inline">,&#x2014;</add> a sequestered, <lb /> harmless man, from whom
                     any deep and <lb /> weighty thing would <metamark change="#StBa"
                         facs="#f006_z024" function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f006_z023" hand="#HM" place="above" rend="caret">hardly
