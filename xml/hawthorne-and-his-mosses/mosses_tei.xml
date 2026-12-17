@@ -3109,10 +3109,10 @@
                     they originated. And we see, that <lb /> suffering<add change="#StBa"
                         facs="#f006_z004" hand="#HM" place="inline" rend="no-caret">,</add> <del
                         change="#StBa" facs="#f006_z005" hand="#HM" rend="strikethrough">at,</del>
-                    some time or other <metamark change="#StBa" facs="#f006_z006" function="caret"
-                        place="below" rend="guideline">^</metamark><add change="#StBa"
+                    some time or other <add change="#StBa"
                         facs="#f006_z007" hand="#HM" place="above" rend="caret">&amp; in some shape
-                    or other, &#x2014; <del change="#StBa" facs="#f006_z008" hand="#HM" rend="caret">
+                        or other, &#x2014; <del change="#StBa" facs="#f006_z008" hand="#HM" rend="caret"><metamark change="#StBa" facs="#f006_z006" function="caret"
+                            place="below" rend="guideline">^</metamark>
                     endured</del></add> <del change="#StBa" facs="#f006_z009" hand="metadata#HM"
                         rend="strikethrough"><metamark change="#StBa" facs="#f006_z006" function="caret"
                             place="below" rend="guideline">^</metamark>in himself</del><lb />this only can enable any man to
