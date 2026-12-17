@@ -217,14 +217,20 @@ h4 {
   text-align: center;
   display: inline-block;
 }
-
 .nav > li h4 {
   background-color: #000;
   color: #fff;
   margin: 0;
   padding: 8px 10px;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: normal;
 }
 
+.nav > li h4 label {
+  font-weight: inherit;
+  margin: 0;
+}
 .search-query {
   background-color: #fff; /* white input box so it's easy to type in */
   color: #000;            /* black text when typing */
