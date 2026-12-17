@@ -231,22 +231,20 @@ a.btn {
   white-space: normal;
 }
 /* Unify all three card headers to deep charcoal ink with antique brass accents */
-.btn-warning,
-.btn-success,
-.btn-primary,
-.btn-info {
-  background-color: #1e1d1b !important;
-  border-color: #c9a25e !important;
-  color: #f4f0e8 !important;
+.btn-primary {
+  background-color: #1e1d1b;
+  border-color: #c9a25e;
+  color: #f4f0e8;
 }
 
-.btn-warning:hover,
-.btn-success:hover,
 .btn-primary:hover,
-.btn-info:hover {
-  background-color: #2e2c28 !important;
-  border-color: #c9a25e !important;
-  color: #c9a25e !important;
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary.active,
+.open > .dropdown-toggle.btn-primary {
+  background-color: #2e2c28;
+  border-color: #c9a25e;
+  color: #c9a25e;
 }
 
 /* Tables */
