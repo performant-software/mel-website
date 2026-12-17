@@ -3136,8 +3136,8 @@
                         change="#StBa" hand="#HM" place="above" rend="caret">every</add> <add
                         change="#StBa" facs="#f006_z015" hand="#HM" place="inline" rend="no-caret"><del
                             change="metadata#StB" facs="iiifmossesmanifest.json#f006_delete-each"
-                            hand="metadata#HM">each</del> towering hill</add>, <del change="#StBa"
-                        facs="#f006_z017" hand="#HM" rend="overwritten">or</del> <metamark
+                            hand="metadata#HM">each</del> towering hill, <del change="#StBa"
+                                facs="#f006_z017" hand="#HM" rend="overwritten">or</del></add> <metamark
                         change="#StBa" facs="#f006_z016" function="caret" place="inline"
                         rend="arrow">^</metamark><add change="#StBa" facs="#f006_z017"
                         hand="#HM" place="margin" rend="bubble">&amp; each </add><add change="#StBa"
