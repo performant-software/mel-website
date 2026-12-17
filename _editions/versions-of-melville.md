@@ -24,7 +24,7 @@ considerable challenge, editorially and digitally.
 
 MEL's editorial project—funded by NEH, first developed at Hofstra
 University and its Digital Research Center (DRC), and since 2020 sustained by the
-University of Chicago's CEDAR initiative—began by designing "model
+Melville Society and University of Chicago's CEDAR initiative—began by designing "model
 editions" of three exemplary Melville works: *Moby-Dick*,
 *Battle-Pieces*, and *Billy Budd*. By resolving the different editorial
 and digital problems that each work poses, these models serve as
