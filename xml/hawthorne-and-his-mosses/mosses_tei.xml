@@ -3158,10 +3158,9 @@
                         rend="strikethrough">be</del> <del change="#StBa" facs="#f006_z025"
                             hand="#HM" rend="strikethrough"><metamark change="#StBa"
                             facs="#f006_z024" function="caret" place="inline" rend="guideline">^</metamark><add
-                                change="#StBa" facs="#f006_z023" hand="#HM" place="above" rend="caret">all but</add></del> <del change="#StBa"
-                        facs="#f006_z027" hand="#HM" rend="strikethrough">entirely unlooked for.</del> <metamark>
-                    ^</metamark><add change="#StBa" facs="#f006_z026" hand="#HM" place="above"
-                        rend="caret">a man who means no meanings.</add> <lb /> But there is no man,
+                                change="#StBa" facs="#f006_z023" hand="#HM" place="above" rend="caret">all but</add></del> <add change="#StBa" facs="#f006_z026" hand="#HM" place="above"
+                                    rend="caret">a man who means no meanings.</add> <del change="#StBa"
+                        facs="#f006_z027" hand="#HM" rend="strikethrough">entirely unlooked for.</del> <lb /> But there is no man,
                     in <metamark change="#StBa" facs="#f006_z028" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StBa" facs="#f006_z029" hand="#ESM"
                         place="above" rend="caret">whom</add> humor and love, <lb /> like mountain
