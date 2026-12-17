@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css?family=Cagliostro|Pontano+Sans");
+@import url("https://fonts.googleapis.com/css2?family=Cagliostro&family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap");
 body {
   font-family: "Garamond", serif;
   background: url(../images/background.jpg) no-repeat center center fixed;
@@ -39,7 +39,7 @@ hr {
 }
 .navbar-nav {
   text-transform: uppercase;
-  font-weight: 450;
+  font-weight: 400;
 }
 .img-full {
   min-width: 100%;
