@@ -227,26 +227,31 @@ img.btnBullet {
   height: 20px;
 }
 
-a.btn {
-  white-space: normal;
-}
-
-/* Override Bootstrap primary button - warm light grey */
-
-.btn-primary {
-  background-color: #e6e1d6;
-  border-color: #c9a25e;
-  color: #2c2a27;
+/* Override all Bootstrap card/button colors - medium warm grey */
+.btn-primary,
+.btn-success,
+.btn-warning,
+.btn-info {
+  background-color: #7a756c !important;
+  border-color: #c9a25e !important;
+  color: #f4f0e8 !important;
 }
 
 .btn-primary:hover,
 .btn-primary:focus,
 .btn-primary:active,
-.btn-primary.active,
-.open > .dropdown-toggle.btn-primary {
-  background-color: #d5cbb8;
-  border-color: #a88342;
-  color: #1e1d1b;
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active,
+.btn-warning:hover,
+.btn-warning:focus,
+.btn-warning:active,
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:active {
+  background-color: #5c5851 !important;
+  border-color: #c9a25e !important;
+  color: #ffffff !important;
 }
 
 /* Tables */
