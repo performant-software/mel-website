@@ -230,11 +230,13 @@ img.btnBullet {
 a.btn {
   white-space: normal;
 }
-/* Unify all three card headers to deep charcoal ink with antique brass accents */
+
+/* Override Bootstrap primary button - warm light grey */
+
 .btn-primary {
-  background-color: #1e1d1b;
+  background-color: #e6e1d6;
   border-color: #c9a25e;
-  color: #f4f0e8;
+  color: #2c2a27;
 }
 
 .btn-primary:hover,
@@ -242,9 +244,9 @@ a.btn {
 .btn-primary:active,
 .btn-primary.active,
 .open > .dropdown-toggle.btn-primary {
-  background-color: #2e2c28;
-  border-color: #c9a25e;
-  color: #c9a25e;
+  background-color: #d5cbb8;
+  border-color: #a88342;
+  color: #1e1d1b;
 }
 
 /* Tables */
