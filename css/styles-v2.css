@@ -230,6 +230,24 @@ img.btnBullet {
 a.btn {
   white-space: normal;
 }
+/* Unify all three card headers to deep charcoal ink with antique brass accents */
+.btn-warning,
+.btn-success,
+.btn-primary,
+.btn-info {
+  background-color: #1e1d1b !important;
+  border-color: #c9a25e !important;
+  color: #f4f0e8 !important;
+}
+
+.btn-warning:hover,
+.btn-success:hover,
+.btn-primary:hover,
+.btn-info:hover {
+  background-color: #2e2c28 !important;
+  border-color: #c9a25e !important;
+  color: #c9a25e !important;
+}
 
 /* Tables */
 table {
