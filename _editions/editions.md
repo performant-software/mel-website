@@ -1,6 +1,6 @@
 ---
 layout: editions_two-columns
-title: Editions
+title: Fluid Text Editions
 permalink: /editions
 
 ---
