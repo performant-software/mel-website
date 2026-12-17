@@ -219,7 +219,7 @@ h4 {
 }
 .nav > li form {
   margin: 0;
-  padding: 14px 17px; /* matches Bootstrap's default nav link padding */
+  padding: 15px 13px; /* matches Bootstrap's default nav link padding */
   display: inline-flex;
   align-items: center;
   gap: 6px;
