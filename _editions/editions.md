@@ -1,6 +1,6 @@
 ---
 layout: editions_two-columns
-title: Mel Editions
+title: Editions
 permalink: /editions
 
 ---
