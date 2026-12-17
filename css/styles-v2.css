@@ -218,9 +218,12 @@ h4 {
   display: inline-block;
 }
 
-.search-query {
-  background-color: rgba(0, 124, 196, 0.969);
-  color:rgb(23, 2, 2);
+.search-query,
+.navbar-form .form-control,
+.navbar-form input[type="search"],
+.navbar-form input[type="text"] {
+  background-color: #fff; /* or #000 if you want a black search box */
+  color: #000;            /* or #fff if using a black background */
 }
 
 .pad-top-20 {
