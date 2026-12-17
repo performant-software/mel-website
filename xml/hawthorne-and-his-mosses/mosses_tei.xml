@@ -3133,13 +3133,13 @@
                             distinctive <del change="#StBa" hand="#HM" rend="strikethrough">feature<del change="#StBa" hand="#HM" rend="crossout">s</del> &amp;</del>
                     hue<del change="#StBa" hand="#HM" rend="crossout">s</del> of <metamark
                             change="#StBa" function="caret" place="inline" rend="caret">^</metamark></add><add
-                        change="#StBa" hand="#HM" place="above" rend="caret">every</add><add
+                        change="#StBa" hand="#HM" place="above" rend="caret">every</add> <add
                         change="#StBa" facs="#f006_z015" hand="#HM" place="inline" rend="no-caret"><del
                             change="metadata#StB" facs="iiifmossesmanifest.json#f006_delete-each"
                             hand="metadata#HM">each</del> towering hill</add>, <del change="#StBa"
                         facs="#f006_z017" hand="#HM" rend="overwritten">or</del> <metamark
                         change="#StBa" facs="#f006_z016" function="caret" place="inline"
-                        rend="arrow">-&gt;</metamark><add change="#StBa" facs="#f006_z017"
+                        rend="arrow">^</metamark><add change="#StBa" facs="#f006_z017"
                         hand="#HM" place="margin" rend="bubble">&amp; each </add><add change="#StBa"
                         facs="#f006_z017" hand="#HM" place="margin" rend="no-caret">far-winding
                     vale.</add></p>
