@@ -3168,8 +3168,8 @@
                     upper <lb /> skies<add hand="#HM" change="#StBa" place="inline">; &#x2014; </add><del change="#StBa" facs="#f006_z032" hand="#HM"
                         rend="strikethrough">in other words,</del> there is no man in <lb /> whom
                     humor &amp; love are developed in that <lb /> high form called genius; no such
-                    man can exist <lb /> without also possessing, as the <del change="#StBa"
-                        facs="#f006_z033" hand="#ESM" rend="strikethrough">indubitable</del> <add
+                    man can exist <lb /><metamark function="query" rend="pencil">[x]</metamark> without also possessing, as the <del change="#StBa"
+                        facs="#f006_z033" hand="#ESM" rend="strikethrough">indubitable</del><gap reason="editorial" rend="blank"></gap> <add
                         change="#StBa" facs="#f006_z034" hand="#ESM" place="above" rend="no-caret">indispensable
                     complement </add><lb /> of <add change="#StBa" facs="#f006_z036" hand="#ESM"
                         place="above" rend="no-caret">these,</add> <del change="#StBa"
