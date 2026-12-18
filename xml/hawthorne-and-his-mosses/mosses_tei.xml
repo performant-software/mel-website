@@ -3179,14 +3179,14 @@
                         facs="#f006_z038" hand="#ESM" place="above" rend="no-caret">the</add>
                     universe like a <metamark change="#StBa" facs="#f006_z040" function="caret"
                         place="inline" rend="guideline">^</metamark><add change="#StBa"
-                        facs="#f006_z041" hand="#HM" place="above" rend="caret">plummet</add> <del
+                        facs="#f006_z041" hand="#HM" place="above" rend="caret">plummet.</add> <del
                         change="#StBa" facs="#f006_z039" hand="#HM" rend="strikethrough">planet</del>
                     . <del change="#StBa" facs="#f006_z042" hand="#HM" rend="strikethrough">Love</del> <metamark
                         change="#StBa" facs="#f006_z043" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f006_z044"
                         hand="#HM" place="above" rend="caret">Or, love</add> and humor <lb />are
                     only the eyes, through which such an intellect <lb /> views this world. The
-                    great beauty in such a <lb /> mind is but the product of its strength. What, <lb />
+                    great beauty in such a <lb /><metamark function="query" rend="pencil">[x]</metamark> mind is but <retrace>the</retrace> <gap rend="blank"/> product of its strength. What, <lb />
                     to all readers, can be more charming than the <lb />piece entitled "Monsieur du
                     Miroir"<add change="#StBa" facs="#f006_z045" hand="#HM" place="inline"
                         rend="no-caret">;</add> and to <lb /> a <metamark change="#StBa"
