@@ -3193,12 +3193,12 @@
                         facs="#f006_z048" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StBa" facs="#f006_z047" hand="#ESM" place="above" rend="caret">
                     reader</add> <del change="#StBa" facs="#f006_z046" hand="#ESM"
-                        rend="strikethrough">reader</del> at all capable of <metamark change="#StBa"
+                        rend="strikethrough">reader</del> at all capable of <gap rend="blank" reason="editorial"/><metamark change="#StBa"
                         facs="#f006_z049" function="caret" place="inline" rend="caret">^</metamark><add
-                        change="#StBa" facs="#f006_z050" hand="#HM" place="above" rend="caret">fully</add>
+                        change="#StBa" facs="#f006_z050" hand="#HM" place="above" rend="caret">fully</add> <!-- rev narrative for adding 'fully', adding Shakespearean word -->
                     fathoming it, what, at the <lb /> same time, can possess more mystical depth <lb /><metamark function="query" rend="pencil">[x]</metamark> of
                     meaning? <add change="#StBa" facs="#f006_z051" hand="#HM" place="inline"
-                        rend="no-caret">&#x2014; Yes,</add> <add change="#StBa" facs="#f006_z052"
+                        rend="no-caret">&#x2014;</add> Yes, <gap reason="editorial" rend="blank"/><add change="#StBa" facs="#f006_z052"
                         hand="#ESM" place="inline" rend="fill-in-blank">there he sits,</add> and
                     look<add change="#StBa" facs="#f006_z054" hand="#HM" place="inline"
                         rend="no-caret">s</add> at me, &#x2014;<lb />this "shape of mystery", this
