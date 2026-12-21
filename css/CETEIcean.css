@@ -74,7 +74,7 @@ tei-add[place="below"] {
   vertical-align: sub;
 }
 tei-add[place="inline"]:before {
-  content: none;
+  display: block;
 }
 tei-add[place=inline]:after {
   content: none;

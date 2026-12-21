@@ -3212,9 +3212,9 @@
                     <metamark>8</metamark>
                 </p>
                 <p><add change="#StBa" facs="#f007_z000" hand="#HM" place="inline" rend="no-caret">
-                    &#x2014;</add> "<quote>Methinks I should tremble now, were his <lb /> wizard power of gliding
+                    &#x2014;</add> <quote>Methinks I should tremble now, were his <lb /> wizard power of gliding
                     through all impediments <lb /> in search of me, to place him suddenly before <lb />
-                    my eyes</quote>" <metamark change="#StBa" facs="#f007_z001" function="new-para"
+                    my eyes</quote> <metamark change="#StBa" facs="#f007_z001" function="new-para"
                         place="inline">[</metamark>How profound, nay appalling, is <lb /> the moral
                     evolved by the <add change="#StBa" facs="#f007" hand="#HM">"</add>Earths' Holocaust<add change="#StBa" facs="#f007_z003" hand="#HM">";</add> <lb /> <del
                         change="#StBa" facs="#f007_z004" hand="#HM" rend="overwritten">when</del> <add
@@ -3225,9 +3225,9 @@
                     with the hollow follies and <lb /><metamark function="query">[x]</metamark> affectation<add change="#StBa"
                         facs="#f007_z007" hand="#HM" place="inline" rend="no-caret">s</add> of the
                     world, &#x2014; <add change="#StBa" facs="#f007_z008" hand="#ESM" place="inline"
-                        rend="no-caret">all vanities and </add><add change="#StBa" facs="#f007_z002"
-                        hand="#HM" place="above" rend="no-caret">empty</add><add><del change="#StBa"
-                            facs="#f007_z010" hand="#HM" rend="strikethrough">lame</del> theories</add> <add
+                        rend="no-caret">all vanities &amp; </add> <del change="#StBa"
+                            facs="#f007_z010" hand="#HM" rend="strikethrough">lame</del> <add change="#StBa" facs="#f007_z002"
+                                hand="#HM" place="above" rend="no-caret">empty</add> theories</add> <add
                         change="#StBa" facs="#f007_z009" hand="#HM" place="inline" rend="no-caret">
                     &amp;</add> <lb /> <add change="#StBa" facs="#f007_z011" hand="#HM" place="margin"
                         rend="no-caret">forms,</add> are<add change="#StBa" facs="#f007_z013"
