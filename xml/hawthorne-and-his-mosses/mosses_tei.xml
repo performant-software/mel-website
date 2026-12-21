@@ -2752,8 +2752,8 @@
 
             <div type="leaf">
                 <pb facs="#f000" />
-                <metamark change="#ms1" facs="#f000_z002" function="folio-number" n="1"
-                    place="upper_right" rend="pencil">1</metamark><lb/>
+                <metamark facs="#f000_z002" function="folio-number" n="1"
+                    place="upper_right">1</metamark><lb/>
                 <head><add type="compositorial" hand="#comp" rend="pencil">Lyman
                     </add><lb/>
                     Hawthor<del type="overwritten" hand="#HM">e</del><add type="overwritten" hand="#HM" place="inline">ne</add> &amp; his Mosses,<lb/>
@@ -2781,7 +2781,7 @@
 
             <div type="leaf" n="2">
                 <pb facs="#f001" />
-                <metamark function="folio" n="2">2</metamark>
+                <metamark place="upper-right" function="folio" n="2">2</metamark>
                 <p>what would be the right name to put on the <lb/>
                     title-page of an excellent book, but
                     this I feel, that <lb />the names of all fine authors are fictitious ones, far <lb />more
@@ -2860,7 +2860,7 @@
             <div type="leaf" n="3">
                 <p>
                     <pb facs="#f002" />
-                    <metamark>3</metamark>
+                    <metamark place="upper-right" function="folio" n="3">3</metamark>
                 </p>
                 <p>unpopular merit, that amid the thick stir of <lb /> other things, the hint of my
                     tasteful friend was <lb /> disregarded; and for four years the Mosses on <lb />
@@ -2903,7 +2903,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f003" />
-                    <metamark change="#StB" facs="#f003_z000">4</metamark>
+                    <metamark place="upper-right" function="folio" n="4" facs="#f003_z000">4</metamark>
                 </p>
                 <p>am off for the barn<add cert="low" resp="#NN" hand="#HM">".</add> <add type="compositorial" change="#comp">/</add></p>
                 <p><metamark function="query" rend="pencil">[x]</metamark> <add type="compositorial" change="#comp">Alexander</add>  Stretched on that new mown clover<add change="#StC" facs="#f003_z005"
@@ -2954,7 +2954,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f004" />
-                    <metamark function="folio" n="5" place="top">5</metamark>
+                    <metamark function="folio" n="5" place="upper-right">5</metamark>
                 </p>
                 <p>so richly <del change="#StBa" facs="#f004_z000" hand="#ESM" rend="strikethrough"><del change="#StBa" facs="#f004_z000" hand="#ESM" rend="overwritten">reliable
                     <add change="#StBa" facs="#f004_z000" hand="#ESM" rend="overwritten">relishable</add></del></del> relishab<retrace>le</retrace>, that it <del change="#StBa" facs="#f004_z001"
@@ -3034,10 +3034,8 @@
             </div>
 
             <div type="leaf">
-                <p>
                     <pb facs="#f005" />
-                    <metamark facs="#f005_z000" function="folio" n="6" place="top" rend="pencil">6</metamark>
-                </p>
+                    <metamark facs="#f005_z000" function="folio" n="6" place="upper-right" rend="pencil">6</metamark>
                 <p><quote>bones. This possibility of mad destruction only <lb /> made his domestic kindness
                     the more beautiful <lb /> and touching. It was so sweet of him, being <lb />
                     endowed with such power, to dwell, day after <lb /> day, and one long, lonesome
@@ -3099,7 +3097,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f006" />
-                    <metamark facs="#f006_z000" function="folio" n="7" place="top right"
+                    <metamark facs="#f006_z000" function="folio" n="7" place="upper-right"
                         rend="pencil">7</metamark>
                 </p>
                 <p>little way into the intricate, profound <lb /> heart <metamark change="#StBa"
@@ -3209,7 +3207,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f007" />
-                    <metamark>8</metamark>
+                    <metamark place="upper-right" function="folio">8</metamark>
                 </p>
                 <p><add change="#StBa" facs="#f007_z000" hand="#HM" place="inline" rend="no-caret">
                     &#x2014;</add> <quote>Methinks I should tremble now, were his <lb /> wizard power of gliding
