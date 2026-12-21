@@ -75,8 +75,10 @@ tei-add[place="below"] {
 }
 tei-add[place="inline"]:before {
   display: block;
+  content: none;
 }
 tei-add[place=inline]:after {
+  content: none;
   display: block;
 }
 tei-addName {
