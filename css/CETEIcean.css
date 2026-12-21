@@ -1364,7 +1364,12 @@ tei-*/
   display: inline-block;
   width: 2.25em;
   margin-left: -2.5em;
+  white-space: nowrap;
   color: #767676;
+}
+/* always leave room in the left margin for those queries, however narrow the pane */
+:root .editioncrafter .transcriptionViewComponent .transcriptContent {
+  padding-left: 56px;
 }
 :root .editioncrafter tei-rdgGrp, :root body tei-rdgGrp {
   /* Empty Rule Set */
