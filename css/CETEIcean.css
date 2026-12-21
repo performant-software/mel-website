@@ -1815,6 +1815,14 @@ tei-*/
 :root .editioncrafter tei-typeDesc, :root body tei-typeDesc {
   display: none;
 }
+:root .editioncrafter .transcriptContent .surface {
+  position: relative;
+}
+:root .editioncrafter .transcriptContent tei-metamark[function="folio-number"][place="upper_right"] {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
 /* u */
 :root .editioncrafter tei-u:before, :root body tei-u:before {
   content: "-";
