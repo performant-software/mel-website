@@ -1387,7 +1387,7 @@ tei-*/
 :root .editioncrafter .transcriptContent .surface {
   position: relative;
 }
-:root .editioncrafter .transcriptContent tei-metamark[function="folio-number"][place="upper_right"] {
+:root .editioncrafter .transcriptContent tei-metamark[function="folio-number"][place="upper-right"] {
   position: absolute;
   top: 0;
   right: 0;
