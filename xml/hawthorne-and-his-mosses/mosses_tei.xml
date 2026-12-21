@@ -3242,7 +3242,7 @@
                     length,</add> <lb /> <del change="#StBa" facs="#f007_z016" hand="#HM"
                         rend="strikethrough">gradually</del> nothing is left but the all-<lb />engendering
                     heart of man; which remaining <lb /> still unconsumed, the great conflagration
-                    is <lb /> naught. <!-- LW has "nought". --> <metamark
+                    is <lb /><del hand="#ESM" rend="overwritten">nought</del> <add rend="overwritten" place="inline">naught</add>. <!-- LW has "nought". --> <metamark
                         change="#StBa" facs="#f007_z017" function="para-break" place="inline"
                         rend="bracket">[</metamark><del change="#StBa" facs="#f007_z017" hand="#HM"
                         rend="overwritten">of</del> <add change="#StBa" facs="#f007_z017" hand="#HM"
