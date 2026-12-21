@@ -1331,6 +1331,9 @@ tei-*/
 :root .editioncrafter tei-quote, :root body tei-quote {
   quotes: "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d";
 }
+:root .editioncrafter tei-quote, :root body tei-quote {
+  font-style: inherit;
+}
 :root .editioncrafter tei-quote:before, :root body tei-quote:before {
   content: open-quote;
 }
@@ -1432,8 +1435,9 @@ tei-*/
   margin-bottom: 0;
 }
 /* hide */
-:root .editioncrafter tei-restore, :root body tei-restore {
-  /* footnote or sidenote perhaps*/
+/* restored deletions: dots under the word, strikethrough kept */
+:root .editioncrafter tei-restore tei-del, :root body tei-restore tei-del {
+  border-bottom: 2px dotted currentColor;
 }
 :root .editioncrafter tei-revisionDesc, :root body tei-revisionDesc {
   display: none;
@@ -1895,10 +1899,6 @@ tei-*/
 /* z */
 :root .editioncrafter tei-zone, :root body tei-zone {
   /* Empty Rule Set */
-}
-:root .editioncrafter tei-quote,
-:root body tei-quote {
-  font-style: inherit;
 }
 /* Language attributes can also be set on the page's root or body. */
 html[lang="ar"],
