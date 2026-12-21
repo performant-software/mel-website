@@ -3229,7 +3229,7 @@
                             facs="#f007_z010" hand="#HM" rend="strikethrough">lame</del> <add change="#StBa" facs="#f007_z002"
                                 hand="#HM" place="above" rend="no-caret">empty</add> theories</add> <add
                         change="#StBa" facs="#f007_z009" hand="#HM" place="inline" rend="no-caret">
-                    &amp;</add> <lb /> <add change="#StBa" facs="#f007_z011" hand="#HM" place="margin"
+                    &amp;</add> <lb /> <add change="#StBa" facs="#f007_z011" hand="#HM" place="inline"
                         rend="no-caret">forms,</add> are<add change="#StBa" facs="#f007_z013"
                             hand="#HM" place="inline" rend="caret">,</add> <add change="#StBa" facs="#f007_z013"
                                 hand="#HM" place="inline" rend="caret"><metamark change="#StBa"
