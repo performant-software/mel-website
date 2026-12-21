@@ -1,323 +1,339 @@
 /* Add TEI overrides inside this wrapper to outrank EditionCrafter's built-in styles. */
-:root .editioncrafter,
-:root body {
-
-/* language support */
 /* render Arabic, Persian, Ottoman, Hebrew  as rtl */
-[lang = "ar"],
-[lang = "ota"],
-[lang = "fa"],
-[lang = "he"],
-[lang *="-Arab-AR"]{
+:root .editioncrafter [lang = "ar"],
+:root .editioncrafter [lang = "ota"],
+:root .editioncrafter [lang = "fa"],
+:root .editioncrafter [lang = "he"],
+:root .editioncrafter [lang *="-Arab-AR"],
+:root body [lang = "ar"],
+:root body [lang = "ota"],
+:root body [lang = "fa"],
+:root body [lang = "he"],
+:root body [lang *="-Arab-AR"]{
     direction:rtl;
     text-align:right;
 }
 /* display latin scripts as ltr  */
-[lang = "en"],
-[lang = "fr"],
-[lang = "de"],
-[lang = "it"],
-[lang *="ar-Latn-"],
-[lang *="ota-Latn-"]{
+:root .editioncrafter [lang = "en"],
+:root .editioncrafter [lang = "fr"],
+:root .editioncrafter [lang = "de"],
+:root .editioncrafter [lang = "it"],
+:root .editioncrafter [lang *="ar-Latn-"],
+:root .editioncrafter [lang *="ota-Latn-"],
+:root body [lang = "en"],
+:root body [lang = "fr"],
+:root body [lang = "de"],
+:root body [lang = "it"],
+:root body [lang *="ar-Latn-"],
+:root body [lang *="ota-Latn-"]{
     direction:ltr;
     text-align:left;
 }
-
 /* Choice elements */
-tei-choice tei-abbr + tei-expan:before,
-tei-choice tei-expan + tei-abbr:before,
-tei-choice tei-sic + tei-corr:before,
-tei-choice tei-corr + tei-sic:before {
+:root .editioncrafter tei-choice tei-abbr + tei-expan:before,
+:root .editioncrafter tei-choice tei-expan + tei-abbr:before,
+:root .editioncrafter tei-choice tei-sic + tei-corr:before,
+:root .editioncrafter tei-choice tei-corr + tei-sic:before,
+:root body tei-choice tei-abbr + tei-expan:before,
+:root body tei-choice tei-expan + tei-abbr:before,
+:root body tei-choice tei-sic + tei-corr:before,
+:root body tei-choice tei-corr + tei-sic:before {
   content: " (";
 }
-tei-choice tei-abbr + tei-expan:after,
-tei-choice tei-expan + tei-abbr:after,
-tei-choice tei-sic + tei-corr:after,
-tei-choice tei-corr + tei-sic:after {
+/* language support */
+:root .editioncrafter tei-choice tei-abbr + tei-expan:after,
+:root .editioncrafter tei-choice tei-expan + tei-abbr:after,
+:root .editioncrafter tei-choice tei-sic + tei-corr:after,
+:root .editioncrafter tei-choice tei-corr + tei-sic:after,
+:root body tei-choice tei-abbr + tei-expan:after,
+:root body tei-choice tei-expan + tei-abbr:after,
+:root body tei-choice tei-sic + tei-corr:after,
+:root body tei-choice tei-corr + tei-sic:after {
   content: ")";
 }
 /* A */
-tei-ab {
+:root .editioncrafter tei-ab, :root body tei-ab {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-accMat {
+:root .editioncrafter tei-accMat, :root body tei-accMat {
   display: block;
 }
-tei-accMat:before {
+:root .editioncrafter tei-accMat:before, :root body tei-accMat:before {
   content: "accompanying materials: ";
 }
-tei-acquisition {
+:root .editioncrafter tei-acquisition, :root body tei-acquisition {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
 }
-tei-acquisition:before {
+:root .editioncrafter tei-acquisition:before, :root body tei-acquisition:before {
   font-weight: bold;
   content: "acquisition";
 }
-tei-activity {
+:root .editioncrafter tei-activity, :root body tei-activity {
   display: block;
 }
-tei-activity:before {
+:root .editioncrafter tei-activity:before, :root body tei-activity:before {
   content: "activity: ";
 }
-tei-actor {
+:root .editioncrafter tei-actor, :root body tei-actor {
   /* Empty Rule Set */
 }
-/* add */
 /* Could add other [place=] variations */
-tei-add[place="above"] {
+:root .editioncrafter tei-add[place="above"], :root body tei-add[place="above"] {
   vertical-align: super;
 }
-tei-add[place="below"] {
+/* add */
+:root .editioncrafter tei-add[place="below"], :root body tei-add[place="below"] {
   vertical-align: sub;
 }
 /* rend="inline": sit on the baseline at normal size, even if @place is also set */
-tei-add[rend="inline"] {
+:root .editioncrafter tei-add[rend~="inline"], :root body tei-add[rend~="inline"] {
   display: inline;
   vertical-align: baseline;
+  font-size: inherit;
 }
-tei-add[place="inline"]:before {
+:root .editioncrafter tei-add[place="inline"]:before, :root body tei-add[place="inline"]:before {
   display: block;
   content: none;
 }
-tei-add[place="inline"]:after {
+:root .editioncrafter tei-add[place="inline"]:after, :root body tei-add[place=inline]:after {
   content: none;
   display: block;
 }
-tei-addName {
+:root .editioncrafter tei-addName, :root body tei-addName {
   /* Empty Rule Set */
 }
-tei-addSpan {
+:root .editioncrafter tei-addSpan, :root body tei-addSpan {
   /* Empty Rule Set */
 }
-tei-additional {
+:root .editioncrafter tei-additional, :root body tei-additional {
   display: block;
 }
-tei-additions {
+:root .editioncrafter tei-additions, :root body tei-additions {
   display: block;
 }
-tei-additions:before {
+:root .editioncrafter tei-additions:before, :root body tei-additions:before {
   content: "Significant additions within the document: ";
 }
-tei-addrLine {
+:root .editioncrafter tei-addrLine, :root body tei-addrLine {
   display: block;
 }
-tei-address {
+:root .editioncrafter tei-address, :root body tei-address {
   /* Empty Rule Set */
 }
-tei-address[data-tei-rend~="block"], addresss[data-tei-rendition~="#block"] {
+:root .editioncrafter tei-address[data-tei-rend~="block"], :root .editioncrafter addresss[data-tei-rendition~="#block"], :root body tei-address[data-tei-rend~="block"], :root body addresss[data-tei-rendition~="#block"] {
   display: block;
 }
-tei-adminInfo {
+:root .editioncrafter tei-adminInfo, :root body tei-adminInfo {
   display: block;
 }
-tei-affiliation {
+:root .editioncrafter tei-affiliation, :root body tei-affiliation {
   /* Empty Rule Set */
 }
-tei-age {
+:root .editioncrafter tei-age, :root body tei-age {
   /* Empty Rule Set */
 }
-tei-alt {
+:root .editioncrafter tei-alt, :root body tei-alt {
   /* Empty Rule Set */
 }
-tei-altGrp {
+:root .editioncrafter tei-altGrp, :root body tei-altGrp {
   /* Empty Rule Set */
 }
-tei-altIdent {
+:root .editioncrafter tei-altIdent, :root body tei-altIdent {
   /* Empty Rule Set */
 }
-tei-altIdentifier {
+:root .editioncrafter tei-altIdentifier, :root body tei-altIdentifier {
   /* Empty Rule Set */
 }
-tei-am {
+:root .editioncrafter tei-am, :root body tei-am {
   /* Empty Rule Set */
 }
-tei-analytic {
+:root .editioncrafter tei-analytic, :root body tei-analytic {
   /* Empty Rule Set */
 }
-tei-anchor {
+:root .editioncrafter tei-anchor, :root body tei-anchor {
   /* Empty Rule Set */
 }
-tei-app {
+:root .editioncrafter tei-app, :root body tei-app {
   content: "" !important;
 }
-tei-note {
+:root .editioncrafter tei-note, :root body tei-note {
   display: none;
 }
-tei-appInfo {
+:root .editioncrafter tei-appInfo, :root body tei-appInfo {
   display: block;
 }
-tei-appInfo:before {
+:root .editioncrafter tei-appInfo:before, :root body tei-appInfo:before {
   content: "Application information: ";
 }
-tei-application {
+:root .editioncrafter tei-application, :root body tei-application {
   display: block;
 }
-tei-application:after {
+:root .editioncrafter tei-application:after, :root body tei-application:after {
   content: " " attr(version);
 }
-tei-arc {
+:root .editioncrafter tei-arc, :root body tei-arc {
   /* Empty Rule Set */
 }
-tei-argument {
+:root .editioncrafter tei-argument, :root body tei-argument {
   display: block;
 }
-tei-att {
+:root .editioncrafter tei-att, :root body tei-att {
   font-family: Courier,monospace;
 }
-tei-att:before {
+:root .editioncrafter tei-att:before, :root body tei-att:before {
   content: "@";
 }
-tei-attDef {
+:root .editioncrafter tei-attDef, :root body tei-attDef {
   /* Empty Rule Set */
 }
-tei-attList {
+:root .editioncrafter tei-attList, :root body tei-attList {
   /* Empty Rule Set */
 }
-tei-attRef {
+:root .editioncrafter tei-attRef, :root body tei-attRef {
   /* Empty Rule Set */
 }
-tei-author {
+:root .editioncrafter tei-author, :root body tei-author {
   /* Empty Rule Set */
 }
-tei-titleStmt > tei-author {
+:root .editioncrafter tei-titleStmt > tei-author, :root body tei-titleStmt > tei-author {
   display: block;
   margin-bottom: 1em;
 }
-tei-authority {
+:root .editioncrafter tei-authority, :root body tei-authority {
   /* Empty Rule Set */
 }
-tei-publicationStmt > tei-availability {
+:root .editioncrafter tei-publicationStmt > tei-availability, :root body tei-publicationStmt > tei-availability {
   font-size: 80%;
 }
-tei-publicationStmt > tei-availability:before {
+:root .editioncrafter tei-publicationStmt > tei-availability:before, :root body tei-publicationStmt > tei-availability:before {
   font-weight: bold;
   content: "Availability: ";
 }
-tei-publicationStmt > tei-availability[data-tei-status]:before {
+:root .editioncrafter tei-publicationStmt > tei-availability[data-tei-status]:before, :root body tei-publicationStmt > tei-availability[data-tei-status]:before {
   font-weight: bold;
   content: "Availability (" attr(status) "): ";
 }
 /* B */
-tei-back {
+:root .editioncrafter tei-back, :root body tei-back {
   display: block;
 }
-tei-bibl {
+:root .editioncrafter tei-bibl, :root body tei-bibl {
   /* Empty Rule Set */
 }
-tei-bibl[data-tei-rend~="block"], bibl[data-tei-rendition~="#block"] {
+:root .editioncrafter tei-bibl[data-tei-rend~="block"], :root .editioncrafter bibl[data-tei-rendition~="#block"], :root body tei-bibl[data-tei-rend~="block"], :root body bibl[data-tei-rendition~="#block"] {
   display: block;
   padding-left: 2em;
   text-indent: -2em;
 }
-tei-biblFull {
+:root .editioncrafter tei-biblFull, :root body tei-biblFull {
   display: block;
 }
-tei-biblScope {
+:root .editioncrafter tei-biblScope, :root body tei-biblScope {
   /* Empty Rule Set */
 }
-tei-biblStruct {
+:root .editioncrafter tei-biblStruct, :root body tei-biblStruct {
   /* Empty Rule Set */
 }
-tei-bicond {
+:root .editioncrafter tei-bicond, :root body tei-bicond {
   /* Empty Rule Set */
 }
-tei-binary {
+:root .editioncrafter tei-binary, :root body tei-binary {
   /* Empty Rule Set */
 }
-tei-binaryObject {
+:root .editioncrafter tei-binaryObject, :root body tei-binaryObject {
   /* Empty Rule Set */
 }
-tei-binding {
+:root .editioncrafter tei-binding, :root body tei-binding {
   display: block;
 }
-tei-binding:before {
+:root .editioncrafter tei-binding:before, :root body tei-binding:before {
   content: "Binding: \a";
   white-space: pre-wrap;
 }
-tei-binding[data-tei-contemporary]:before {
+:root .editioncrafter tei-binding[data-tei-contemporary]:before, :root body tei-binding[data-tei-contemporary]:before {
   content: "Binding: \A" "Contemporary: " attr(contemporary) "\A";
   white-space: pre-wrap;
 }
-tei-bindingDesc {
+:root .editioncrafter tei-bindingDesc, :root body tei-bindingDesc {
   display: block;
 }
-tei-bindngDesc:before {
+:root .editioncrafter tei-bindngDesc:before, :root body tei-bindngDesc:before {
   content: "Binding Description: \A";
 }
-tei-birth {
+:root .editioncrafter tei-birth, :root body tei-birth {
   display: block;
 }
-tei-birth:before {
+:root .editioncrafter tei-birth:before, :root body tei-birth:before {
   content: "Birth: ";
 }
-tei-bloc {
+:root .editioncrafter tei-bloc, :root body tei-bloc {
   /* Empty Rule Set */
 }
-tei-broadcast {
+:root .editioncrafter tei-broadcast, :root body tei-broadcast {
   /* Empty Rule Set */
 }
-tei-byline {
+:root .editioncrafter tei-byline, :root body tei-byline {
   /* Empty Rule Set */
 }
 /* c */
-tei-c {
+:root .editioncrafter tei-c, :root body tei-c {
   /* Empty Rule Set */
 }
-tei-cRefPattern {
+:root .editioncrafter tei-cRefPattern, :root body tei-cRefPattern {
   display: none;
 }
-tei-caesura {
+:root .editioncrafter tei-caesura, :root body tei-caesura {
   /* Empty Rule Set */
 }
-tei-camera {
+:root .editioncrafter tei-camera, :root body tei-camera {
   /* Empty Rule Set */
 }
-tei-caption {
+:root .editioncrafter tei-caption, :root body tei-caption {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-case[data-tei-value]:before {
+:root .editioncrafter tei-case[data-tei-value]:before, :root body tei-case[data-tei-value]:before {
   font-weight: bold;
   content: attr(value) " ";
 }
-tei-castGroup {
+:root .editioncrafter tei-castGroup, :root body tei-castGroup {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-castItem {
+:root .editioncrafter tei-castItem, :root body tei-castItem {
   display: list-item;
 }
-tei-castList {
+:root .editioncrafter tei-castList, :root body tei-castList {
   display: block;
   list-style-type: none;
   margin-top: 1em;
   margin-bottom: 1em;
   margin-left: 2em;
 }
-tei-catDesc {
+:root .editioncrafter tei-catDesc, :root body tei-catDesc {
   /* Empty Rule Set */
 }
-tei-catRef {
+:root .editioncrafter tei-catRef, :root body tei-catRef {
   /* Empty Rule Set */
 }
-tei-category {
+:root .editioncrafter tei-category, :root body tei-category {
   /* Empty Rule Set */
 }
-tei-cb {
+:root .editioncrafter tei-cb, :root body tei-cb {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-cb:before {
+:root .editioncrafter tei-cb:before, :root body tei-cb:before {
   content: "[column break]";
 }
-tei-cell {
+:root .editioncrafter tei-cell, :root body tei-cell {
   display: table-cell;
   padding: 1em 1.5em 1em 1em;
   /*
@@ -328,64 +344,64 @@ tei-*/
   width: 100%;
 }
 /* for cell or row with @role = label */
-tei-[data-tei-role=label] {
+:root .editioncrafter tei-[data-tei-role=label], :root body tei-[data-tei-role=label] {
   font-weight: bold;
 }
-tei-certainty {
+:root .editioncrafter tei-certainty, :root body tei-certainty {
   /* Empty Rule Set */
 }
-tei-change {
+:root .editioncrafter tei-change, :root body tei-change {
   /* Empty Rule Set */
 }
-tei-channel {
+:root .editioncrafter tei-channel, :root body tei-channel {
   /* Empty Rule Set */
 }
-tei-charDecl {
+:root .editioncrafter tei-charDecl, :root body tei-charDecl {
   /* Empty Rule Set */
 }
-tei-charName {
+:root .editioncrafter tei-charName, :root body tei-charName {
   /* Empty Rule Set */
 }
-tei-charProp {
+:root .editioncrafter tei-charProp, :root body tei-charProp {
   /* Empty Rule Set */
 }
-tei-choice {
+:root .editioncrafter tei-choice, :root body tei-choice {
   /* Empty Rule Set */
 }
-tei-cit {
+:root .editioncrafter tei-cit, :root body tei-cit {
   /* Empty Rule Set */
 }
-tei-cl {
+:root .editioncrafter tei-cl, :root body tei-cl {
   /* Empty Rule Set */
 }
-tei-classCode {
+:root .editioncrafter tei-classCode, :root body tei-classCode {
   /* Empty Rule Set */
 }
-tei-classDecl {
+:root .editioncrafter tei-classDecl, :root body tei-classDecl {
   /* Empty Rule Set */
 }
-tei-classRef {
+:root .editioncrafter tei-classRef, :root body tei-classRef {
   /* Empty Rule Set */
 }
-tei-classSpec {
+:root .editioncrafter tei-classSpec, :root body tei-classSpec {
   /* Empty Rule Set */
 }
-tei-classes {
+:root .editioncrafter tei-classes, :root body tei-classes {
   /* Empty Rule Set */
 }
-tei-climate {
+:root .editioncrafter tei-climate, :root body tei-climate {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-climate:before {
+:root .editioncrafter tei-climate:before, :root body tei-climate:before {
   font-weight: bold;
   content: "Climate: ";
 }
-tei-closer {
+:root .editioncrafter tei-closer, :root body tei-closer {
   /* Empty Rule Set */
 }
-tei-code {
+:root .editioncrafter tei-code, :root body tei-code {
   font-family: Courier,monospace;
 }
 /* jawalsh:
@@ -393,103 +409,103 @@ For things like collation, condition, etc. that can have text or paragraphs as
 children, we should use margins, when the content is text, and no margins when there
 are child paragraphs (or other block elements). Otherwise we end up with double
 margins. */
-tei-collation {
+:root .editioncrafter tei-collation, :root body tei-collation {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-collection {
+:root .editioncrafter tei-collection, :root body tei-collection {
   /* Empty Rule Set */
 }
-tei-colloc {
+:root .editioncrafter tei-colloc, :root body tei-colloc {
   /* Empty Rule Set */
 }
-tei-colophon {
+:root .editioncrafter tei-colophon, :root body tei-colophon {
   font-style: italic;
 }
-tei-cond {
+:root .editioncrafter tei-cond, :root body tei-cond {
   /* Empty Rule Set */
 }
-tei-condition {
+:root .editioncrafter tei-condition, :root body tei-condition {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-constitution {
+:root .editioncrafter tei-constitution, :root body tei-constitution {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-constitution:before {
+:root .editioncrafter tei-constitution:before, :root body tei-constitution:before {
   font-weight: bold;
   content: "Constitution: ";
 }
-tei-constitution[data-tei-type] {
+:root .editioncrafter tei-constitution[data-tei-type], :root body tei-constitution[data-tei-type] {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-constitution[data-tei-type]:before {
+:root .editioncrafter tei-constitution[data-tei-type]:before, :root body tei-constitution[data-tei-type]:before {
   font-weight: bold;
   content: "Constitution (" attr(type) "): ";
 }
-tei-constitution[data-tei-type=frags] {
+:root .editioncrafter tei-constitution[data-tei-type=frags], :root body tei-constitution[data-tei-type=frags] {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-constitution[data-tei-type=frags]:before {
+:root .editioncrafter tei-constitution[data-tei-type=frags]:before, :root body tei-constitution[data-tei-type=frags]:before {
   font-weight: bold;
   content: "Constitution (fragments): ";
 }
-tei-constraint {
+:root .editioncrafter tei-constraint, :root body tei-constraint {
   /* Empty Rule Set */
 }
-tei-constraintSpec {
+:root .editioncrafter tei-constraintSpec, :root body tei-constraintSpec {
   /* Empty Rule Set */
 }
-tei-content {
+:root .editioncrafter tei-content, :root body tei-content {
   /* Empty Rule Set */
 }
 /* jawalsh:
 tei-Need to discuss and coordinate handling of sic/corr, abbr/expan, and orig/reg */
-tei-corr {
+:root .editioncrafter tei-corr, :root body tei-corr {
   /* Empty Rule Set */
 }
-tei-correction {
+:root .editioncrafter tei-correction, :root body tei-correction {
   /* Empty Rule Set */
 }
-tei-country {
+:root .editioncrafter tei-country, :root body tei-country {
   /* Empty Rule Set */
 }
-tei-creation {
+:root .editioncrafter tei-creation, :root body tei-creation {
   /* Empty Rule Set */
 }
 /*jawalsh:
 tei-Need to handle attributes for custEvent. All the att.datable* attributes will be tricky.
 tei-custodialHist and custEvent may normally be hidden along with other header metadata, but
 tei-we'll have other datable elements that may be tricky. */
-tei-custEvent {
+:root .editioncrafter tei-custEvent, :root body tei-custEvent {
   display: list-item;
 }
-tei-custodialHist {
+:root .editioncrafter tei-custodialHist, :root body tei-custodialHist {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
 /* d */
-tei-date[data-tei-when]:empty:before {
+:root .editioncrafter tei-date[data-tei-when]:empty:before, :root body tei-date[data-tei-when]:empty:before {
   content: attr(when);
 }
-tei-del {
+:root .editioncrafter tei-del, :root body tei-del {
   color: black !important;
   text-decoration: line-through !important;
 }
 /* e */
-tei-editionStmt {
+:root .editioncrafter tei-editionStmt, :root body tei-editionStmt {
   display:block;
 }
-tei-egXML {
+:root .editioncrafter tei-egXML, :root body tei-egXML {
   display: block;
   font-size: 80%;
   margin-left: 1em;
@@ -502,151 +518,151 @@ tei-egXML {
   font-family: monospace;
   white-space: pre;
 }
-tei-emph {
+:root .editioncrafter tei-emph, :root body tei-emph {
   font-style: italic;
 }
-tei-encodingDesc {
+:root .editioncrafter tei-encodingDesc, :root body tei-encodingDesc {
   display: none;
 }
-tei-epigraph {
+:root .editioncrafter tei-epigraph, :root body tei-epigraph {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-explicit {
+:root .editioncrafter tei-explicit, :root body tei-explicit {
   font-style: italic;
 }
-tei-fileDesc > extent {
+:root .editioncrafter tei-fileDesc > extent, :root body tei-fileDesc > extent {
   display: none;
 }
 /* f */
-tei-figure {
+:root .editioncrafter tei-figure, :root body tei-figure {
   display: block;
   text-align: center;
   margin-left: auto;
   margin-right: auto;
 }
 /* g */
-tei-g {
+:root .editioncrafter tei-g, :root body tei-g {
   /* Empty Rule Set */
 }
-tei-gap {
+:root .editioncrafter tei-gap, :root body tei-gap {
   /* GLS: Depending upon how we handle gap and lacuna, we may want to enclose in [] */
 }
-tei-gap[data-tei-reason='lost']:before {
+:root .editioncrafter tei-gap[data-tei-reason='lost']:before, :root body tei-gap[data-tei-reason='lost']:before {
   content:'[';
 }
-tei-gap[data-tei-reason='lost']:after {
+:root .editioncrafter tei-gap[data-tei-reason='lost']:after, :root body tei-gap[data-tei-reason='lost']:after {
   content: attr(data-content) ']';
 }
-tei-gap[data-tei-reason='illegible']:after {
+:root .editioncrafter tei-gap[data-tei-reason='illegible']:after, :root body tei-gap[data-tei-reason='illegible']:after {
   content: attr(data-content);
 }
-tei-gb {
+:root .editioncrafter tei-gb, :root body tei-gb {
   /* Empty Rule Set */
 }
-tei-gen {
+:root .editioncrafter tei-gen, :root body tei-gen {
   /* Empty Rule Set */
 }
-tei-genName {
+:root .editioncrafter tei-genName, :root body tei-genName {
   /* Empty Rule Set */
 }
-tei-geo {
+:root .editioncrafter tei-geo, :root body tei-geo {
   /* Empty Rule Set */
 }
-tei-geoDecl {
+:root .editioncrafter tei-geoDecl, :root body tei-geoDecl {
   /* Empty Rule Set */
 }
-tei-geogFeat {
+:root .editioncrafter tei-geogFeat, :root body tei-geogFeat {
   /* Empty Rule Set */
 }
-tei-geogName {
+:root .editioncrafter tei-geogName, :root body tei-geogName {
   /* Empty Rule Set */
 }
-tei-gi {
+:root .editioncrafter tei-gi, :root body tei-gi {
   font-family: Courier,monospace;
 }
-tei-gi:before {
+:root .editioncrafter tei-gi:before, :root body tei-gi:before {
   content: "<";
 }
-tei-gi:after {
+:root .editioncrafter tei-gi:after, :root body tei-gi:after {
   content: ">";
 }
-tei-gloss {
+:root .editioncrafter tei-gloss, :root body tei-gloss {
   /* Empty Rule Set */
 }
-tei-glyph {
+:root .editioncrafter tei-glyph, :root body tei-glyph {
   /* Empty Rule Set */
 }
-tei-glyphName {
+:root .editioncrafter tei-glyphName, :root body tei-glyphName {
   /* Empty Rule Set */
 }
-tei-gram {
+:root .editioncrafter tei-gram, :root body tei-gram {
   /* Empty Rule Set */
 }
-tei-gramGrp {
+:root .editioncrafter tei-gramGrp, :root body tei-gramGrp {
   /* Empty Rule Set */
 }
-tei-graph {
+:root .editioncrafter tei-graph, :root body tei-graph {
   /* Empty for now */
 }
-tei-graphic {
+:root .editioncrafter tei-graphic, :root body tei-graphic {
 }
-tei-group {
+:root .editioncrafter tei-group, :root body tei-group {
   /* Empty Rule Set */
 }
 /* h */
-tei-handDesc {
+:root .editioncrafter tei-handDesc, :root body tei-handDesc {
   /* Empty Rule Set */
 }
-tei-handNote {
+:root .editioncrafter tei-handNote, :root body tei-handNote {
   /* Empty Rule Set */
 }
-tei-handNotes {
+:root .editioncrafter tei-handNotes, :root body tei-handNotes {
   /* Empty Rule Set */
 }
-tei-handShift {
+:root .editioncrafter tei-handShift, :root body tei-handShift {
   /* Empty Rule Set */
 }
 /* Need head with TEI parent to distinguish from HTML head */
-tei-TEI tei-head {
+:root .editioncrafter tei-TEI tei-head, :root body tei-TEI tei-head {
   font-family: Arvo, sans-serif;
   font-weight: normal;
   text-align: center;
 }
-tei-head[type="sub-head"] {
+:root .editioncrafter tei-head[type="sub-head"], :root body tei-head[type="sub-head"] {
   display: block;
   font-size: 100%;
 }
-tei-head[type="main"] {
+:root .editioncrafter tei-head[type="main"], :root body tei-head[type="main"] {
   display: block;
   font-size: 150%;
 }
-tei-body > tei-head {
+:root .editioncrafter tei-body > tei-head, :root body tei-body > tei-head {
   font-size: 150%;
 }
-tei-div.textpart {
+:root .editioncrafter tei-div.textpart, :root body tei-div.textpart {
   display: none;
 }
-tei-div > tei-head {
+:root .editioncrafter tei-div > tei-head, :root body tei-div > tei-head {
   font-size: 150%;
 }
-tei-div > tei-div > tei-head {
+:root .editioncrafter tei-div > tei-div > tei-head, :root body tei-div > tei-div > tei-head {
   font-size: 150%;
 }
-tei-div > tei-div > tei-div > tei-head {
+:root .editioncrafter tei-div > tei-div > tei-div > tei-head, :root body tei-div > tei-div > tei-div > tei-head {
   font-size: 140%;
 }
-tei-div > tei-div > tei-div > tei-div > tei-head, list > tei-head {
+:root .editioncrafter tei-div > tei-div > tei-div > tei-div > tei-head, :root .editioncrafter list > tei-head, :root body tei-div > tei-div > tei-div > tei-div > tei-head, :root body list > tei-head {
   font-size: 130%;
 }
-tei-div > tei-div > tei-div > tei-div > tei-div > tei-head {
+:root .editioncrafter tei-div > tei-div > tei-div > tei-div > tei-div > tei-head, :root body tei-div > tei-div > tei-div > tei-div > tei-div > tei-head {
   font-size: 120%;
 }
-tei-div > tei-div > tei-div > tei-div > tei-div > tei-div tei-head {
+:root .editioncrafter tei-div > tei-div > tei-div > tei-div > tei-div > tei-div tei-head, :root body tei-div > tei-div > tei-div > tei-div > tei-div > tei-div tei-head {
   font-size: 110%;
 }
-tei-figure > tei-head {
+:root .editioncrafter tei-figure > tei-head, :root body tei-figure > tei-head {
   display: block;
   margin: 1.5em auto 1.5em auto;
   padding: .5em 1.5em 1.5em 1.5em;
@@ -667,496 +683,492 @@ tei-figure > tei-head {
   font-family: Georgia, Serif;
   font-size: 13pt;
 }
-tei-headItem {
+:root .editioncrafter tei-headItem, :root body tei-headItem {
   /* Empty Rule Set */
 }
-tei-headLabel {
+:root .editioncrafter tei-headLabel, :root body tei-headLabel {
   /* Empty Rule Set */
 }
-tei-height {
+:root .editioncrafter tei-height, :root body tei-height {
   /* Empty Rule Set */
 }
-tei-heraldry {
+:root .editioncrafter tei-heraldry, :root body tei-heraldry {
   /* Empty Rule Set */
 }
-tei-hi[rend="smallcaps"] {
+:root .editioncrafter tei-hi[rend="smallcaps"], :root body tei-hi[rend="smallcaps"] {
   font-variant: small-caps;
 }
-tei-hi[rend="caps"] {
+:root .editioncrafter tei-hi[rend="caps"], :root body tei-hi[rend="caps"] {
   font-weight:bold;
 }
-tei-hi[rend="italic"] {
+:root .editioncrafter tei-hi[rend="italic"], :root body tei-hi[rend="italic"] {
   font-style: italic;
 }
-tei-hi[rend="bold"] {
+:root .editioncrafter tei-hi[rend="bold"], :root body tei-hi[rend="bold"] {
   font-weight: bold;
 }
-tei-hi[rend="super"] {
+:root .editioncrafter tei-hi[rend="super"], :root body tei-hi[rend="super"] {
   vertical-align: super;
   font-size: 70%;
 }
-tei-hi {
+:root .editioncrafter tei-hi, :root body tei-hi {
   /* GLS: do we want to bold this or change the background color? */
 }
-tei-history {
+:root .editioncrafter tei-history, :root body tei-history {
   /* Empty Rule Set */
 }
-tei-hom {
+:root .editioncrafter tei-hom, :root body tei-hom {
   /* Empty Rule Set */
 }
-tei-hyph {
+:root .editioncrafter tei-hyph, :root body tei-hyph {
   /* Empty Rule Set */
 }
-tei-hyphenation {
+:root .editioncrafter tei-hyphenation, :root body tei-hyphenation {
   /* Empty Rule Set */
 }
 /* i */
-tei-iNode {
+:root .editioncrafter tei-iNode, :root body tei-iNode {
   /* Empty Rule Set */
 }
-tei-iType {
+:root .editioncrafter tei-iType, :root body tei-iType {
   /* Empty Rule Set */
 }
-tei-ident {
+:root .editioncrafter tei-ident, :root body tei-ident {
   font-family: Courier,monospace;
 }
-tei-idno {
+:root .editioncrafter tei-idno, :root body tei-idno {
   /* Empty Rule Set */
 }
-tei-if {
+:root .editioncrafter tei-if, :root body tei-if {
   /* Empty Rule Set */
 }
-tei-iff {
+:root .editioncrafter tei-iff, :root body tei-iff {
   /* Empty Rule Set */
 }
-tei-imprimatur {
+:root .editioncrafter tei-imprimatur, :root body tei-imprimatur {
   /* Empty Rule Set */
 }
-tei-imprint {
+:root .editioncrafter tei-imprint, :root body tei-imprint {
   /* Empty Rule Set */
 }
-tei-incident {
+:root .editioncrafter tei-incident, :root body tei-incident {
   /* Empty Rule Set */
 }
-tei-incipit {
+:root .editioncrafter tei-incipit, :root body tei-incipit {
   font-style: italic;
 }
-tei-index {
+:root .editioncrafter tei-index, :root body tei-index {
   /* Empty Rule Set */
 }
-tei-institution {
+:root .editioncrafter tei-institution, :root body tei-institution {
   /* Empty Rule Set */
 }
-tei-interaction {
+:root .editioncrafter tei-interaction, :root body tei-interaction {
   /* Empty Rule Set */
 }
-tei-interpGrp {
+:root .editioncrafter tei-interpGrp, :root body tei-interpGrp {
   /* Empty Rule Set */
 }
-tei-interpretation {
+:root .editioncrafter tei-interpretation, :root body tei-interpretation {
   /* Empty Rule Set */
 }
-tei-item {
+:root .editioncrafter tei-item, :root body tei-item {
   display: list-item;
   margin-left: 1em;
 }
-tei-cell item {
+:root .editioncrafter tei-cell item, :root body tei-cell item {
   margin-left: 1em;
 }
-
 /* j */
-tei-join {
+:root .editioncrafter tei-join, :root body tei-join {
   /* Empty Rule Set */
 }
-tei-joinGrp {
+:root .editioncrafter tei-joinGrp, :root body tei-joinGrp {
   /* Empty Rule Set */
 }
 /* k */
-tei-keywords {
+:root .editioncrafter tei-keywords, :root body tei-keywords {
   /* Empty Rule Set */
 }
-tei-kinesic {
+:root .editioncrafter tei-kinesic, :root body tei-kinesic {
   /* Empty Rule Set */
 }
 /* l */
-tei-item {
+:root .editioncrafter tei-item, :root body tei-item {
     display: block;
 }
-tei-item[rend="2em"] {
+:root .editioncrafter tei-item[rend="2em"], :root body tei-item[rend="2em"] {
     text-indent: 2em;
 }
-tei-l {
+:root .editioncrafter tei-l, :root body tei-l {
   display: block;
   width: 35em;
   font-size: 12pt;
 }
-tei-l[rend="2em"] {
+:root .editioncrafter tei-l[rend="2em"], :root body tei-l[rend="2em"] {
   display: block;
   text-indent: 2em;
 }
-tei-l[rend="4em"] {
+:root .editioncrafter tei-l[rend="4em"], :root body tei-l[rend="4em"] {
   display: block;
   text-indent: 4em;
 }
-tei-l[rend="6em"] {
+:root .editioncrafter tei-l[rend="6em"], :root body tei-l[rend="6em"] {
   display: block;
   text-indent: 6em;
 }
-tei-l[rend="8em"] {
+:root .editioncrafter tei-l[rend="8em"], :root body tei-l[rend="8em"] {
   display: block;
   text-indent: 8em;
 }
-tei-l[rend="10em"] {
+:root .editioncrafter tei-l[rend="10em"], :root body tei-l[rend="10em"] {
   display: block;
   text-indent: 10em;
 }
-tei-l[rend="12em"] {
+:root .editioncrafter tei-l[rend="12em"], :root body tei-l[rend="12em"] {
   display: block;
   text-indent: 12em;
 }
-tei-l[n]:after {
+:root .editioncrafter tei-l[n]:after, :root body tei-l[n]:after {
   font-weight: lighter;
   content: attr(n);
   float: right;
 }
-tei-lacunaEnd {
+:root .editioncrafter tei-lacunaEnd, :root body tei-lacunaEnd {
   /* Empty Rule Set */
 }
-tei-lacunaStart {
+:root .editioncrafter tei-lacunaStart, :root body tei-lacunaStart {
   /* Empty Rule Set */
 }
-tei-lang {
+:root .editioncrafter tei-lang, :root body tei-lang {
   /* Empty Rule Set */
 }
-tei-langKnowledge {
+:root .editioncrafter tei-langKnowledge, :root body tei-langKnowledge {
   /* Empty Rule Set */
 }
-tei-langKnown {
+:root .editioncrafter tei-langKnown, :root body tei-langKnown {
   /* Empty Rule Set */
 }
-tei-langUsage {
+:root .editioncrafter tei-langUsage, :root body tei-langUsage {
   /* Empty Rule Set */
 }
-tei-language {
+:root .editioncrafter tei-language, :root body tei-language {
   /* Empty Rule Set */
 }
-tei-layout {
+:root .editioncrafter tei-layout, :root body tei-layout {
   /* Empty Rule Set */
 }
-tei-layoutDesc {
+:root .editioncrafter tei-layoutDesc, :root body tei-layoutDesc {
   /* Empty Rule Set */
 }
-tei-lb {
+:root .editioncrafter tei-lb, :root body tei-lb {
   /* Empty Rule Set */
 }
-tei-lb:after {
+:root .editioncrafter tei-lb:after, :root body tei-lb:after {
   content: '\a';
   white-space: pre;
 }
-tei-lbl {
+:root .editioncrafter tei-lbl, :root body tei-lbl {
   /* Empty Rule Set */
 }
-tei-leaf {
+:root .editioncrafter tei-leaf, :root body tei-leaf {
   /* Empty Rule Set */
 }
-tei-app[data-tei-type=inline] tei-lem {
+:root .editioncrafter tei-app[data-tei-type=inline] tei-lem, :root body tei-app[data-tei-type=inline] tei-lem {
 }
-tei-lg {
+:root .editioncrafter tei-lg, :root body tei-lg {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-link {
+:root .editioncrafter tei-link, :root body tei-link {
   /* Empty Rule Set */
 }
-tei-linkGrp {
+:root .editioncrafter tei-linkGrp, :root body tei-linkGrp {
   /* Empty Rule Set */
 }
-tei-list {
+:root .editioncrafter tei-list, :root body tei-list {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
   list-style-type: none;
 }
-tei-item > tei-list {
+:root .editioncrafter tei-item > tei-list, :root body tei-item > tei-list {
   margin-top: 0;
 }
-tei-sourceDesc tei-list {
+:root .editioncrafter tei-sourceDesc tei-list, :root body tei-sourceDesc tei-list {
   list-style-type: none;
 }
-tei-sourceDesc > tei-list > tei-head {
+:root .editioncrafter tei-sourceDesc > tei-list > tei-head, :root body tei-sourceDesc > tei-list > tei-head {
   font-size: 140%;
   font-weight: bold;
 }
-tei-sourceDesc tei-list > tei-item {
+:root .editioncrafter tei-sourceDesc tei-list > tei-item, :root body tei-sourceDesc tei-list > tei-item {
   display: list-item;
 }
-
 /* Match only lists that are descendants of
 tei-text. Otherwise they show up in the header. */
-tei-text tei-list[type=simple] {
+:root .editioncrafter tei-text tei-list[type=simple], :root body tei-text tei-list[type=simple] {
   list-style-type: none;
 }
-tei-text tei-list[type=bulleted] {
+:root .editioncrafter tei-text tei-list[type=bulleted], :root body tei-text tei-list[type=bulleted] {
   list-style-type: disc;
 }
-tei-text tei-list[type=ordered] {
+:root .editioncrafter tei-text tei-list[type=ordered], :root body tei-text tei-list[type=ordered] {
   list-style-type: none;
   counter-reset: items 0;
 }
-tei-text tei-list[type=ordered] > tei-item {
+:root .editioncrafter tei-text tei-list[type=ordered] > tei-item, :root body tei-text tei-list[type=ordered] > tei-item {
   display: list-item;
   margin-left: 0;
 }
-tei-item > tei-list[type=ordered] {
+:root .editioncrafter tei-item > tei-list[type=ordered], :root body tei-item > tei-list[type=ordered] {
   margin-left: 1em;
 }
-tei-text tei-list[type=ordered] > item:before {
+:root .editioncrafter tei-text tei-list[type=ordered] > item:before, :root body tei-text tei-list[type=ordered] > item:before {
   counter-increment: items 1;
   content: counter(items, decimal) ". ";
 }
-tei-text tei-list[type=gloss] {
+:root .editioncrafter tei-text tei-list[type=gloss], :root body tei-text tei-list[type=gloss] {
   list-style-type: none;
 }
-tei-list[type="gloss"] > tei-label {
+:root .editioncrafter tei-list[type="gloss"] > tei-label, :root body tei-list[type="gloss"] > tei-label {
   display: block;
   margin-top: 0.25em;
   margin-bottom: 0.25em;
   font-weight: bold;
 }
-tei-list[type="gloss"] > tei-item {
+:root .editioncrafter tei-list[type="gloss"] > tei-item, :root body tei-list[type="gloss"] > tei-item {
   margin-left: 2em;
 }
-tei-item > tei-list[type=ordered] {
+:root .editioncrafter tei-item > tei-list[type=ordered], :root body tei-item > tei-list[type=ordered] {
   margin-left: 1em;
 }
-tei-listApp {
+:root .editioncrafter tei-listApp, :root body tei-listApp {
   display: block;
   margin: 1em;
   padding: 1em;
 }
-
-/* sourceDesc lists */
 /*tei-listBibl {
   display:block;
   list-style-type: none;
   margin-left: .5 em;
   margin-top: .5em;
 }*/
-tei-listBibl > tei-head {
+:root .editioncrafter tei-listBibl > tei-head, :root body tei-listBibl > tei-head {
   font-size: 120%;
   font-weight: bold;
 }
-tei-listBibl > tei-bibl {
+/* sourceDesc lists */
+:root .editioncrafter tei-listBibl > tei-bibl, :root body tei-listBibl > tei-bibl {
   display: list-item;
   margin-left: .5em;
 }
-tei-listWit {
+:root .editioncrafter tei-listWit, :root body tei-listWit {
   display:block;
   list-style-type: none;
   margin-left: .5em;
 }
-tei-listWit > tei-head {
+:root .editioncrafter tei-listWit > tei-head, :root body tei-listWit > tei-head {
   font-size: 120%;
   font-weight: bold;
 }
-tei-listWit > tei-witness {
+:root .editioncrafter tei-listWit > tei-witness, :root body tei-listWit > tei-witness {
   display: list-item;
   margin-left: 2em;
   text-indent: -1.1em;
 }
-tei-witness > tei-listWit {
+:root .editioncrafter tei-witness > tei-listWit, :root body tei-witness > tei-listWit {
   display: inline;
 }
-tei-witness > tei-listWit > tei-head {
+:root .editioncrafter tei-witness > tei-listWit > tei-head, :root body tei-witness > tei-listWit > tei-head {
   display: inline;
 }
-tei-witness > tei-listWit > tei-witness {
+:root .editioncrafter tei-witness > tei-listWit > tei-witness, :root body tei-witness > tei-listWit > tei-witness {
   display: inline;
 }
-tei-localName {
+:root .editioncrafter tei-localName, :root body tei-localName {
   /* Empty Rule Set */
 }
-tei-locale {
+:root .editioncrafter tei-locale, :root body tei-locale {
   /* Empty Rule Set */
 }
-tei-location {
+:root .editioncrafter tei-location, :root body tei-location {
   /* Empty Rule Set */
 }
-tei-locus {
+:root .editioncrafter tei-locus, :root body tei-locus {
   display: none;
 }
-tei-locusGrp {
+:root .editioncrafter tei-locusGrp, :root body tei-locusGrp {
   /* Empty Rule Set */
 }
 /* m */
-tei-m {
+:root .editioncrafter tei-m, :root body tei-m {
   /* Empty Rule Set */
 }
-tei-macroRef {
+:root .editioncrafter tei-macroRef, :root body tei-macroRef {
   /* Empty Rule Set NOT SURE WHAT EXACTLY*/
 }
-tei-macroSpec {
+:root .editioncrafter tei-macroSpec, :root body tei-macroSpec {
   /* dunno */
 }
-tei-mapping {
+:root .editioncrafter tei-mapping, :root body tei-mapping {
   /* not sure, maybe create rends for a few standard types, maybe hide */
 }
-tei-material {
+:root .editioncrafter tei-material, :root body tei-material {
   /* Empty Rule Set */
 }
-tei-measure {
+:root .editioncrafter tei-measure, :root body tei-measure {
   /* Empty Rule Set */
 }
-tei-measureGrp {
+:root .editioncrafter tei-measureGrp, :root body tei-measureGrp {
   /* probably want to display attributes, at least units and type */
 }
-tei-meeting {
+:root .editioncrafter tei-meeting, :root body tei-meeting {
   /*Block */
 }
-tei-memberOf {
+:root .editioncrafter tei-memberOf, :root body tei-memberOf {
   /* Empty Rule Set */
 }
-tei-mentioned {
+:root .editioncrafter tei-mentioned, :root body tei-mentioned {
   /* think do nothing, not real clear on function, maybe hide? */
 }
-tei-metDecl {
+:root .editioncrafter tei-metDecl, :root body tei-metDecl {
   /* Empty Rule Set */
 }
-tei-metSym {
+:root .editioncrafter tei-metSym, :root body tei-metSym {
   /* Empty Rule Set */
 }
-tei-milestone {
+:root .editioncrafter tei-milestone, :root body tei-milestone {
   display: none;
   margin-left: auto;
   margin-right: auto;
   text-align: center;
 }
-tei-milestone:before {
+:root .editioncrafter tei-milestone:before, :root body tei-milestone:before {
   /*content: "* * * * *";*/
 }
-tei-moduleRef {
+:root .editioncrafter tei-moduleRef, :root body tei-moduleRef {
   /* probably hide, not sure how we want to deal */
 }
-tei-moduleSpec {
+:root .editioncrafter tei-moduleSpec, :root body tei-moduleSpec {
   /* probably hide, not sure how we want to deal */
 }
-tei-monogr {
+:root .editioncrafter tei-monogr, :root body tei-monogr {
   /* block with space above, below */
 }
-tei-mood {
+:root .editioncrafter tei-mood, :root body tei-mood {
   /* Empty Rule Set */
 }
-tei-move {
+:root .editioncrafter tei-move, :root body tei-move {
   /* not sure, block, maybe just ital, maybe in parenths*/
 }
-tei-msContents {
+:root .editioncrafter tei-msContents, :root body tei-msContents {
   /* inline */
 }
-tei-msDesc {
+:root .editioncrafter tei-msDesc, :root body tei-msDesc {
   /* block with space above, below */
 }
-tei-msIdentifier {
+:root .editioncrafter tei-msIdentifier, :root body tei-msIdentifier {
   /* block */
 }
-tei-msItem {
+:root .editioncrafter tei-msItem, :root body tei-msItem {
   /* block */
 }
-tei-msItemStruct {
+:root .editioncrafter tei-msItemStruct, :root body tei-msItemStruct {
   /* block */
 }
-tei-msName {
+:root .editioncrafter tei-msName, :root body tei-msName {
   /* Empty Rule Set */
 }
-tei-msPart {
+:root .editioncrafter tei-msPart, :root body tei-msPart {
   /* not sure, think block */
 }
-tei-musicNotation {
+:root .editioncrafter tei-musicNotation, :root body tei-musicNotation {
   font-weight: bold;
 }
-tei-musicNotation:before {
+:root .editioncrafter tei-musicNotation:before, :root body tei-musicNotation:before {
   font-weight: bold;
   content: "Musical Notation: ";
 }
-tei-name {
+:root .editioncrafter tei-name, :root body tei-name {
   color: blue;
   cursor: pointer;
 }
-tei-nameLink {
+:root .editioncrafter tei-nameLink, :root body tei-nameLink {
   /* Empty Rule Set */
 }
-tei-namespace {
+:root .editioncrafter tei-namespace, :root body tei-namespace {
   /* not sure, hide? */
 }
-tei-nationality {
+:root .editioncrafter tei-nationality, :root body tei-nationality {
   /* Empty Rule Set */
 }
-tei-node {
+:root .editioncrafter tei-node, :root body tei-node {
   display: none;
 }
-tei-normalization {
+:root .editioncrafter tei-normalization, :root body tei-normalization {
   /* Empty Rule Set */
 }
-
-tei-notesStmt {
+:root .editioncrafter tei-notesStmt, :root body tei-notesStmt {
   /* do we want to box each individual <note> if they're in a <notesStmt>? */
   display: none;
 }
-tei-num {
+:root .editioncrafter tei-num, :root body tei-num {
   /* Empty Rule Set */
 }
-tei-number {
+:root .editioncrafter tei-number, :root body tei-number {
   /* Empty Rule Set */
 }
-tei-numeric {
+:root .editioncrafter tei-numeric, :root body tei-numeric {
   /* not sure, depends how we're dealing with <f>'s */
 }
-tei-nym {
+:root .editioncrafter tei-nym, :root body tei-nym {
   /* not really sure here */
 }
 /* o */
-tei-oRef {
+:root .editioncrafter tei-oRef, :root body tei-oRef {
   /* not sure, think do nothing */
 }
-tei-oVar {
+:root .editioncrafter tei-oVar, :root body tei-oVar {
   font-style: italic;
 }
-tei-objectDesc {
+:root .editioncrafter tei-objectDesc, :root body tei-objectDesc {
   /* Empty Rule Set */
 }
-tei-objectType {
+:root .editioncrafter tei-objectType, :root body tei-objectType {
   /* Empty Rule Set */
 }
-tei-occupation {
+:root .editioncrafter tei-occupation, :root body tei-occupation {
   /* Empty Rule Set */
 }
-tei-offset {
+:root .editioncrafter tei-offset, :root body tei-offset {
   /* Empty Rule Set */
 }
-tei-opener {
+:root .editioncrafter tei-opener, :root body tei-opener {
   /* Empty Rule Set */
 }
-tei-org {
+:root .editioncrafter tei-org, :root body tei-org {
   /* Empty Rule Set */
 }
-tei-orgName {
+:root .editioncrafter tei-orgName, :root body tei-orgName {
   /* Empty Rule Set */
 }
-tei-origDate {
+:root .editioncrafter tei-origDate, :root body tei-origDate {
   /* Empty Rule Set */
 }
-tei-origPlace {
+:root .editioncrafter tei-origPlace, :root body tei-origPlace {
   font-weight: bold;
 }
-tei-origPlace:before {
+:root .editioncrafter tei-origPlace:before, :root body tei-origPlace:before {
   font-weight: bold;
   content: "Place of Origin: ";
 }
-tei-origin {
+:root .editioncrafter tei-origin, :root body tei-origin {
   /* Empty Rule Set */
 }
 /* p */
-tei-p {
+:root .editioncrafter tei-p, :root body tei-p {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
@@ -1164,28 +1176,28 @@ tei-p {
   font-size: 12pt;
   line-height: 1.42;
 }
-tei-p[rend="center"] {
+:root .editioncrafter tei-p[rend="center"], :root body tei-p[rend="center"] {
   text-align: center;
 }
-tei-head[rend="center"] {
+:root .editioncrafter tei-head[rend="center"], :root body tei-head[rend="center"] {
   text-align: center;
 }
-tei-availability > p:first-child {
+:root .editioncrafter tei-availability > p:first-child, :root body tei-availability > p:first-child {
   margin-top: 0em;
 }
-tei-pRef {
+:root .editioncrafter tei-pRef, :root body tei-pRef {
   /* rend attribute target */
 }
-tei-pVar {
+:root .editioncrafter tei-pVar, :root body tei-pVar {
   /* rend attribute target */
 }
-tei-particDesc {
+:root .editioncrafter tei-particDesc, :root body tei-particDesc {
   /* Empty Rule Set */
 }
-tei-pause {
+:root .editioncrafter tei-pause, :root body tei-pause {
   /* Empty Rule Set*/
 }
-tei-pb {
+:root .editioncrafter tei-pb, :root body tei-pb {
 
 }
 /*
@@ -1193,524 +1205,522 @@ tei-pb:before {
 tei-	content: "[page:\a0" attr(n) "]";
 }
 tei-*/
-tei-pc {
+:root .editioncrafter tei-pc, :root body tei-pc {
   /* Empty Rule Set */
 }
-tei-per {
+:root .editioncrafter tei-per, :root body tei-per {
   /* don't know, check back */
 }
-tei-performance {
+:root .editioncrafter tei-performance, :root body tei-performance {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-persName {
+:root .editioncrafter tei-persName, :root body tei-persName {
   /* Empty Rule Set */
 }
-tei-person {
+:root .editioncrafter tei-person, :root body tei-person {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-personGrp {
+:root .editioncrafter tei-personGrp, :root body tei-personGrp {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-phr {
+:root .editioncrafter tei-phr, :root body tei-phr {
   /* Empty Rule Set */
 }
-tei-physDesc {
+:root .editioncrafter tei-physDesc, :root body tei-physDesc {
   /* Empty Rule Set */
 }
-tei-place {
+:root .editioncrafter tei-place, :root body tei-place {
   /* Empty Rule Set */
 }
-tei-placeName {
+:root .editioncrafter tei-placeName, :root body tei-placeName {
   /* Empty Rule Set */
 }
-tei-population {
+:root .editioncrafter tei-population, :root body tei-population {
   /* dunno with this one */
 }
-tei-pos {
+:root .editioncrafter tei-pos, :root body tei-pos {
   /* Empty Rule Set */
 }
-tei-postBox {
+:root .editioncrafter tei-postBox, :root body tei-postBox {
   /* Empty Rule Set */
 }
-tei-postCode {
+:root .editioncrafter tei-postCode, :root body tei-postCode {
   /* Empty Rule Set */
 }
-tei-postscript {
+:root .editioncrafter tei-postscript, :root body tei-postscript {
   display: block;
   margin-top: 2em;
 }
-tei-precision {
+:root .editioncrafter tei-precision, :root body tei-precision {
   /* Empty Rule Set */
 }
-tei-preparedness {
+:root .editioncrafter tei-preparedness, :root body tei-preparedness {
   /* Empty Rule Set */
 }
-tei-principal {
+:root .editioncrafter tei-principal, :root body tei-principal {
   font-weight: bold;
 }
-tei-principal:before {
+:root .editioncrafter tei-principal:before, :root body tei-principal:before {
   font-weight: bold;
   content: "Principal: ";
 }
-tei-profileDesc {
+:root .editioncrafter tei-profileDesc, :root body tei-profileDesc {
   display: none;
 }
-tei-projectDesc {
+:root .editioncrafter tei-projectDesc, :root body tei-projectDesc {
   /* Empty Rule Set */
 }
-tei-prologue {
+:root .editioncrafter tei-prologue, :root body tei-prologue {
   /* Empty Rule Set */
 }
-tei-pron {
+:root .editioncrafter tei-pron, :root body tei-pron {
   /* Empty Rule Set */
 }
-tei-provenance {
+:root .editioncrafter tei-provenance, :root body tei-provenance {
   /* inline */
 }
-tei-pubPlace {
+:root .editioncrafter tei-pubPlace, :root body tei-pubPlace {
   /* Empty Rule Set */
 }
-tei-publicationStmt > * {
+:root .editioncrafter tei-publicationStmt > *, :root body tei-publicationStmt > * {
   display: none;
 }
-tei-publicationStmt {
+:root .editioncrafter tei-publicationStmt, :root body tei-publicationStmt {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-publicationStmt > date {
+:root .editioncrafter tei-publicationStmt > date, :root body tei-publicationStmt > date {
   display: none;
 }
-tei-publicationStmt > publisher {
+:root .editioncrafter tei-publicationStmt > publisher, :root body tei-publicationStmt > publisher {
   display: none;
 }
-tei-purpose {
+:root .editioncrafter tei-purpose, :root body tei-purpose {
   /* Empty Rule Set */
 }
 /* q */
-tei-q {
+:root .editioncrafter tei-q, :root body tei-q {
   quotes: "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d";
 }
-tei-q:before {
+:root .editioncrafter tei-q:before, :root body tei-q:before {
   content: "";
 }
-tei-q:after {
+:root .editioncrafter tei-q:after, :root body tei-q:after {
   content: "";
 }
-tei-q[data-tei-next]:after {
+:root .editioncrafter tei-q[data-tei-next]:after, :root body tei-q[data-tei-next]:after {
   content: "" !important;
 }
-tei-q[data-tei-prev]:before {
+:root .editioncrafter tei-q[data-tei-prev]:before, :root body tei-q[data-tei-prev]:before {
   content: "" !important;
 }
-tei-quotation {
+:root .editioncrafter tei-quotation, :root body tei-quotation {
   /* Empty Rule Set */
 }
-tei-quote {
+:root .editioncrafter tei-quote, :root body tei-quote {
   quotes: "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d";
 }
-tei-quote:before {
+:root .editioncrafter tei-quote:before, :root body tei-quote:before {
   content: open-quote;
 }
-tei-quote:after {
+:root .editioncrafter tei-quote:after, :root body tei-quote:after {
   content: close-quote;
 }
-tei-quote[next]:after {
+:root .editioncrafter tei-quote[next]:after, :root body tei-quote[next]:after {
   content: "" !important;
 }
-tei-quote[prev]:before {
+:root .editioncrafter tei-quote[prev]:before, :root body tei-quote[prev]:before {
   content: "" !important;
 }
 /* r */
-tei-app tei-rdg {
+:root .editioncrafter tei-app tei-rdg, :root body tei-app tei-rdg {
   /*perhaps choice */
   content: "" !important;
 }
-
-tei-metamark[rend="caret"] {
+:root .editioncrafter tei-metamark[rend="caret"], :root body tei-metamark[rend="caret"] {
   vertical-align: sub;
 }
-
-tei-rdgGrp {
+:root .editioncrafter tei-rdgGrp, :root body tei-rdgGrp {
   /* Empty Rule Set */
 }
-tei-re {
+:root .editioncrafter tei-re, :root body tei-re {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
 }
-tei-recordHist {
+:root .editioncrafter tei-recordHist, :root body tei-recordHist {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-recording {
+:root .editioncrafter tei-recording, :root body tei-recording {
   /* not sure here, only in header? */
 }
-tei-recordingStmt {
+:root .editioncrafter tei-recordingStmt, :root body tei-recordingStmt {
   /* Empty Rule Set */
 }
-tei-ref {
+:root .editioncrafter tei-ref, :root body tei-ref {
   color: #5f0000;
   text-decoration: underline;
   cursor: pointer;
 }
-tei-region {
+:root .editioncrafter tei-region, :root body tei-region {
   /* Empty Rule Set */
 }
-tei-relatedItem {
+:root .editioncrafter tei-relatedItem, :root body tei-relatedItem {
   /* Empty Rule Set */
 }
-tei-relation {
+:root .editioncrafter tei-relation, :root body tei-relation {
   /* Don't Know*/
 }
-tei-relationGrp {
+:root .editioncrafter tei-relationGrp, :root body tei-relationGrp {
   /* Empty Rule Set */
 }
-tei-remarks {
+:root .editioncrafter tei-remarks, :root body tei-remarks {
   font-weight: bold;
 }
-tei-remarks:before {
+:root .editioncrafter tei-remarks:before, :root body tei-remarks:before {
   font-weight: bold;
   content: "remarks: ";
 }
-tei-rendition {
+:root .editioncrafter tei-rendition, :root body tei-rendition {
   /*Don't remember what we decided to do with this*/
 }
-tei-repository {
+:root .editioncrafter tei-repository, :root body tei-repository {
   /* Empty Rule Set */
 }
-tei-residence {
+:root .editioncrafter tei-residence, :root body tei-residence {
   /* Empty Rule Set */
 }
-tei-resp {
+:root .editioncrafter tei-resp, :root body tei-resp {
   /* Empty Rule Set */
 }
-tei-respStmt {
+:root .editioncrafter tei-respStmt, :root body tei-respStmt {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
 }
 /* hide */
-tei-restore {
+:root .editioncrafter tei-restore, :root body tei-restore {
   /* footnote or sidenote perhaps*/
 }
-tei-revisionDesc {
+:root .editioncrafter tei-revisionDesc, :root body tei-revisionDesc {
   display: none;
 }
-tei-rhyme {
+:root .editioncrafter tei-rhyme, :root body tei-rhyme {
   /* Empty Rule Set */
 }
-tei-role {
+:root .editioncrafter tei-role, :root body tei-role {
   /* put on same line as roledesc? */
 }
-tei-roleDesc {
+:root .editioncrafter tei-roleDesc, :root body tei-roleDesc {
   /* put on same line as role */
 }
-tei-roleName {
+:root .editioncrafter tei-roleName, :root body tei-roleName {
   /* Empty Rule Set */
 }
-tei-root {
+:root .editioncrafter tei-root, :root body tei-root {
   /* don't know */
 }
-tei-row {
+:root .editioncrafter tei-row, :root body tei-row {
   display: table-row;
 }
-tei-rs {
+:root .editioncrafter tei-rs, :root body tei-rs {
   /* Empty Rule Set */
 }
-/*label*/
-/* s */
 /* When TEI document is embedded in HTML page,
    TEI's <s> element can be interpreted by
    browser as HTML <s>, which results in
    a strike-through from the "user agent"
    styles. */
-tei-s {
+:root .editioncrafter tei-s, :root body tei-s {
   text-decoration: none;
 }
-tei-said {
+/* s */
+:root .editioncrafter tei-said, :root body tei-said {
   /* Empty Rule Set */
 }
-tei-salute {
+/*label*/
+:root .editioncrafter tei-salute, :root body tei-salute {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-samplingDecl {
+:root .editioncrafter tei-samplingDecl, :root body tei-samplingDecl {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
 }
-tei-schemaSpec {
+:root .editioncrafter tei-schemaSpec, :root body tei-schemaSpec {
   /*NOT SURE, talk over with group */
 }
-tei-scriptDesc {
+:root .editioncrafter tei-scriptDesc, :root body tei-scriptDesc {
   /*NOT SURE, talk over with group */
 }
-tei-scriptNote {
+:root .editioncrafter tei-scriptNote, :root body tei-scriptNote {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-scriptStmt {
+:root .editioncrafter tei-scriptStmt, :root body tei-scriptStmt {
   /* not sure */
 }
-tei-seal {
+:root .editioncrafter tei-seal, :root body tei-seal {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
 }
-tei-seal:before {
+:root .editioncrafter tei-seal:before, :root body tei-seal:before {
   font-weight: bold;
   content: "Seal: ";
 }
-tei-sealDesc {
+:root .editioncrafter tei-sealDesc, :root body tei-sealDesc {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-secFol:before {
+:root .editioncrafter tei-secFol:before, :root body tei-secFol:before {
   font-weight: bold;
   content: "Second Folio: ";
 }
-tei-secl {
+:root .editioncrafter tei-secl, :root body tei-secl {
 }
-tei-secl>*:first-child:before {
+:root .editioncrafter tei-secl>*:first-child:before, :root body tei-secl>*:first-child:before {
   content: "\a[";
   white-space: pre;
 }
-tei-secl>*:last-child:after {
+:root .editioncrafter tei-secl>*:last-child:after, :root body tei-secl>*:last-child:after {
   content: "]\a\a";
   white-space: pre;
 }
-tei-seg {
+:root .editioncrafter tei-seg, :root body tei-seg {
   /* Empty Set Rule */
   outline: 0px solid transparent;
 }
-tei-segmentation {
+:root .editioncrafter tei-segmentation, :root body tei-segmentation {
   /* Empty Rule Set */
 }
-tei-sense {
+:root .editioncrafter tei-sense, :root body tei-sense {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
 }
-tei-series {
+:root .editioncrafter tei-series, :root body tei-series {
   /* treat same as seriesstmt? */
 }
-tei-seriesStmt {
+:root .editioncrafter tei-seriesStmt, :root body tei-seriesStmt {
   display: none;
 }
-tei-set {
+:root .editioncrafter tei-set, :root body tei-set {
   /* Empty Set Rule */
 }
-tei-setting {
+:root .editioncrafter tei-setting, :root body tei-setting {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
 }
-tei-settingDesc {
+:root .editioncrafter tei-settingDesc, :root body tei-settingDesc {
   /* Empty Set Rule */
 }
-tei-settlement {
+:root .editioncrafter tei-settlement, :root body tei-settlement {
   /* Empty Set Rule */
 }
-tei-sex {
+:root .editioncrafter tei-sex, :root body tei-sex {
   /* Empty Rule Set */
 }
-tei-shift {
+:root .editioncrafter tei-shift, :root body tei-shift {
   /* seems a bit to complex to do anything with */
 }
-tei-sic {
+:root .editioncrafter tei-sic, :root body tei-sic {
   /* rend as choice when contained within a choice tag, perhaps as label with parenthesis after when alone */
 }
-tei-signatures {
+:root .editioncrafter tei-signatures, :root body tei-signatures {
   /* DON't KNOW, look again later */
 }
-tei-signed {
+:root .editioncrafter tei-signed, :root body tei-signed {
   display: block;
   margin-top: 2em;
   /*should make name a block when contained within  */
 }
-tei-soCalled {
+:root .editioncrafter tei-soCalled, :root body tei-soCalled {
   quotes: "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d";
 }
-tei-soCalled:before {
+:root .editioncrafter tei-soCalled:before, :root body tei-soCalled:before {
   content: open-quote;
 }
-tei-soCalled:after {
+:root .editioncrafter tei-soCalled:after, :root body tei-soCalled:after {
   content: close-quote;
 }
-tei-soCalled[data-tei-next]:after {
+:root .editioncrafter tei-soCalled[data-tei-next]:after, :root body tei-soCalled[data-tei-next]:after {
   content: "" !important;
 }
-tei-soCalled[data-tei-prev]:before {
+:root .editioncrafter tei-soCalled[data-tei-prev]:before, :root body tei-soCalled[data-tei-prev]:before {
   content: "" !important;
 }
-tei-socecStatus {
+:root .editioncrafter tei-socecStatus, :root body tei-socecStatus {
   /* Empty Set Rule */
 }
-tei-sound {
+:root .editioncrafter tei-sound, :root body tei-sound {
   font-style: italic;
 }
-tei-source {
+:root .editioncrafter tei-source, :root body tei-source {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
 }
-tei-sourceDesc {
+:root .editioncrafter tei-sourceDesc, :root body tei-sourceDesc {
   display: none;
 }
-tei-sp {
+:root .editioncrafter tei-sp, :root body tei-sp {
   /*empty rule set*/
 }
-tei-space:before {
+:root .editioncrafter tei-space:before, :root body tei-space:before {
   font-weight: bold;
   content: "";
 }
-tei-span[data-tei-data-n]:before {
+:root .editioncrafter tei-span[data-tei-data-n]:before, :root body tei-span[data-tei-data-n]:before {
   content: attr(data-n);
 }
-tei-TEI tei-span {
+:root .editioncrafter tei-TEI tei-span, :root body tei-TEI tei-span {
   /*no rules yet */
 }
-tei-TEI tei-egXML tei-span {
+:root .editioncrafter tei-TEI tei-egXML tei-span, :root body tei-TEI tei-egXML tei-span {
   display: inline;
 }
-tei-spanGrp {
+:root .editioncrafter tei-spanGrp, :root body tei-spanGrp {
   /* NOT SURE, look back on */
 }
-tei-speaker {
+:root .editioncrafter tei-speaker, :root body tei-speaker {
   font-weight: bold;
   margin-right: 0;
 }
-tei-specDesc {
+:root .editioncrafter tei-specDesc, :root body tei-specDesc {
   /* NOT SURE, look back on */
 }
-tei-specGrp {
+:root .editioncrafter tei-specGrp, :root body tei-specGrp {
   /* NOT SURE, look back on */
 }
-tei-specGrpRef {
+:root .editioncrafter tei-specGrpRef, :root body tei-specGrpRef {
   /* NOT SURE, look back on */
 }
-tei-specList {
+:root .editioncrafter tei-specList, :root body tei-specList {
   /* Empty Set Rule */
 }
-tei-sponsor {
+:root .editioncrafter tei-sponsor, :root body tei-sponsor {
   display: block;
   margin-top: 0;
   margin-bottom: 0;
   /* Block element, maybe labeled  */
 }
-tei-sponsor:before {
+:root .editioncrafter tei-sponsor:before, :root body tei-sponsor:before {
   font-weight: bold;
   content: "Sponsor:";
 }
-tei-stage {
+:root .editioncrafter tei-stage, :root body tei-stage {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
   font-style: italic;
 }
-tei-stamp {
+:root .editioncrafter tei-stamp, :root body tei-stamp {
   display: block;
   margin-top: 1em;
   margin-bottom: 1em;
 }
-tei-stamp:before {
+:root .editioncrafter tei-stamp:before, :root body tei-stamp:before {
   font-weight: bold;
   content: "Stamped: ";
 }
-tei-state {
+:root .editioncrafter tei-state, :root body tei-state {
   /* Empty Set Rule */
 }
-tei-stdVals {
+:root .editioncrafter tei-stdVals, :root body tei-stdVals {
   /* Empty Set Rule */
 }
-tei-street {
+:root .editioncrafter tei-street, :root body tei-street {
   /* Empty Set Rule */
 }
-tei-stress {
+:root .editioncrafter tei-stress, :root body tei-stress {
   /* Empty Set Rule */
 }
-tei-string {
+:root .editioncrafter tei-string, :root body tei-string {
   /* Empty Set Rule */
 }
-tei-stringVal {
+:root .editioncrafter tei-stringVal, :root body tei-stringVal {
   /* doesn't seem to be part of tei 5 */
 }
-tei-subc {
+:root .editioncrafter tei-subc, :root body tei-subc {
   /* Empty Set Rule */
 }
-tei-subst {
+:root .editioncrafter tei-subst, :root body tei-subst {
   /* Empty Set Rule */
 }
-tei-summary {
+:root .editioncrafter tei-summary, :root body tei-summary {
   /* Empty Set Rule */
 }
-tei-superEntry {
+:root .editioncrafter tei-superEntry, :root body tei-superEntry {
   /* Block with space above and below, maybe have no block and space for <entry> when contained by this element */
 }
-tei-supplied {
+:root .editioncrafter tei-supplied, :root body tei-supplied {
   /* not sure on this one, seems like we should indicate somehow. Is there a standard way to do this? */
 }
-tei-support {
+:root .editioncrafter tei-support, :root body tei-support {
   /* Empty Set Rule */
 }
-tei-supportDesc {
+:root .editioncrafter tei-supportDesc, :root body tei-supportDesc {
   /* do nothing with or maybe block */
 }
-tei-surface {
+:root .editioncrafter tei-surface, :root body tei-surface {
   /* choice */
 }
-tei-surname {
+:root .editioncrafter tei-surname, :root body tei-surname {
   /* Empty Set Rule */
 }
-tei-surplus {
+:root .editioncrafter tei-surplus, :root body tei-surplus {
 }
-tei-surplus>*:first-child:before {
+:root .editioncrafter tei-surplus>*:first-child:before, :root body tei-surplus>*:first-child:before {
   content: "\a[";
   white-space: pre;
 }
-tei-surplus>*:last-child:after {
+:root .editioncrafter tei-surplus>*:last-child:after, :root body tei-surplus>*:last-child:after {
   content: "]\a\a";
   white-space: pre;
 }
-tei-surrogates {
+:root .editioncrafter tei-surrogates, :root body tei-surrogates {
   /*Empty Rule Set */
 }
-tei-syll {
+:root .editioncrafter tei-syll, :root body tei-syll {
   /* Empty Set Rule */
 }
-tei-symbol {
+:root .editioncrafter tei-symbol, :root body tei-symbol {
   /* Empty Set Rule */
 }
 /* t */
-tei-TEI {
+:root .editioncrafter tei-TEI, :root body tei-TEI {
   display: block;
 }
-tei-table {
+:root .editioncrafter tei-table, :root body tei-table {
   border-collapse: separate;
   border-spacing: 2px;
 }
 /* Why is this selector "TEI table" instead of just "table"? */
-tei-TEI tei-table {
+:root .editioncrafter tei-TEI tei-table, :root body tei-TEI tei-table {
   display: block;
   margin-top: 2em;
   margin-bottom: 2em;
   font-size: 12pt;
 }
-tei-table > head {
+:root .editioncrafter tei-table > head, :root body tei-table > head {
   text-align: center;
 }
-tei-teiHeader {
+:root .editioncrafter tei-teiHeader, :root body tei-teiHeader {
   display: none;
   /*
 tei-border-radius: 15px;
@@ -1720,7 +1730,7 @@ tei-
   margin-top: 2em;
   margin-bottom: 2em;*/
 }
-tei-TEI > tei-text {
+:root .editioncrafter tei-TEI > tei-text, :root body tei-TEI > tei-text {
   display: block;
   /*
 tei-border-radius: 15px;
@@ -1729,140 +1739,138 @@ tei-background:white;
 tei-*/
   line-height: 1.5;
 }
-tei-textClass {
+:root .editioncrafter tei-textClass, :root body tei-textClass {
   display: none;
 }
-tei-textDesc {
+:root .editioncrafter tei-textDesc, :root body tei-textDesc {
   display: none;
 }
-/* title */
 /* Need TEI ancestor to distinguish TEI title from HTML title */
-tei-TEI tei-title {
+:root .editioncrafter tei-TEI tei-title, :root body tei-TEI tei-title {
   display: inline;
 }
-tei-TEI tei-title[level=a] {
+/* title */
+:root .editioncrafter tei-TEI tei-title[level=a], :root body tei-TEI tei-title[level=a] {
   quotes: "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d" "\2018" "\2019" "\201c" "\201d";
 }
-tei-TEI tei-title[level=a]:before {
+:root .editioncrafter tei-TEI tei-title[level=a]:before, :root body tei-TEI tei-title[level=a]:before {
   content: open-quote;
 }
-tei-TEI tei-title[level=a]:after {
+:root .editioncrafter tei-TEI tei-title[level=a]:after, :root body tei-TEI tei-title[level=a]:after {
   content: close-quote;
 }
-tei-TEI tei-title[level=a][next]:after {
+:root .editioncrafter tei-TEI tei-title[level=a][next]:after, :root body tei-TEI tei-title[level=a][next]:after {
   content: "" !important;
 }
-tei-TEI tei-title[level=a][prev]:before {
+:root .editioncrafter tei-TEI tei-title[level=a][prev]:before, :root body tei-TEI tei-title[level=a][prev]:before {
   content: "" !important;
 }
-tei-title[level=m] {
+:root .editioncrafter tei-title[level=m], :root body tei-title[level=m] {
   font-style: italic;
 }
-tei-titleStmt > tei-title {
+:root .editioncrafter tei-titleStmt > tei-title, :root body tei-titleStmt > tei-title {
   display: block;
   font-family: Arvo, sans-serif;
   font-weight: normal;
   font-weight: bold !important;
   font-size: 150%;
 }
-tei-typeDesc {
+:root .editioncrafter tei-typeDesc, :root body tei-typeDesc {
   display: none;
 }
 /* u */
-tei-u:before {
+:root .editioncrafter tei-u:before, :root body tei-u:before {
   content: "-";
 }
-tei-unicodeName {
+:root .editioncrafter tei-unicodeName, :root body tei-unicodeName {
   /* Empty Rule Set */
 }
-tei-usg {
+:root .editioncrafter tei-usg, :root body tei-usg {
   /* Empty Rule Set */
 }
 /* v */
-tei-vAlt {
+:root .editioncrafter tei-vAlt, :root body tei-vAlt {
   /* Empty Rule Set */
 }
-tei-vColl {
+:root .editioncrafter tei-vColl, :root body tei-vColl {
   /* Empty Rule Set */
 }
-tei-vDefault {
+:root .editioncrafter tei-vDefault, :root body tei-vDefault {
   /* Empty Rule Set */
 }
-tei-vLabel {
+:root .editioncrafter tei-vLabel, :root body tei-vLabel {
   /* Empty Rule Set */
 }
-tei-vMerge {
+:root .editioncrafter tei-vMerge, :root body tei-vMerge {
   /* Empty Rule Set */
 }
-tei-vNot {
+:root .editioncrafter tei-vNot, :root body tei-vNot {
   /* Empty Rule Set */
 }
-tei-vRange {
+:root .editioncrafter tei-vRange, :root body tei-vRange {
   /* Empty Rule Set */
 }
-tei-val {
+:root .editioncrafter tei-val, :root body tei-val {
   /* Empty Rule Set */
 }
-tei-valDesc {
+:root .editioncrafter tei-valDesc, :root body tei-valDesc {
   /* Empty Rule Set */
 }
-tei-valItem {
+:root .editioncrafter tei-valItem, :root body tei-valItem {
   /* Empty Rule Set */
 }
-tei-valList {
+:root .editioncrafter tei-valList, :root body tei-valList {
   /* Empty Rule Set */
 }
-tei-value {
+:root .editioncrafter tei-value, :root body tei-value {
   /* Empty Rule Set */
 }
-tei-variantEncoding {
+:root .editioncrafter tei-variantEncoding, :root body tei-variantEncoding {
   /* Empty Rule Set */
 }
-tei-view {
+:root .editioncrafter tei-view, :root body tei-view {
   font-style: italic;
 }
-tei-vocal {
+:root .editioncrafter tei-vocal, :root body tei-vocal {
   /* Empty Rule Set */
 }
 /* w */
-tei-w {
+:root .editioncrafter tei-w, :root body tei-w {
   /* Empty Rule Set */
 }
-tei-watermark {
+:root .editioncrafter tei-watermark, :root body tei-watermark {
   /* Empty Rule Set */
 }
-tei-when {
+:root .editioncrafter tei-when, :root body tei-when {
   /* Empty Rule Set */
 }
-tei-width {
+:root .editioncrafter tei-width, :root body tei-width {
   /* Empty Rule Set */
 }
-tei-wit {
+:root .editioncrafter tei-wit, :root body tei-wit {
   /* Empty Rule Set */
   display: none;
 }
-tei-witDetail {
+:root .editioncrafter tei-witDetail, :root body tei-witDetail {
   display:none;
   /* Empty Rule Set */
 }
-tei-witEnd {
+:root .editioncrafter tei-witEnd, :root body tei-witEnd {
   /* Empty Rule Set */
 }
-tei-witStart {
+:root .editioncrafter tei-witStart, :root body tei-witStart {
   /* Empty Rule Set */
 }
-tei-writing {
+:root .editioncrafter tei-writing, :root body tei-writing {
   /* Empty Rule Set */
 }
 /* x */
-tei-xr {
+:root .editioncrafter tei-xr, :root body tei-xr {
   /* Empty Rule Set */
 }
 /* z */
-tei-zone {
+:root .editioncrafter tei-zone, :root body tei-zone {
   /* Empty Rule Set */
-}
-
 }
 /* Language attributes can also be set on the page's root or body. */
 html[lang="ar"],
