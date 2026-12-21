@@ -1,4 +1,11 @@
 /* Add TEI overrides inside this wrapper to outrank EditionCrafter's built-in styles. */
+/* Georgia's upright [ ] : for use in italic labels, so that only the words are italic */
+@font-face {
+  font-family: "Upright Brackets";
+  font-style: italic;
+  src: local("Georgia"), local("Georgia Regular");
+  unicode-range: U+005B, U+005D, U+003A;
+}
 /* render Arabic, Persian, Ottoman, Hebrew  as rtl */
 :root .editioncrafter [lang = "ar"],
 :root .editioncrafter [lang = "ota"],
@@ -102,6 +109,21 @@
 :root .editioncrafter tei-add[place=inline]:after, :root body tei-add[place=inline]:after {
   content: none;
   display: block;
+}
+/* text written into a blank left by the copyist: [blank space: text], with only "blank space" in italics */
+:root .editioncrafter tei-add[place="inspace"], :root body tei-add[place="inspace"] {
+  vertical-align: baseline;
+  font-size: inherit;
+}
+:root .editioncrafter tei-add[place="inspace"]:before, :root body tei-add[place="inspace"]:before {
+  content: "[blank space: ";
+  font-family: "Upright Brackets", Georgia, serif;
+  font-style: italic;
+  color: #292929;
+}
+:root .editioncrafter tei-add[place="inspace"]:after, :root body tei-add[place="inspace"]:after {
+  content: "]";
+  color: #292929;
 }
 :root .editioncrafter tei-addName, :root body tei-addName {
   /* Empty Rule Set */
@@ -560,7 +582,7 @@ tei-we'll have other datable elements that may be tricky. */
 }
 /* editorial blanks: <gap reason="editorial" rend="blank"/> */
 :root .editioncrafter tei-gap[reason="editorial"][rend~="blank"]:before, :root body tei-gap[reason="editorial"][rend~="blank"]:before {
-  content: "[<em>blank space</em>]";
+  content: "[ESM blank]";
 }
 :root .editioncrafter tei-gb, :root body tei-gb {
   /* Empty Rule Set */
