@@ -1344,8 +1344,14 @@ tei-*/
   /*perhaps choice */
   content: "" !important;
 }
+/* metamarks sit below the line; [function] leaves out plain ones such as page numbers */
+:root .editioncrafter tei-metamark[function], :root body tei-metamark[function] {
+  vertical-align: -0.35em;
+  line-height: 0;
+}
+/* carets need a bigger drop, because the ^ glyph sits at the top of its box */
 :root .editioncrafter tei-metamark[function="caret"], :root body tei-metamark[function="caret"] {
-  vertical-align: sub;
+  vertical-align: -0.65em;
 }
 :root .editioncrafter tei-rdgGrp, :root body tei-rdgGrp {
   /* Empty Rule Set */
@@ -1871,10 +1877,6 @@ tei-*/
 /* z */
 :root .editioncrafter tei-zone, :root body tei-zone {
   /* Empty Rule Set */
-}
-tei-metamark[function="caret"] {
-  vertical-align: sub;
-  font-size: inherit;
 }
 /* Language attributes can also be set on the page's root or body. */
 html[lang="ar"],
