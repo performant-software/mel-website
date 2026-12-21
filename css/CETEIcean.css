@@ -1,5 +1,6 @@
 /* Add TEI overrides inside this wrapper to outrank EditionCrafter's built-in styles. */
-:root :is(.editioncrafter, body) {
+:root .editioncrafter,
+:root body {
 
 /* language support */
 /* render Arabic, Persian, Ottoman, Hebrew  as rtl */
@@ -1862,13 +1863,34 @@ tei-xr {
 tei-zone {
   /* Empty Rule Set */
 }
+
 }
 /* Language attributes can also be set on the page's root or body. */
-:is(html, body):is([lang="ar"], [lang="ota"], [lang="fa"], [lang="he"], [lang*="-Arab-AR"]) {
+html[lang="ar"],
+html[lang="ota"],
+html[lang="fa"],
+html[lang="he"],
+html[lang*="-Arab-AR"],
+body[lang="ar"],
+body[lang="ota"],
+body[lang="fa"],
+body[lang="he"],
+body[lang*="-Arab-AR"] {
   direction: rtl;
   text-align: right;
 }
-:is(html, body):is([lang="en"], [lang="fr"], [lang="de"], [lang="it"], [lang*="ar-Latn-"], [lang*="ota-Latn-"]) {
+html[lang="en"],
+html[lang="fr"],
+html[lang="de"],
+html[lang="it"],
+html[lang*="ar-Latn-"],
+html[lang*="ota-Latn-"],
+body[lang="en"],
+body[lang="fr"],
+body[lang="de"],
+body[lang="it"],
+body[lang*="ar-Latn-"],
+body[lang*="ota-Latn-"] {
   direction: ltr;
   text-align: left;
 }
