@@ -3286,14 +3286,14 @@
                         change="#StBa" facs="#f007_z035" hand="#HM" place="inline"
                         rend="overwritten">on</add> the <lb /><metamark function="query" rend="pencil">[x]</metamark><gap reason="editorial" rend="blank"/> <add place="inline" rend="blank-filling" hand="#ESM">hither side of Hawthorne's soul</add>, the
                     other side &#x2014; like <lb /> the dark half of the physical sphere &#x2014; is shrouded <lb /><metamark function="query" rend="pencil">[x]</metamark>
-                    in a blackness, <add change="#StBa" facs="#f007_z040" hand="#ESM" place="inline"
+                    in a blackness, <gap reason="editorial" rend="blank"/><add change="#StBa" facs="#f007_z040" hand="#ESM" place="inline"
                         rend="no-caret">ten times</add> <metamark change="#StBa" facs="#f007_z036"
                         function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f007_z037" hand="#HM" place="above" rend="caret">
-                    black.</add> <add change="#StBa" facs="#f007_z038" hand="#HM" place="above"
-                        rend="no-caret">
-                        <del change="#StBa" facs="#f007_z038" hand="#HM" rend="strikethrough">dark</del>
-                    </add> <del
+                    black.</add> 
+                    <del change="#StBa" facs="#f007_z038" hand="#HM" rend="strikethrough"><add change="#StBa" facs="#f007_z038" hand="#HM" place="above"
+                        rend="no-caret">dark</add></del>
+                     <del
                         change="#StBa" facs="#f007_z039" hand="#HM" rend="strikethrough">darker</del> <!-- ESM
                     left a blank space and added "ten times" before HM made further revisions to
                     "darker". --> But this darkness <lb /> but gives more effect to the
