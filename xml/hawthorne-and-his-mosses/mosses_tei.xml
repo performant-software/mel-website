@@ -3284,7 +3284,7 @@
                         hand="#HM" place="above" rend="caret">Indian-summer</add> sunlight <del
                         change="#StBa" facs="#f007_z035" hand="#HM" rend="overwritten">in</del> <add
                         change="#StBa" facs="#f007_z035" hand="#HM" place="inline"
-                        rend="overwritten">on</add> the <lb /><metamark function="query">[x]</metamark> hither side of Hawthorne's soul, the
+                        rend="overwritten">on</add> the <lb /><metamark function="query" rend="pencil">[x]</metamark><gap reason="editorial" rend="blank"></gap> hither side of Hawthorne's soul, the
                     other side &#x2014; like <lb /> the dark half of the physical sphere &#x2014; is shrouded <lb />
                     in a blackness, <add change="#StBa" facs="#f007_z040" hand="#ESM" place="inline"
                         rend="no-caret">ten times</add> <metamark change="#StBa" facs="#f007_z036"

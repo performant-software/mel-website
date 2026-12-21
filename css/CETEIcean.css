@@ -558,6 +558,10 @@ tei-we'll have other datable elements that may be tricky. */
 :root .editioncrafter tei-gap[data-tei-reason='illegible']:after, :root body tei-gap[data-tei-reason='illegible']:after {
   content: attr(data-content);
 }
+/* editorial blanks: <gap reason="editorial" rend="blank"/> */
+:root .editioncrafter tei-gap[reason="editorial"][rend~="blank"]:before, :root body tei-gap[reason="editorial"][rend~="blank"]:before {
+  content: "[ESM blank]";
+}
 :root .editioncrafter tei-gb, :root body tei-gb {
   /* Empty Rule Set */
 }
@@ -1349,19 +1353,18 @@ tei-*/
   vertical-align: -0.65em;
   line-height: 0;
 }
-/* 1. Carets below the line */
-:root .editioncrafter tei-metamark[function="caret"],
-:root body tei-metamark[function="caret"] {
-  vertical-align: -0.65em;
-  line-height: 0;
-}
-
-/* 2. Brackets and [x] on the line */
-:root .editioncrafter tei-metamark[function]:not([function="caret"]),
-:root body tei-metamark[function]:not([function="caret"]) {
+/* all metamarks except carets ([ paragraph marks, [x] queries) sit on the line */
+:root .editioncrafter tei-metamark[function]:not([function="caret"]), :root body tei-metamark[function]:not([function="caret"]) {
   display: inline;
   vertical-align: baseline;
   line-height: inherit;
+}
+/* pencilled queries: grey, in the left margin, level with their line. Assumes the query is encoded straight after <lb/> */
+:root .editioncrafter tei-metamark[function="query"][rend~="pencil"], :root body tei-metamark[function="query"][rend~="pencil"] {
+  display: inline-block;
+  width: 2.25em;
+  margin-left: -2.5em;
+  color: #767676;
 }
 :root .editioncrafter tei-rdgGrp, :root body tei-rdgGrp {
   /* Empty Rule Set */
