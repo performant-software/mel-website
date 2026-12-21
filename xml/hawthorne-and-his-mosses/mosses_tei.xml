@@ -3285,7 +3285,7 @@
                         change="#StBa" facs="#f007_z035" hand="#HM" rend="overwritten">in</del> <add
                         change="#StBa" facs="#f007_z035" hand="#HM" place="inline"
                         rend="overwritten">on</add> the <lb /><metamark function="query" rend="pencil">[x]</metamark><gap reason="editorial" rend="blank"/> <add place="inline" rend="blank-filling" hand="#ESM">hither side of Hawthorne's soul</add>, the
-                    other side &#x2014; like <lb /> the dark half of the physical sphere &#x2014; is shrouded <lb />
+                    other side &#x2014; like <lb /> the dark half of the physical sphere &#x2014; is shrouded <lb /><metamark function="query" rend="pencil">[x]</metamark>
                     in a blackness, <add change="#StBa" facs="#f007_z040" hand="#ESM" place="inline"
                         rend="no-caret">ten times</add> <metamark change="#StBa" facs="#f007_z036"
                         function="caret" place="inline" rend="guideline">^</metamark><add
@@ -3297,7 +3297,7 @@
                         change="#StBa" facs="#f007_z039" hand="#HM" rend="strikethrough">darker</del> <!-- ESM
                     left a blank space and added "ten times" before HM made further revisions to
                     "darker". --> But this darkness <lb /> but gives more effect to the
-                    evermoving dawn, <lb /> that forever <add change="#StBa" facs="#f007_z041"
+                    evermoving dawn, <lb /><metamark function="query" rend="pencil">[x]</metamark> <metamark function="query" rend="pencil">[x]</metamark> that forever <add change="#StBa" facs="#f007_z041"
                         hand="#ESM" place="inline" rend="no-caret">advances</add> through it, and <add
                         change="#StBa" facs="#f007_z042" hand="#ESM" place="inline" rend="no-caret">
                     circumnavigates</add> <lb /> his world. Whether Hawthorne has simply availed <lb />
