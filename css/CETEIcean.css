@@ -75,7 +75,7 @@ tei-add[place="below"] {
   vertical-align: sub;
 }
 /* rend="inline": sit on the baseline at normal size, even if @place is also set */
-tei-add[rend~="inline"] {
+tei-add[rend="inline"] {
   display: inline;
   vertical-align: baseline;
   font-size: inherit;
