@@ -1344,7 +1344,7 @@ tei-*/
   /*perhaps choice */
   content: "" !important;
 }
-:root .editioncrafter tei-metamark[rend="caret"], :root body tei-metamark[rend="caret"] {
+:root .editioncrafter tei-metamark[function="caret"], :root body tei-metamark[function="caret"] {
   vertical-align: sub;
 }
 :root .editioncrafter tei-rdgGrp, :root body tei-rdgGrp {
@@ -1872,8 +1872,7 @@ tei-*/
 :root .editioncrafter tei-zone, :root body tei-zone {
   /* Empty Rule Set */
 }
-tei-metamark[rend="caret"] {
-  display: inline;
+tei-metamark[function="caret"] {
   vertical-align: sub;
   font-size: inherit;
 }
