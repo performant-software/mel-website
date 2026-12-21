@@ -2785,9 +2785,9 @@
                 <p>what would be the right name to put on the <lb/>
                     title-page of an excellent book, but
                     this I feel, that <lb />the names of all fine authors are fictitious ones, far <lb />more
-                    so than that of <gap rend="blank" cert="high"/><metamark change="#StB" function="insertion-caret"
+                    so than that of <metamark change="#StB" function="insertion-caret"
                         place="inline" rend="caret">^</metamark><add change="#StB"
-                        facs="iiifmossesmanifest.json#f001_z001" hand="#ESM" place="above"
+                        facs="iiifmossesmanifest.json#f001_z001" hand="#ESM" place="inspace"
                         rend="caret" cert="low">Junius, &#x2014;</add> simply standing, as they do, for the <lb />
                     mystical, ever-eluding Spirit of all Beauty, which <lb /> ubiquitously possesses <del
                         change="#StB" facs="iiifmossesmanifest.json#f001_z002" hand="#HM"
@@ -3295,9 +3295,9 @@
                         change="#StBa" facs="#f007_z039" hand="#HM" rend="strikethrough">darker</del> <!-- ESM
                     left a blank space and added "ten times" before HM made further revisions to
                     "darker". --> But this darkness <lb /> but gives more effect to the
-                    ever-moving dawn, <lb /><metamark function="query" rend="pencil">[x x]</metamark>that forever <gap reason="editorial" rend="blank"/> <add change="#StBa" facs="#f007_z041"
-                        hand="#ESM" place="inline" rend="blank-filling">advances</add> through it, and <gap reason="editorial" rend="blank"/> <add
-                        change="#StBa" facs="#f007_z042" hand="#ESM" place="inline" rend="blank-filling">
+                    ever-moving dawn, <lb /><metamark function="query" rend="pencil">[x x]</metamark>that forever <add change="#StBa" facs="#f007_z041"
+                        hand="#ESM" place="inspace" rend="blank-filling">advances</add> through it, and <add
+                        change="#StBa" facs="#f007_z042" hand="#ESM" place="inspace" rend="blank-filling">
                     circumnavigates</add> <lb /> his world. Whether Hawthorne has simply availed <lb />
                     himself of this mystical blackness as a means <lb /> <del change="#StBa"
                         facs="#f007_z043" hand="#HM" rend="strikethrough">for</del> <metamark
