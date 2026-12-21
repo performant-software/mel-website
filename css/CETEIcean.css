@@ -89,8 +89,8 @@
 :root .editioncrafter tei-add[place="below"], :root body tei-add[place="below"] {
   vertical-align: sub;
 }
-/* rend="inline": sit on the baseline at normal size, even if @place is also set */
-:root .editioncrafter tei-add[rend~="inline"], :root body tei-add[rend~="inline"] {
+/* place="inline": sit on the baseline at normal size */
+:root .editioncrafter tei-add[place="inline"], :root body tei-add[place="inline"] {
   display: inline;
   vertical-align: baseline;
   font-size: inherit;
@@ -99,7 +99,7 @@
   display: block;
   content: none;
 }
-:root .editioncrafter tei-add[place="inline"]:after, :root body tei-add[place=inline]:after {
+:root .editioncrafter tei-add[place=inline]:after, :root body tei-add[place=inline]:after {
   content: none;
   display: block;
 }
