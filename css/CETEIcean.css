@@ -78,13 +78,12 @@ tei-add[place="below"] {
 tei-add[rend="inline"] {
   display: inline;
   vertical-align: baseline;
-  font-size: inherit;
 }
 tei-add[place="inline"]:before {
   display: block;
   content: none;
 }
-tei-add[place=inline]:after {
+tei-add[place="inline"]:after {
   content: none;
   display: block;
 }
