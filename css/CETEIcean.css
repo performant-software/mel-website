@@ -1896,6 +1896,10 @@ tei-*/
 :root .editioncrafter tei-zone, :root body tei-zone {
   /* Empty Rule Set */
 }
+:root .editioncrafter tei-quote,
+:root body tei-quote {
+  font-style: inherit;
+}
 /* Language attributes can also be set on the page's root or body. */
 html[lang="ar"],
 html[lang="ota"],
