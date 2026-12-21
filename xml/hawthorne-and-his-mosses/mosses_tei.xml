@@ -3259,7 +3259,7 @@
                         <del change="#StBa" facs="#f007_z024" hand="#HM" rend="strikethrough">There</del>
                     </restore> <del
                         change="#StBa" facs="#f007_z025" hand="#HM" rend="strikethrough"><add hand="#HM" place="above" change="#StC" facs="#f007_z024">These</add></del>
-                    are <lb /> other sketches, still more charged with <lb /> ponderous import.<!-- It
+                    are <lb /> other sketches, still more charged with <lb /> ponderous import<del rend="wipe-out" hand="#HM" change="#StC">,&#x2014;</del><add hand="#HM" place="inline" change="#StC">.</add><!-- It
                     appears that HM initially had a comma, followed by an em-dash, before "The
                     Christmas Banquet," and then rubbed out the dash and comma to render a full stop
                     before adding the bracket to indicate a new paragraph. --> <metamark
