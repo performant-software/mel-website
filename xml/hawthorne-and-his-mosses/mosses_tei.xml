@@ -3222,7 +3222,7 @@
                         rend="overwritten">where</add><metamark change="#StBa" facs="#f007_z005"
                         function="caret" place="inline" rend="caret">^</metamark><add change="#StBa"
                         facs="#f007_z006" hand="#HM" place="above" rend="caret">&#x2014;</add> beginning
-                    with the hollow follies and <lb /><metamark function="query">[x]</metamark> affectation<add change="#StBa"
+                    with the hollow follies and <lb /><metamark function="query" rend="pencil">[x]</metamark> affectation<add change="#StBa"
                         facs="#f007_z007" hand="#HM" place="inline" rend="no-caret">s</add> of the
                     world, &#x2014; <add change="#StBa" facs="#f007_z008" hand="#ESM" place="inline"
                         rend="no-caret">all vanities &amp; <del change="#StBa"
