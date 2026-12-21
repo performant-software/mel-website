@@ -1862,7 +1862,7 @@ tei-xr {
 tei-zone {
   /* Empty Rule Set */
 }
-
+}
 /* Language attributes can also be set on the page's root or body. */
 :is(html, body):is([lang="ar"], [lang="ota"], [lang="fa"], [lang="he"], [lang*="-Arab-AR"]) {
   direction: rtl;
