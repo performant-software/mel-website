@@ -1874,7 +1874,7 @@ tei-*/
 }
 tei-metamark[rend="caret"] {
   display: inline;
-  vertical-align: baseline;
+  vertical-align: sub;
   font-size: inherit;
 }
 /* Language attributes can also be set on the page's root or body. */
