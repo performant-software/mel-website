@@ -3234,9 +3234,9 @@
                         hand="#HM" place="above" rend="caret">, </add><metamark change="#StBa"
                         facs="#f007_z012" function="caret" place="inline" rend="insertion-line">^</metamark><add
                         change="#StBa" facs="#f007_z013" hand="#HM" place="above" rend="caret">one
-                    after another, &amp; by an admirably graduated, </add><metamark change="#StBa"
-                        facs="#f007_z014" function="caret" place="inline" rend="caret" /><add
-                        change="#StBa" facs="#f007_z013" hand="#HM" place="above" rend="caret">growing
+                    after another, &amp; by an admirably graduated, <metamark change="#StBa"
+                        facs="#f007_z014" function="caret" place="inline" rend="caret">^</metamark><add
+                        change="#StBa" facs="#f007_z013" hand="#HM" place="above" rend="caret">growing</add>
                     comprehensiveness</add>; thrown into the allegorical fire, till, <add
                         change="#StBa" facs="#f007_z015" hand="#HM" place="margin" rend="no-caret">at
                     length,</add> <lb /> <del change="#StBa" facs="#f007_z016" hand="#HM"
