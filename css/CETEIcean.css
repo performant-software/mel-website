@@ -560,7 +560,7 @@ tei-we'll have other datable elements that may be tricky. */
 }
 /* editorial blanks: <gap reason="editorial" rend="blank"/> */
 :root .editioncrafter tei-gap[reason="editorial"][rend~="blank"]:before, :root body tei-gap[reason="editorial"][rend~="blank"]:before {
-  content: "[ESM blank]";
+  content: "[<em>blank space</em>]";
 }
 :root .editioncrafter tei-gb, :root body tei-gb {
   /* Empty Rule Set */
@@ -1374,14 +1374,23 @@ tei-*/
 :root .editioncrafter .transcriptionViewComponent .transcriptContent {
   padding-left: 56px;
 }
-:root .editioncrafter .transcriptContent tei-metamark[place="margin"],
-:root body tei-metamark[place="margin"][place] {
+/* metamarks with place="margin": in the left margin, level with their line. Assumes they are encoded straight after <lb/> */
+:root .editioncrafter .transcriptContent tei-metamark[place="margin"], :root body tei-metamark[place="margin"][place] {
   display: inline-block;
   width: 2.25em;
   margin-left: -2.5em;
   white-space: nowrap;
   vertical-align: baseline;
   line-height: inherit;
+}
+/* folio numbers: top right corner of each leaf's transcription */
+:root .editioncrafter .transcriptContent .surface {
+  position: relative;
+}
+:root .editioncrafter .transcriptContent tei-metamark[function="folio-number"][place="upper_right"] {
+  position: absolute;
+  top: 0;
+  right: 0;
 }
 :root .editioncrafter tei-rdgGrp, :root body tei-rdgGrp {
   /* Empty Rule Set */
@@ -1814,14 +1823,6 @@ tei-*/
 }
 :root .editioncrafter tei-typeDesc, :root body tei-typeDesc {
   display: none;
-}
-:root .editioncrafter .transcriptContent .surface {
-  position: relative;
-}
-:root .editioncrafter .transcriptContent tei-metamark[function="folio-number"][place="upper_right"] {
-  position: absolute;
-  top: 0;
-  right: 0;
 }
 /* u */
 :root .editioncrafter tei-u:before, :root body tei-u:before {
