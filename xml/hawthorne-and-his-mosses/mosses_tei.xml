@@ -3229,7 +3229,7 @@
                             facs="#f007_z010" hand="#HM" rend="strikethrough">lame</del> <add change="#StBa" facs="#f007_z002"
                                 hand="#HM" place="above" rend="no-caret">empty</add> theories</add> <add
                         change="#StBa" facs="#f007_z009" hand="#HM" place="inline" rend="no-caret">
-                    &amp;</add> <lb /> <add change="#StBa" facs="#f007_z011" hand="#HM" place="inline"
+                    &amp;</add> <lb /> <add change="#StBa" facs="#f007_z011" hand="#HM" place="above"
                         rend="no-caret">forms,</add> are<add change="#StBa" facs="#f007_z013"
                             hand="#HM" place="inline" rend="caret">,</add> <add change="#StBa" facs="#f007_z013"
                                 hand="#HM" place="inline" rend="caret"><metamark change="#StBa"
@@ -3237,7 +3237,7 @@
                     after another, &amp; by an admirably graduated, <metamark change="#StBa"
                         facs="#f007_z014" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StBa" facs="#f007_z013" hand="#HM" place="above" rend="caret">growing</add>
-                    comprehensiveness;</add> thrown into the allegorical fire, till, <add
+                    comprehensiveness;</add><lb/> thrown into the allegorical fire, till, <add
                         change="#StBa" facs="#f007_z015" hand="#HM" place="margin" rend="no-caret">at
                     length,</add> <lb /> <del change="#StBa" facs="#f007_z016" hand="#HM"
                         rend="strikethrough">gradually</del> nothing is left but the all-<lb />engendering
