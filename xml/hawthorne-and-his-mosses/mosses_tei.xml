@@ -2764,7 +2764,7 @@
                     dwelling,<lb /> and dipped to the eaves in foliage &#x2014; surrounded by<lb />
                     mountains, old woods, and <retrace hand="#ESM">Indian</retrace> ponds, &#x2014; this, surely, is<lb /> the place to
                     write of Hawthorne. <metamark function="compositorial">X</metamark><!-- double-check... new para mark? by ESM? --> Some charm is in<lb /><metamark function="query" place="margin">-</metamark> this northern air, for love and duty
-                    seem both <gap rend="blank" cert="medium"/><add hand="#ESM">impelling</add><lb /><metamark function="query" place="margin">-</metamark> to the task. A man of a deep &amp; noble nature has
+                    seem both <add hand="#ESM" place="inspace" rend="blank-filling">impelling</add><lb /><metamark function="query" place="margin">-</metamark> to the task. A man of a deep &amp; noble nature has
                     seized<lb /><metamark function="query" place="margin">-</metamark> me in this seclusion. His wild, w<del rend="overwritten" hand="#ESM">[x]</del><add rend="overwritten" hand="#ESM">i</add>tch voice <!-- add rev narrative about 'witch' -->rings thro' me;<lb /> <metamark function="query" place="margin">-</metamark>
                     or, in softer cadences, I seem to hear it in the songs of<lb />the hill-side
                     birds, that sing in the larch trees at my<lb /> window.</p>
@@ -2808,7 +2808,7 @@
                         <del change="#StB" facs="iiifmossesmanifest.json#f001_z006" hand="#HM"
                             rend="single-stroke">mor[tal?]</del>
                     </add>man, not even in
-                    our Saviour, did his <lb /><gap rend="blank" cert="high"/> <add rend="blank-filling" hand="#ESM">visible frame</add> betoken anything of the augustness of <del
+                    our Saviour, did his <lb /><add place="inspace" rend="blank-filling" hand="#ESM">visible frame</add> betoken anything of the augustness of <del
                         change="#StB" facs="iiifmossesmanifest.json#f001_z007" hand="#HM"
                         rend="multi-stroke">his</del> <metamark change="#StB"
                         function="insertion-caret" place="inline" rend="caret">^</metamark><add
@@ -2870,7 +2870,7 @@
                         facs="iiifmossesmanifest.json#f002_add-however" hand="#HM" place="above">
                     however,</add> that all this <lb /> while, the book, like wine, was only
                     improving in <lb /> flavor and body. At any rate, it so chanced <lb /> that this
-                    long procrastination eventuated in a happy <lb /><metamark>x</metamark> result.<gap rend="long-space"/><!-- double-check -->   At breakfast the other
+                    long procrastination eventuated in a happy <lb /><metamark>x</metamark> result.<space rend="long-space"/><!-- double-check -->   At breakfast the other
                     day, a mountain <lb /> <del change="#StA" hand="#ESM" rend="wipe-out">girl</del><add change="#StA" hand="#ESM">girl</add>, a cousin of mine, who for the last two weeks <lb />
                     has every morning helped me to strawberries and <lb /> raspberries<add change="#StC" hand="#HM" rend="no-caret" place="inline">,&#x2014;</add>which, <del rend="overwritten"
                         change="#StB" facs="iiifmossesmanifest.json#f002" hand="#ESM">the</del> <add rend="overwritten" hand="#ESM" place="inline" change="#StB">like</add>
@@ -2943,8 +2943,8 @@
                     <quote rend="inexact" subtype="marked">dismissed me with but misty reminiscences, as if <lb /> I had been dreaming of
                     him</quote></p>
                 <p><metamark function="query" rend="pencil">[x]</metamark> What a mild<!-- wild? --> moonlight of contemplative <lb /><metamark function="query" rend="pencil">x</metamark> humor bathes that Old Manse<add hand="#HM" place="inline" change="#StBa" rend="no-caret">!&#x2014;</add> the
-                    rich and <lb /><metamark function="query" rend="pencil">[x]</metamark> rare distilment of a <gap rend="blank"/><add place="inline" rend="gap-filling" hand="#ESM">spicy and slowly-oozing heart</add><add hand="#HM" place="inline" change="#StBa" rend="no-caret">.</add><lb /><metamark function="query" rend="pencil">[x]</metamark> <add hand="#HM" change="#StBa" rend="overwritten">N</add><del rend="overwritten" hand="#HM">n</del>o
-                    ro<retrace>lli</retrace>cking<gap rend="blank"/> <metamark change="#StC" facs="#f003_z015" function="caret"
+                    rich and <lb /><metamark function="query" rend="pencil">[x]</metamark> rare distilment of a <add place="inspace" rend="blank-filling" hand="#ESM">spicy and slowly-oozing heart</add><add hand="#HM" place="inline" change="#StBa" rend="no-caret">.</add><lb /><metamark function="query" rend="pencil">[x]</metamark> <add hand="#HM" change="#StBa" rend="overwritten">N</add><del rend="overwritten" hand="#HM">n</del>o
+                    ro<retrace>lli</retrace>cking <metamark change="#StC" facs="#f003_z015" function="caret"
                         place="inline" rend="caret">^</metamark><add change="#StC" facs="#f003_z016"
                         hand="#ESM" place="above" rend="caret">rudeness,</add> no gross fun fed on
                     fat dinners, <lb /> and bred in the lees of wine,&#x2014; but a humor <lb /> so
@@ -3069,9 +3069,9 @@
                     piece can not <lb /> proceed from any common heart. They argue <lb /> such a
                     depth of tenderness, such a boundless sym-<lb />pathy with <retrace>all</retrace> forms
                     of being, such an omni-<lb />present love, that we must needs say, that this <lb />
-                    <metamark function="query" rend="pencil">[x]</metamark> Hawthorne is here almost alone in <gap reason="editorial" rend="blank"/> <metamark change="#StBa" facs="#f005_z012"
+                    <metamark function="query" rend="pencil">[x]</metamark> Hawthorne is here almost alone in <add place="inspace"><metamark change="#StBa" facs="#f005_z012"
                         function="caret" place="inline" rend="caret">^</metamark><add change="#StBa"
-                        facs="#f005_z013" hand="#HM" place="above" rend="caret">his</add> <del
+                            facs="#f005_z013" hand="#HM" place="above" rend="caret">his</add></add> <del
                         change="#StBa" facs="#f005_z014" hand="#HM" rend="multi-stroke">his</del> <add
                         change="#StBa" facs="#f005_z015" hand="#ESM" place="inline" rend="no-caret">
                     generation,</add> <lb /> &#x2014; at least, in the artistic manifestation of these <lb />
@@ -3167,9 +3167,9 @@
                         rend="strikethrough">in other words,</del> there is no man in <lb /> whom
                     humor &amp; love are developed in that <lb /> high form called genius; no such
                     man can exist <lb /><metamark function="query" rend="pencil">[x]</metamark> without also possessing, as the <del change="#StBa"
-                        facs="#f006_z033" hand="#ESM" rend="strikethrough">indubitable</del><gap reason="editorial" rend="blank"></gap> <add
-                        change="#StBa" facs="#f006_z034" hand="#ESM" place="above" rend="no-caret">indispensable
-                    complement </add><lb /> of <add change="#StBa" facs="#f006_z036" hand="#ESM"
+                        facs="#f006_z033" hand="#ESM" rend="strikethrough">indubitable</del> <add
+                        change="#StBa" facs="#f006_z034" hand="#ESM" place="above" rend="no-caret">[<hi rend="italic">blank space</hi>: indispensable
+                    complement] </add><lb /> of <add change="#StBa" facs="#f006_z036" hand="#ESM"
                         place="above" rend="no-caret">these,</add> <del change="#StBa"
                         facs="#f006_z035" hand="#ESM" rend="strikethrough">this</del> a great, deep
                     intellect, which drops down <lb /> into <del change="#StBa" facs="#f006_z037"
@@ -3184,20 +3184,20 @@
                         rend="guideline">^</metamark><add change="#StBa" facs="#f006_z044"
                         hand="#HM" place="above" rend="caret">Or, love</add> and humor <lb />are
                     only the eyes, through which such an intellect <lb /> views this world. The
-                    great beauty in such a <lb /><metamark function="query" rend="pencil">[x]</metamark> mind is but <retrace>the</retrace> <gap rend="blank"/> product of its strength. What, <lb />
+                    great beauty in such a <lb /><metamark function="query" rend="pencil">[x]</metamark> mind is but <retrace>the</retrace> <add place="inspace" hand="#ESM">product of its strength</add>. What, <lb />
                     <metamark function="query" rend="pencil">[x]</metamark> to all readers, can be more charming than the <lb />piece entitled "Monsieur du
                     Miroir"<add change="#StBa" facs="#f006_z045" hand="#HM" place="inline"
                         rend="no-caret">;</add> and to <lb /><metamark function="query" rend="pencil">[x]</metamark> a <metamark change="#StBa"
                         facs="#f006_z048" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StBa" facs="#f006_z047" hand="#ESM" place="above" rend="caret">
                     reader</add> <del change="#StBa" facs="#f006_z046" hand="#ESM"
-                        rend="strikethrough">reader</del> at all capable of <gap rend="blank" reason="editorial"/><metamark change="#StBa"
+                        rend="strikethrough">reader</del> at all capable of <add place="inspace" hand="#ESM"><metamark change="#StBa"
                         facs="#f006_z049" function="caret" place="inline" rend="caret">^</metamark><add
-                        change="#StBa" facs="#f006_z050" hand="#HM" place="above" rend="caret">fully</add> <!-- rev narrative for adding 'fully', adding Shakespearean word -->
+                        change="#StBa" facs="#f006_z050" hand="#HM" place="above" rend="caret">fully</add> </add><!-- rev narrative for adding 'fully', adding Shakespearean word -->
                     fathoming it, what, at the <lb /> same time, can possess more mystical depth <lb /><metamark function="query" rend="pencil">[x]</metamark> of
                     meaning? <add change="#StBa" facs="#f006_z051" hand="#HM" place="inline"
-                        rend="no-caret">&#x2014;</add> Yes, <gap reason="editorial" rend="blank"/><add change="#StBa" facs="#f006_z052"
-                        hand="#ESM" place="inline" rend="fill-in-blank">there he sits,</add> and
+                        rend="no-caret">&#x2014;</add> Yes, <add change="#StBa" facs="#f006_z052"
+                        hand="#ESM" place="inspace" rend="blank-filling">there he sits,</add> and
                     look<add change="#StBa" facs="#f006_z054" hand="#HM" place="inline"
                         rend="no-caret">s</add> at me, &#x2014;<lb />this "<quote>shape of mystery</quote>", this
                     "<quote>identical Monsieur du Miroir</quote><add change="#StBa" facs="#f006_z053" hand="#HM"
