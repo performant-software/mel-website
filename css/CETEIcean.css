@@ -1201,6 +1201,7 @@ tei-text. Otherwise they show up in the header. */
   font-family: Georgia;
   font-size: 12pt;
   line-height: 1.42;
+  text-align: start;
 }
 :root .editioncrafter tei-p[rend="center"], :root body tei-p[rend="center"] {
   text-align: center;
