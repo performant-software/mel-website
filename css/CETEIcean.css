@@ -1374,6 +1374,15 @@ tei-*/
 :root .editioncrafter .transcriptionViewComponent .transcriptContent {
   padding-left: 56px;
 }
+:root .editioncrafter .transcriptContent tei-metamark[place="margin"],
+:root body tei-metamark[place="margin"][place] {
+  display: inline-block;
+  width: 2.25em;
+  margin-left: -2.5em;
+  white-space: nowrap;
+  vertical-align: baseline;
+  line-height: inherit;
+}
 :root .editioncrafter tei-rdgGrp, :root body tei-rdgGrp {
   /* Empty Rule Set */
 }
