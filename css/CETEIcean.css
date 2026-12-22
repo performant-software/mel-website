@@ -100,7 +100,7 @@
   }
   tei-add[place="inspace"]:before {
     content: "[blank space: ";
-    font-family: "Upright Brackets", Georgia, serif;
+    font-family: "Upright Brackets", Garamond, serif;
     font-style: italic;
     color: #292929;
   }
