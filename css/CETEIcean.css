@@ -2,7 +2,7 @@
 @font-face {
   font-family: "Upright Brackets";
   font-style: italic;
-  src: local("Georgia"), local("Georgia Regular");
+  src: local("Garamond"), local("Garamond Regular");
   unicode-range: U+005B, U+005D, U+003A;
 }
 
