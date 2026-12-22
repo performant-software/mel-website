@@ -3315,12 +3315,11 @@
                     <metamark facs="#f008_z000" function="folio" n="9" place="upper-right"
                         rend="pencil">9</metamark>
                 </p>
-                <p>altogether tell. Certain it is, however, that<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>this great power of blackness
+                <p>altogether tell. Certain it is, however, that<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>this great power of blackness <!-- revision narrative? we cannot tell if there was a blank but the x was there for a reason -->
                     in him derives<lb /> its force from its appeals to that Calvinistic<lb /> sense
-                    of <del change="#StBa" facs="#f008_z001" hand="#HM" rend="overwritten">innate</del> <add
+                    of <add
                         change="#StBa" facs="#f008_z001" hand="#HM" place="inline"
-                        rend="overwritten">Innate</add> <del change="#StBa" facs="#f008_z002"
-                        hand="#HM" rend="overwritten">depravity</del> <add change="#StBa"
+                        rend="overwritten">I</add><del change="#StBa" facs="#f008_z001" hand="#HM" rend="overwritten">i</del>nnate Depravity <add change="#StBa"
                         facs="#f008_z002" hand="#HM" place="inline" rend="overwritten">Depravity</add>
                     and original Sin, from whose<lb /> visitations, in some shape or other, no
                     deeply thinking<lb /> mind is always &amp; wholly free. <add change="#StBa"
