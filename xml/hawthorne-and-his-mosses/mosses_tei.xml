@@ -3344,7 +3344,7 @@
                         facs="#f008_z006" hand="#HM" rend="strikethrough">author</del> <add
                         change="#StBa" facs="#f008_z007" hand="#HM" place="above" rend="no-caret">
                     writer</add> has ever <add change="#StB" facs="#f008_z014" hand="#ESM"
-                        place="inspace" rend="blank-filling">wielded</add> this terrific thought with<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>b
+                        place="inspace" rend="blank-filling">wielded</add> this terrific thought with<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>
                     greater <add change="#StBa" facs="#f008_z015" hand="#ESM" place="inspace"
                         rend="blank-filling">terror</add> than this same harmless<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> Hawthorne.
                     Still more: this black <add change="#StB" facs="#f008_z016" hand="#ESM"
@@ -3379,7 +3379,7 @@
                         place="inline" rend="caret">^</metamark><add change="#StBa"
                         facs="#f008_z030" hand="#HM" place="above" rend="caret">need not</add> ring
                     it, you but touch it, and you find<lb /> it is gold</p>
-                <p> now <metamark change="#StBa" facs="#f008_z032" function="caret" place="inline"
+                <p><metamark place="margin" function="query" rend="pencil">[x]</metamark> now <metamark change="#StBa" facs="#f008_z032" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StBa" facs="#f008_z033" hand="#ESM"
                         place="above" rend="caret">it is</add> <del change="#StBa" facs="#f008_z034"
                         hand="#HM" rend="strikethrough">this</del> <add change="#StBa"
@@ -3579,8 +3579,7 @@
                         change="#StBa" facs="#f010_z052" hand="#HM" place="above" rend="caret">as
                     yet, almost</add> utterly <lb />mistaken among men. Here &amp; there, in some <lb />quiet
                     arm-chair in the noisy town, or some <lb />deep nook among the <add
-                        change="#StBa" facs="#f010_z054" hand="#ESM" place="inline"
-                        rend="fill-in-blank">noisless</add> mountains, he may <lb />be appreciated
+                        change="#StBa" facs="#f010_z054" hand="#ESM" place="inspace" rend="blank-filling">noisless</add> mountains, he may <lb />be appreciated
                     for something of what he is.</p>
             </div>
 
