@@ -3344,11 +3344,11 @@
                         facs="#f008_z006" hand="#HM" rend="strikethrough">author</del> <add
                         change="#StBa" facs="#f008_z007" hand="#HM" place="above" rend="no-caret">
                     writer</add> has ever <add change="#StB" facs="#f008_z014" hand="#ESM"
-                        place="inspace" rend="blank-filling">wielded</add> this terrific thought with<lb />
+                        place="inspace" rend="blank-filling">wielded</add> this terrific thought with<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>b
                     greater <add change="#StBa" facs="#f008_z015" hand="#ESM" place="inspace"
-                        rend="blank-filling">terror</add> than this same harmless<lb /> Hawthorne.
+                        rend="blank-filling">terror</add> than this same harmless<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> Hawthorne.
                     Still more: this black <add change="#StB" facs="#f008_z016" hand="#ESM"
-                        place="inline" rend="fill-in-blank">conceit pervades him,</add><lb />
+                        place="inspace" rend="blank-filling">conceit pervades him,</add><lb />
                     through &amp; through. You may be witched by his<lb /> sunlight,&#x2014; transported
                     by the bright gildings<lb /> in the skies he builds over you;&#x2014; but there is<lb />
                     the blackness of darkness beyond; and even <metamark change="#StBa"
@@ -3367,8 +3367,8 @@
                         facs="#f008_z024" function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f008_z025" hand="#HM" place="above" rend="caret">of
                     him.</add> He is immeasurably deeper<lb /> than the plummet of the mere critic.
-                    For it<lb /> is not the <add change="#StB" facs="#f008_z031" hand="#ESM"
-                        place="inline" rend="fill-in-blank">brain</add> that can test such a man;<lb />
+                    For it<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> is not the <add change="#StB" facs="#f008_z031" hand="#ESM"
+                        place="inspace" rend="blank-filling">brain</add> that can test such a man;<lb />
                     it is only the heart. You cannot come to<lb /> know greatness by <metamark
                         change="#StBa" facs="#f008_z027" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f008_z028"
