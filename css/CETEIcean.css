@@ -2,7 +2,7 @@
 @font-face {
   font-family: "Upright Brackets";
   font-style: italic;
-  src: local("Garamond"), local("Garamond Regular");
+  src: local("Georgia"), local("Georgia Regular");
   unicode-range: U+005B, U+005D, U+003A;
 }
 
@@ -99,9 +99,10 @@
     font-size: inherit;
   }
   tei-add[place="inspace"]:before {
-    content: "[<em>blank space</em>: ";
-    font-family: "Upright Brackets", Garamond, serif;
-    color: #292929;
+  content: "[blank space: ";
+  font-family: "Upright Brackets", Georgia, serif;
+  font-style: italic;
+  color: #292929;
   }
   tei-add[place="inspace"]:after {
     content: "]";
