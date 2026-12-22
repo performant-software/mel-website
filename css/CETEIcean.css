@@ -94,9 +94,10 @@
     display: block;
   }
   /* text written into a blank left by the copyist: [blank space: text], with only "blank space" in italics */
-  tei-add[place="inspace"] {
+    tei-add[place="inspace"] {
     vertical-align: baseline;
     font-size: inherit;
+    color: black;
   }
     tei-add[place="inspace"]:before {
     content: "[blank: ";
