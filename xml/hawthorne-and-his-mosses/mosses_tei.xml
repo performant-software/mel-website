@@ -3344,7 +3344,7 @@
                         facs="#f008_z006" hand="#HM" rend="strikethrough">author</del> <add
                         change="#StBa" facs="#f008_z007" hand="#HM" place="above" rend="no-caret">
                     writer</add> has ever <add change="#StB" facs="#f008_z014" hand="#ESM"
-                        place="inline" rend="fill-in-blank">wielded</add> this terrific thought with<lb />
+                        place="inspace" rend="blank-filling">wielded</add> this terrific thought with<lb />
                     greater <add change="#StBa" facs="#f008_z015" hand="#ESM" place="inline"
                         rend="fill-in-blank">terror</add> than this same harmless<lb /> Hawthorne.
                     Still more: this black <add change="#StB" facs="#f008_z016" hand="#ESM"
