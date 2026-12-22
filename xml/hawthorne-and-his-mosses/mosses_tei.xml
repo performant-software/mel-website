@@ -3340,7 +3340,7 @@
                         rend="overwritten">Original</add> <del change="#StBa" facs="#f008_z012"
                         hand="#HM" rend="overwritten">sin</del> <add change="#StBa" facs="#f008_z012"
                         hand="#HM" place="inline" rend="overwritten">Sin</add>, to strike the<lb />
-                    uneven balance. At all events, perhaps no<lb /> <del change="#StBa"
+                    uneven balance. At all events, perhaps no<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> <del change="#StBa"
                         facs="#f008_z006" hand="#HM" rend="strikethrough">author</del> <add
                         change="#StBa" facs="#f008_z007" hand="#HM" place="above" rend="no-caret">
                     writer</add> has ever <add change="#StB" facs="#f008_z014" hand="#ESM"

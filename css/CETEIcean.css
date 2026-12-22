@@ -99,9 +99,8 @@
     font-size: inherit;
   }
   tei-add[place="inspace"]:before {
-    content: "[blank space: ";
+    content: "[<em>blank space</em>: ";
     font-family: "Upright Brackets", Garamond, serif;
-    font-style: italic;
     color: #292929;
   }
   tei-add[place="inspace"]:after {
