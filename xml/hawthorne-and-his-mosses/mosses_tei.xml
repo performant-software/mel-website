@@ -3356,9 +3356,9 @@
                         change="#StBa" facs="#f008_z020" hand="#ESM" rend="strikethrough">light</del> <metamark
                         change="#StBa" facs="#f008_z021" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StBa" facs="#f008_z022" hand="#ESM"
-                            place="above" rend="caret">bright</add> gildings but <add change="#StB" facs="#f008" hand="#ESM"
+                            place="above" rend="caret">bright</add> <retrace>gildings</retrace> but <add change="#StB" facs="#f008" hand="#ESM"
                                 place="inspace" rend="blank-filling">fringe</add>, and play upon
-                    the<lb /> edges of thunder-clouds<add change="#StBa" facs="#f008_z023"
+                    the<lb /> edge<add rend="no-caret" place="inline" hand="#HM" change="#StC">s</add> of thunder-clouds<add change="#StBa" facs="#f008_z023"
                         hand="#HM" place="inline" rend="no-caret">.</add>&#x2014; In one word, the<lb />
                     world is mistaken in this Nathaniel Hawthorne.<lb /> He himself must often have
                     smiled at its<lb /> absurd misconception<del change="#StBa" facs="#f008_z024"
