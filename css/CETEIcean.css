@@ -639,6 +639,7 @@
     display: block;
     text-align: center;
     text-indent: 0;
+    font-size: 150%;
   }
   tei-head[type="sub-head"] {
     display: block;
