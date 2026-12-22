@@ -2758,8 +2758,8 @@
                     </add><lb/>
                     Hawthor<del type="overwritten" hand="#HM">e</del><add type="overwritten" hand="#HM" place="inline">ne</add> &amp; his Mosses,<lb/>
                     &#x2014; // &#x2014;</head>
-                <head>By a Virginian spending July in Vermont.</head>
-                <p>&#x2014; // &#x2014;</p>
+                <head type="subhead" rend="center">By a Virginian spending July in Vermont.
+                    <lb/>&#x2014; // &#x2014;</head>
                 <p>A papered chamber in a fine<lb /> old farm-house &#x2014; a mile from any other
                     dwelling,<lb /> and dipped to the eaves in foliage &#x2014; surrounded by<lb />
                     mountains, old woods, and <retrace hand="#ESM">Indian</retrace> ponds, &#x2014; this, surely, is<lb /> the place to
