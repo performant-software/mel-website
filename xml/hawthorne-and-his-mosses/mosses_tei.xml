@@ -2753,7 +2753,7 @@
             <div type="leaf">
                 <pb facs="#f000" />
                 <metamark facs="#f000_z002" function="folio-number" n="1"
-                    place="upper_right">1</metamark><lb/>
+                    place="upper-right">1</metamark><lb/>
                 <head><add type="compositorial" hand="#comp" rend="pencil">Lyman
                     </add><lb/>
                     Hawthor<del type="overwritten" hand="#HM">e</del><add type="overwritten" hand="#HM" place="inline">ne</add> &amp; his Mosses,<lb/>
