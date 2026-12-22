@@ -98,13 +98,15 @@
     vertical-align: baseline;
     font-size: inherit;
   }
-  tei-add[place="inspace"]:before {
-  content: "[blank: ";
-  font-family: "Upright Brackets", Georgia, serif;
-  font-style: italic;
+    tei-add[place="inspace"]:before {
+    content: "[blank: ";
+    font-family: "Upright Brackets", Georgia, serif;
+    font-style: italic;
+    color: black;
   }
   tei-add[place="inspace"]:after {
     content: "]";
+    color: black;
   }
   tei-addName {
     /* Empty Rule Set */
