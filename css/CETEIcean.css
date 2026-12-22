@@ -1463,6 +1463,9 @@
   tei-restore tei-del {
     border-bottom: 2px dotted currentColor;
   }
+  tei-restore {
+    border-bottom: 2px dotted currentColor;
+  }
   tei-revisionDesc {
     display: none;
   }
