@@ -3395,15 +3395,15 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f009" />
-                    <metamark facs="#f009_z000">10</metamark>
+                    <metamark facs="#f009_z000" function="folio" n="9" place="upper-right">10</metamark>
                 </p>
                 <p>largely developed in him. Perhaps he does<lb />not give us a ray of his light for
                     every shade <lb />of his <del change="#StBa" facs="#f009_z001" hand="#HM"
                         rend="single-stroke">gloom.</del> <metamark change="#StBa" facs="#f009_z002"
                         function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f009_z003" hand="#HM" place="above" rend="caret">dark.</add>
-                    But however this may be, this <lb />blackness it is that furnishes the infinite
-                    obscure <lb />of his back-ground,&#x2014; that back-ground, against<lb /> which
+                    But however this may be, this <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>blackness it is that furnishes the infinite
+                    obscure <lb />of his back-ground,&#x2014; that back-ground, against<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> which
                     Shakespeare plays his grandest conceits, <lb />the things that have made for
                     Shakespeare <lb />his <del change="#StBa" facs="#f009_z004" hand="#HM"
                         rend="single-stroke">unmatched</del> <metamark change="#StBa"
