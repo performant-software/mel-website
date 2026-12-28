@@ -3795,26 +3795,24 @@
                 <pb facs="#f014" />
                 <metamark change="#StD" facs="#f014_z055" function="folio" n="14-2"
                     place="upper-right">14 1/2</metamark>
-                <head>
-                    <metamark change="#StD" facs="#f014_z052" function="title-smallcap"
-                        place="below" rend="underline">=//=</metamark>
-                    <add change="#StD" facs="#f014_z054" hand="#ED" place="overleaf" rend="no_caret">Hawthorne
-                        and His Mosses<lb />
+                <head rend="main">
+                    <add change="#StD" facs="#f014_z054" hand="#ED" place="overleaf" rend="no_caret"><hi rend="double-underline">Hawthorne
+                        and His Mosses</hi><lb />
                         By a Virginian Spending July in Vermont
                         <lb/><metamark change="#StD" facs="#f014_z052" function="title-smallcap"
-                            place="below" rend="underline">=//=</metamark></add>
-                    <lb />
-                    <add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
+                            place="below" rend="underline">=//=</metamark></add></head>
+                    
+                    <head type="subhead" rend="center"><add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
                         [</add>
                     <add change="#StD" facs="#f014_z054" hand="#ED" place="inline" rend="no_caret"><del
                             change="#StE" facs="#f014_z051" hand="#comp" rend="overwritten">(</del>concluded
                         from the last number.<del change="#StE" facs="#f014_z050" hand="#comp"
                             rend="overwritten">)</del></add>
                     <add change="#StE" facs="#f014_z050" hand="#comp" place="right" rend="no_caret">
-                        ]</add>
-                    <add facs="#f014_z049" type="compositorial" hand="#comp" place="inline">McIntyre</add>
+                        ]</add></head>
+                    <ab><add facs="#f014_z049" type="compositorial" hand="#comp" place="inline">McIntyre</add></ab>
                     <lb />
-                </head>
+                
                 <p><add change="#StC" facs="iiifmossesmanifest.json#f014_z000" hand="#HM"
                         place="inline" rend="no_caret"><metamark change="#StC" facs="#f014_z047"
                             function="break" place="margin inline" rend="bracket">[</metamark>
