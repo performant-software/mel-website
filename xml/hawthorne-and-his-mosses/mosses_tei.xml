@@ -3819,7 +3819,7 @@
                             <hi rend="double-underline">N</hi>ow
                         </add>
                     <add change="#StC" facs="iiifmossesmanifest.json#f014_z000" hand="#HM"
-                        place="left" rend="no_caret">,</add> <add change="#StBa" facs="#f014_z046"
+                        place="inline" rend="no_caret">,</add> <add change="#StBa" facs="#f014_z046"
                         hand="#HM" place="inline" rend="no_caret">I</add> do not <del change="#StB"
                         facs="iiifmossesmanifest.json#f014_z001" hand="#HM" rend="single-stroke">
                     think</del> ^<add change="#StC" facs="iiifmossesmanifest.json#f014_z002"
