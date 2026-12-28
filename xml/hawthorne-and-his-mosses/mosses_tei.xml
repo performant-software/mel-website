@@ -2758,7 +2758,7 @@
                     </add></metamark><lb/>
                 <head rend="center" type="main">Hawthor<del type="overwritten" hand="#HM">e</del><add type="overwritten" hand="#HM" place="inline">ne</add> &amp; his Mosses,<lb/>
                     &#x2014; // &#x2014;</head>
-                <head type="subhead" rend="center">By a Virginian spending July in Vermont.
+                <head type="sub-head" rend="center">By a Virginian spending July in Vermont.
                     <lb/>&#x2014; // &#x2014;</head>
                 <p>&#160;&#160;&#160;&#160;&#160;A papered chamber in a fine<lb /> old farm-house &#x2014; a mile from any other
                     dwelling,<lb /> and dipped to the eaves in foliage &#x2014; surrounded by<lb />
@@ -3801,7 +3801,7 @@
                         <hi rend="double-underline">By a Virginian Spending July in Vermont</hi>
                         <lb/></add>
                     <add facs="#f014_z049" type="compositorial" hand="#comp" place="inline">McIntyre</add></head>
-                    <head type="subhead" rend="center"><add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
+                    <head type="sub-head" rend="center"><add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
                         [</add>
                     <add change="#StD" facs="#f014_z054" hand="#ED" place="inline" rend="no_caret"><del
                             change="#StE" facs="#f014_z051" hand="#comp" rend="overwritten">(</del>concluded
