@@ -3801,8 +3801,8 @@
                         <hi rend="double-underline">By a Virginian Spending July in Vermont</hi>
                         <lb/></add><lb />
                     </head>
-                <head type="sub-head" rend="center"><add facs="#f014_z049" type="compositorial" hand="#comp" place="margin">McIntyre</add><lb/>
-                    <add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
+                <head type="sub-head"><add facs="#f014_z049" type="compositorial" hand="#comp" place="margin">McIntyre</add></head>
+                <head type="sub-head" rend="center"><add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
                         [</add>
                     <add change="#StD" facs="#f014_z054" hand="#ED" place="inline" rend="no_caret"><del
                             change="#StE" facs="#f014_z051" hand="#comp" rend="overwritten">(</del>concluded
@@ -3815,10 +3815,9 @@
                 
                 <p><add change="#StC" facs="iiifmossesmanifest.json#f014_z000" hand="#HM"
                         place="inline" rend="no_caret"><metamark change="#StC" facs="#f014_z047"
-                            function="break" place="margin inline" rend="bracket">[</metamark>
+                            function="break" place="inline" rend="bracket">[</metamark>
                             <hi rend="double-underline">N</hi>ow
-                        </add>
-                    <add change="#StC" facs="iiifmossesmanifest.json#f014_z000" hand="#HM"
+                        </add><add change="#StC" facs="iiifmossesmanifest.json#f014_z000" hand="#HM"
                         place="inline" rend="no_caret">,</add> <add change="#StBa" facs="#f014_z046"
                         hand="#HM" place="inline" rend="no_caret">I</add> do not <del change="#StB"
                         facs="iiifmossesmanifest.json#f014_z001" hand="#HM" rend="single-stroke">
