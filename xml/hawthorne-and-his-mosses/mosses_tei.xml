@@ -3445,8 +3445,8 @@
                         facs="#f009_z027" hand="#HM" place="above" rend="caret">mouthes</add> of the
                     dark charac-<lb />ters of Hamlet, Timon, Lear, and Iago, he <lb />craftily says, <metamark
                         change="#StBa" facs="#f009_z028" function="caret" place="inline"
-                        rend="guideline">^</metamark><add>or </add><add change="#StBa"
-                        facs="#f009_z030" hand="#HM" place="above" rend="caret">^ sometimes</add><add
+                        rend="guideline">^</metamark><add>or </add><metamark>^</metamark><add change="#StBa"
+                        facs="#f009_z030" hand="#HM" place="above" rend="caret">sometimes</add><add
                         change="#StBa" facs="#f009_z029" hand="#HM" place="above" rend="caret"> <del
                             change="#StBa" hand="#HM" rend="single-stroke">rather</del> insinuates</add>
                     the things, <del change="#StBa" facs="#f009_z031" hand="#HM"
