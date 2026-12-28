@@ -658,7 +658,7 @@
   /* Need head with TEI parent to distinguish from HTML head */
   tei-head {
     display: block;
-    font-size: 18pt; /* 150% of your 12pt tei-p size, independent of parent container size */
+    font-size: 16pt; /* 125% of your 12pt tei-p size, independent of parent container size */
     font-family: Georgia, serif;
   }
   tei-head[type="sub-head"] {
