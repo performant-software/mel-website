@@ -3395,7 +3395,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f009" />
-                    <metamark facs="#f009_z000" function="folio" n="9" place="upper-right">10</metamark>
+                    <metamark facs="#f009_z000" function="folio" n="10" place="upper-right">10</metamark>
                 </p>
                 <p>largely developed in him. Perhaps he does<lb />not give us a ray of his light for
                     every shade <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>of <del rend="overwritten">t</del><add rend="overwritten" hand="#ESM" place="inline">his</add> <metamark change="#StBa" facs="#f009_z002"
@@ -3459,11 +3459,11 @@
                         change="#StBa" facs="#f009_z035" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f009_z036"
                         hand="#HM" place="above" rend="caret">Tormented</add> into desperation, Lear
-                    the frantic King <metamark change="#StBa" facs="#f009_z037" function="caret"
-                        place="inline" rend="guideline">^</metamark><add change="#StBa"
+                    the frantic King <metamark change="#StC" facs="#f009_z037" function="caret"
+                        place="inline" rend="guideline">^</metamark><add change="#StC"
                         facs="#f009_z038" hand="#HM" place="above" rend="caret">tears off the mask,</add> <lb /><add
                         change="#StBa" facs="#f009_z039" hand="#HM" place="margin" rend="no-caret">
-                    &amp;</add> speaks the sane madness of vital truth. <lb />But, as I before said,
+                    &amp;</add> speaks the sane<!-- rev narrative --> madness of vital truth. <lb />But, as I before said,
                     it is the least part of <lb />genius that attracts admiration. And so, <del
                         change="#StBa" facs="#f009_z040" hand="#HM" rend="single-stroke">all the</del></p>
             </div>
@@ -3471,14 +3471,14 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f010" />
-                    <metamark facs="#f010_z003" function="folio" n="11" place="top right"
+                    <metamark facs="#f010_z003" function="folio" n="11" place="upper-right"
                         rend="pencil">11</metamark>
                 </p>
                 <p><del change="#StBa" facs="#f010_z000" hand="#HM" rend="single-stroke">snobbish</del> <metamark
                         change="#StBa" facs="#f010_z001" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f010_z002"
                         hand="#HM" place="above" rend="caret">much of the blind, unbridled</add>
-                    admiration that has been heaped <lb />upon Shakespeare, has been lavished upon
+                    admiration that has been heaped <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>upon Shakespeare, has been lavished upon
                     the <lb /> least part of him. And few of his endless <lb /> commentators &amp;
                     critics seem to have <metamark change="#StBa" facs="#f010_z005" function="caret"
                         place="inline" rend="guideline">^</metamark> <add change="#StBa"
@@ -3511,7 +3511,7 @@
                         facs="#f010_z019" hand="#HM" rend="overwritten">,</del> <metamark
                         change="#StBa" facs="#f010_z019" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f010_z020"
-                        hand="#HM" place="above" rend="caret">do,</add> as for what he did not <lb />
+                            hand="#HM" place="above" rend="caret">do,</add> as for what he did not <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>
                     do<add change="#StBa" facs="#f010_z021" hand="#HM" place="inline"
                         rend="no-caret">,</add> <metamark change="#StBa" facs="#f010_z022"
                         function="caret" place="inline" rend="guideline">^</metamark><add
@@ -3575,8 +3575,8 @@
                     Nathaniel Hawthorne is a man, <metamark change="#StBa" facs="#f010_z053"
                         function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f010_z052" hand="#HM" place="above" rend="caret">as
-                    yet, almost</add> utterly <lb />mistaken among men. Here &amp; there, in some <lb />quiet
-                    arm-chair in the noisy town, or some <lb />deep nook among the <add
+                            yet, almost</add> utterly <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>mistaken among men. Here &amp; there, in some <lb />quiet
+                    arm-chair in the noisy town, or some <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>deep nook among the <add
                         change="#StBa" facs="#f010_z054" hand="#ESM" place="inspace" rend="blank-filling">noisless</add> mountains, he may <lb />be appreciated
                     for something of what he is.</p>
             </div>
@@ -3744,7 +3744,7 @@
 
                 <pb facs="#f013" />
                 <metamark change="StBa" facs="#f013_z003" function="folio" n="14"
-                    place="top right margin">14</metamark>
+                    place="upper-right">14</metamark>
                 <p>
                     <add change="#StC" hand="#HM" place="inline">not Shakespeare, but only Master
                         William Shakespeare <lb /> of the <metamark
@@ -3794,7 +3794,7 @@
                 from the last number.)”.” (NN PT, 658)-->
                 <pb facs="#f014" />
                 <metamark change="#StD" facs="#f014_z055" function="folio" n="14-2"
-                    place="top right margin">14 1/2</metamark>
+                    place="upper-right">14 1/2</metamark>
                 <head>
                     <metamark change="#StD" facs="#f014_z052" function="title-smallcap"
                         place="below" rend="underline">[double underline]</metamark>
@@ -4310,7 +4310,7 @@
                 <p>
                     <pb facs="#f017" />
                     <metamark change="metadata#StB" facs="#f017_z064" function="folio" n="16"
-                        place="top right margin">folio number 16</metamark>
+                        place="upper-right">16</metamark>
                 </p>
                 <p>given<add change="metadata#StBa" facs="#f017_z062" hand="metadata#HM"
                         place="margin" rend="no_caret">,</add> <metamark change="metadata#StC"
@@ -4510,7 +4510,7 @@
                 <p>
                     <pb facs="#f018" />
                     <metamark change="metadata#StB" facs="#f018_z058" function="folio" n="17"
-                        place="top right margin">folio number 17</metamark>
+                        place="upper-right">17</metamark>
                 </p>
                 <p>It were the vilest thing you could say<lb /> of a true American author<add
                         change="metadata#StBa" facs="#f018_z057" hand="metadata#HM" place="inline"
@@ -4707,7 +4707,7 @@
                 <p>
                     <pb facs="#f019" />
                     <metamark change="metadata#StB" facs="#f019_z064" function="folio" n="18"
-                        place="top right margin">folio number 18</metamark>
+                        place="upper-right">18</metamark>
                 </p>
                 <p><metamark change="metadata#StB" facs="#f019_z063" place="margin left" rend="x">x</metamark>time
                     led by <metamark change="metadata#StC" facs="#f019_z062" function="insertion"
@@ -4874,7 +4874,7 @@
                 <p>
                     <pb facs="#f020" />
                     <metamark change="metadata#StB" facs="#f020_z061" function="folio" n="19"
-                        place="top right margin">folio number 19</metamark>
+                        place="upper-right">19</metamark>
                 </p>
                 <p>And by confessing him<add change="metadata#StBa" facs="#f020_z060"
                         hand="metadata#HM" place="inspace" rend="no_caret">,</add> you thereby
@@ -5040,7 +5040,7 @@
                 <p>
                     <pb facs="#f021" />
                     <metamark change="metadata#StB" facs="#f021_z040" function="folio" n="20"
-                        place="top right margin" rend="no_caret">folio number 20</metamark>
+                        place="upper-right" rend="no_caret">20</metamark>
                 </p>
                 <p>subse<metamark change="metadata#StE" facs="#f021_z038"
                         function="line-end_hyphenation" place="inline" rend="bracket">bracket</metamark>quently
@@ -5170,7 +5170,7 @@
                 <p>
                     <pb facs="#f022" />
                     <metamark change="metadata#StB" facs="#f022_z074" function="folio" n="21"
-                        place="top right margin" rend="pencil">folio number 21</metamark>
+                        place="upper-right" rend="pencil">21</metamark>
                 </p>
                 <p>is better than to be in at the harvest of others<add change="metadata#StBa"
                         facs="#f022_z073" hand="metadata#HM" place="inline" rend="no_caret">.</add>
@@ -5358,7 +5358,7 @@
                 <p>
                     <pb facs="#f023" />
                     <metamark change="#StB" facs="#f023_z008" function="folio" n="22"
-                        place="margin top">folio number "22"</metamark>
+                        place="margin top">"22"</metamark>
                 </p>
                 <p>reserve the thorough and acute appreciation of what<lb /> he is<add
                         change="#StBa"
@@ -5489,7 +5489,7 @@
                 <p>
                     <pb facs="#f024" />
                     <metamark change="#StB" facs="#f024_z027" function="folio" n="23"
-                        place="top right margin">folio notation: "23"</metamark>
+                        place="upper-right">folio notation: "23"</metamark>
                 </p>
                 <p>Young Goodman<add change="#StBa" facs="#f024_z071" hand="#HM" place="inline"
                         rend="no_caret">,</add> too<add change="#StBa" facs="#f024_z070" hand="#HM"
@@ -5682,7 +5682,7 @@
                 <p>
                     <pb facs="#f025" />
                     <metamark change="#StB" facs="#f025_z018" function="folio" n="24"
-                        place="top right margin" rend="pencil">folio number "24"</metamark>
+                        place="upper-right" rend="pencil">"24"</metamark>
                 </p>
                 <p>Belshazzar's when he banquetted his lords in Babylon<add change="#StBa"
                         facs="#f025_z070" hand="#HM" place="inline" rend="no_caret">.</add><lb /></p>
@@ -5837,7 +5837,7 @@
             <div type="leaf">
                 <pb facs="#f026" />
                 <metamark change="#StB" facs="#f026_z026" function="folio" n="25"
-                    place="top right margin" rend="pencil">folio number 25</metamark>
+                    place="upper-right" rend="pencil">25</metamark>
                 <p>be amazed at the wondrous ability of those<lb />
 					<del change="#StC"
                         facs="#f026_z024" hand="#HM" rend="single-stroke">now
@@ -5981,7 +5981,7 @@
                     <pb facs="#f027" />
                 </p>
                 <metamark change="#StB" facs="#f027_z020" function="folio" n="26"
-                    place="top right margin" rend="pencil">folio number 26</metamark>
+                    place="upper-right" rend="pencil">26</metamark>
                 <p><del change="#StC" facs="#f027_z019" hand="#HM" rend="strikethrough">infinite
                     subject.</del> By some people<add change="#StBa" facs="#f027_z026" hand="#HM"
                         place="inline" rend="no_caret">,</add> <del change="#StBa" facs="#f027_z018"
@@ -6028,6 +6028,7 @@
         </body>
     </text>
 
+<!-- READING TEXT -->
     <text xml:id="reading">
         <body>
 
