@@ -47,8 +47,11 @@
    </teiHeader>
    <text>
       <body>
-         
-           <div><pb facs="https://iiif.archivengine.com/iiif/3/xmvd680rsanz94duuo1e8rx1kn34;1" corresp="manuscript_f000"/>
+         <ab type="shortcuts">
+            <ref target="#part-1">Part I</ref>
+            <ref target="#part-2">Part II</ref>
+         </ab>
+         <div xml:id="part-1"><pb facs="https://iiif.archivengine.com/iiif/3/xmvd680rsanz94duuo1e8rx1kn34;1" corresp="manuscript_f000"/>
             
             <head type="main">Hawthorne and His Mosses,</head>
             <head type="sub-head">By a Virginian Spending July in Vermont<lb/>
@@ -167,7 +170,7 @@
                <hi rend="bold">Truth</hi> in; especially, when it seems to have an aspect  of newness, as America did in 1492, <reg change="#StE" facs="#f013_z010">tho'</reg> it was then  just as old, and perhaps older than Asia, only 
                <hi rend="bold">those </hi>sagacious philosophers, the common sailors, had never  seen it before; swearing it was all water <reg change="#StE" facs="#f013_z012">and</reg> moonshine  there. <hi rend="bold">（to be concluded next week)</hi></p></div>
             
-         <div>
+         <div xml:id="part-2">
             <pb facs="https://iiif.archivengine.com/iiif/3/toeyju7juajsg5gs1m4styx9ytrb;1" corresp="manuscript_f014"/>
             <head type="main">Hawthorne and His Mosses</head>
             <head type="sub-head">By a Virginian Spending July in Vermont<lb/>
@@ -453,7 +456,7 @@
             </p>
             <p>And here<hi rend="bold">, </hi>let me throw out another conceit of mine touching this American Shiloh<hi rend="bold">,</hi> or "Master Genius<hi rend="bold">,"</hi>
                 as Hawthorne calls him<hi rend="bold">.</hi> May it not be<hi rend="bold">,</hi> that this commanding mind has not been<hi rend="bold">,</hi> is not<hi rend="bold">,</hi> and never will be<hi rend="bold">, </hi>individually developed in any one man<hi rend="bold">?</hi> And would it<hi rend="bold">,</hi> indeed<hi rend="bold">, </hi>appear so unreasonable to suppose<hi rend="bold">,</hi> that this great fullness and overflowing may be<hi rend="bold">,</hi> or may be destined to be<hi rend="bold">, </hi>shared by a plurality of men of genius<hi rend="bold">?</hi> Surely<hi rend="bold">,</hi> to take the very greatest example on record<hi rend="bold">,</hi> Shakespeare cannotbe regarded as in himself the concretion of all the genius of his time<hi rend="bold">;</hi> nor as so immeasurably beyond Marlow<hi rend="bold">,</hi> Webster<hi rend="bold">,</hi>
-                Ford<hi rend="bold">,</hi> Beaumont<hi rend="bold">,</hi> Jonson<hi rend="bold">,</hi> that those great men can be said to share none of his<hi rend="bold">power?</hi> For one<hi rend="bold">, </hi>I conceive that there were dramatists in Elizabeth's day<hi rend="bold">,</hi> between whom <reg facs="#f025_z026">and </reg>Shakespeare the distance was by no means great<hi rend="bold">.</hi> Let anyone, hitherto little acquainted with those neglected old authors<hi rend="bold">, </hi>for the first time read them thoroughly<hi rend="bold">,</hi> or even read Charles Lamb's Specimens of them<hi rend="bold">,</hi> and he will
+                Ford<hi rend="bold">,</hi> Beaumont<hi rend="bold">,</hi> Jonson<hi rend="bold">,</hi> that those great men can be said to share none of his <hi rend="bold">power?</hi> For one<hi rend="bold">, </hi>I conceive that there were dramatists in Elizabeth's day<hi rend="bold">,</hi> between whom <reg facs="#f025_z026">and </reg>Shakespeare the distance was by no means great<hi rend="bold">.</hi> Let anyone, hitherto little acquainted with those neglected old authors<hi rend="bold">, </hi>for the first time read them thoroughly<hi rend="bold">,</hi> or even read Charles Lamb's Specimens of them<hi rend="bold">,</hi> and he will
             <pb facs="https://iiif.archivengine.com/iiif/3/h5ljn3rxxt4t60beeo1rhb896eum;1" corresp="manuscript_f026"/>
             be amazed at the wondrous ability of those
                <hi rend="bold">Anaks of </hi>men<hi rend="bold">,</hi> and shocked at this renewed example of the fact<hi rend="bold">,</hi> that Fortune has more to do with fame than merit, -- though<hi rend="bold">,</hi> without merit<hi rend="bold">, </hi>lasting fame there can be none<hi rend="bold">.</hi>
@@ -463,7 +466,7 @@
                 has shed "such a light<hi rend="bold">,</hi> as never illuminates the earth, save when a great heart burns as the household fire of a grand intellect."
             </p>
             <p>The words are his,<hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>"<hi rend="bold">-- </hi>in the "Select Party<hi rend="bold">";</hi> and they are a magnificent setting to a <hi rend="bold">coincident sentiment </hi>of my own<hi rend="bold">,</hi> but <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>
-               <hi rend="bold">ramblingly</hi>expressed yesterday<hi rend="bold">, </hi>in reference to himself<hi rend="bold">.</hi> Gainsay it who will<hi rend="bold">,</hi> as I now write<hi rend="bold">, </hi>I am <hi rend="bold">P</hi>osterity speaking by proxy<hi rend="bold"> -- </hi>and after times will make it more than good<hi rend="bold">,</hi> when I declare <hi rend="bold">--</hi> that the American<hi rend="bold">, </hi>who up to the present day<hi rend="bold">,</hi> has evinced<hi rend="bold">,</hi> in Literature<hi rend="bold">,</hi> the largest brain <hi rend="bold">with </hi>the largest heart<hi rend="bold">,</hi> that man is Nathaniel Hawthorne<hi rend="bold">. </hi>Moreover<hi rend="bold">,</hi> that whatever Nathaniel Hawthorne may hereafter write<hi rend="bold">,</hi> "The Mosses from an Old Manse" will
+               <hi rend="bold">ramblingly</hi> expressed yesterday<hi rend="bold">, </hi>in reference to himself<hi rend="bold">.</hi> Gainsay it who will<hi rend="bold">,</hi> as I now write<hi rend="bold">, </hi>I am <hi rend="bold">P</hi>osterity speaking by proxy<hi rend="bold"> -- </hi>and after times will make it more than good<hi rend="bold">,</hi> when I declare <hi rend="bold">--</hi> that the American<hi rend="bold">, </hi>who up to the present day<hi rend="bold">,</hi> has evinced<hi rend="bold">,</hi> in Literature<hi rend="bold">,</hi> the largest brain <hi rend="bold">with </hi>the largest heart<hi rend="bold">,</hi> that man is Nathaniel Hawthorne<hi rend="bold">. </hi>Moreover<hi rend="bold">,</hi> that whatever Nathaniel Hawthorne may hereafter write<hi rend="bold">,</hi> "The Mosses from an Old Manse" will
                <hi rend="bold">be</hi> ultimately accounted his masterpiece<hi rend="bold">. </hi>For there is a sure<hi rend="bold">,</hi> though a secret sign in some works which prove the culmination of the powers <hi rend="bold">(only the developable ones, however)</hi> that produced them<hi rend="bold">.</hi> But I am by no means desirous of the glory of a prophet<hi rend="bold">.</hi> I pray Heaven that Hawthorne may yet prove me an impostor in this prediction<hi rend="bold">.</hi>
                
                <hi rend="bold">Especially, as I somehow cling to the strange fancy, that, in all men, hiddenly reside certain wondrous, occult properties -- as in some </hi>
