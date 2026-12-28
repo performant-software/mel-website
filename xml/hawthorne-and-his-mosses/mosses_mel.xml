@@ -50,9 +50,9 @@
          
            <div><pb facs="https://iiif.archivengine.com/iiif/3/xmvd680rsanz94duuo1e8rx1kn34;1" corresp="manuscript_f000"/>
             
-            <head type="main">Hawthorne and His Mosses,<lb/>
-            By a Virginian Spending July in Vermont<lb/>
-            Part I</head>
+            <head type="main">Hawthorne and His Mosses,</head>
+            <head type="sub-head">By a Virginian Spending July in Vermont<lb/>
+            (Part I)</head>
             
             <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/0f9ffb9f-6636-46b1-947a-44355b620144;1" corresp="lw_f000"/>
             <p>A papered chamber in a fine old farm-house -- a mile from any other dwelling, and dipped to the eaves in foliage -- surrounded by mountains, old woods, and Indian ponds, -- this, surely, is the place to write of Hawthorne. Some charm is in this northern air, for love and duty seem both impelling to the task. A man of a deep and noble nature has seized me in this seclusion. His wild, witch voice rings thro' me; or, in softer cadences, I seem to hear it in the songs of the hill-side birds, that sing in the larch trees at my window.</p>
@@ -169,9 +169,9 @@
             
          <div>
             <pb facs="https://iiif.archivengine.com/iiif/3/toeyju7juajsg5gs1m4styx9ytrb;1" corresp="manuscript_f014"/>
-            <head type="main">Part II<lb/>Hawthorne and His Mosses</head>
-            <head type="sub-head">By a Virginian Spending July in Vermont
-               [concluded from the last number.]</head>
+            <head type="main">Hawthorne and His Mosses</head>
+            <head type="sub-head">By a Virginian Spending July in Vermont<lb/>
+               Part II</head>
                <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/348fa8a5-9db2-41f6-8e36-a177b6b45833;1" corresp="lw_f003"/>
             <p>
                <hi rend="bold">Now</hi>
@@ -197,7 +197,7 @@
          
             <pb facs="https://iiif.archivengine.com/iiif/3/56ll5fz0r4cyr22z0eyo4moox70q;1" corresp="manuscript_f016"/>
             <p>Let America then <hi rend="bold">prize</hi> and cherish her 
-               <hi rend="bold">writers;</hi>yea<hi rend="bold">,</hi> let her glorify them. They are not  so many in number<hi rend="bold">,</hi> as to exhaust her  good-will<hi rend="bold">.</hi> And while she has good kit<hi rend="bold">h</hi>
+               <hi rend="bold">writers;</hi> yea<hi rend="bold">,</hi> let her glorify them. They are not  so many in number<hi rend="bold">,</hi> as to exhaust her  good-will<hi rend="bold">.</hi> And while she has good kit<hi rend="bold">h</hi>
                 and kin of her own<hi rend="bold">,</hi> to take to her bosom<hi rend="bold">,</hi>
                 let her not lavish her embraces upon the 
                <hi rend="bold">household of</hi>
@@ -248,8 +248,6 @@
                
                <hi rend="bold">Without malice, but to speak the plain fact, they</hi> but furnish an appendix to Goldsmith<hi rend="bold">,</hi> and other English authors. And we want no American Goldsmiths<hi rend="bold">:</hi> nay<hi rend="bold">,</hi> we want no American Miltons<hi rend="bold">.</hi>
             </p>
-         </div>
-         <div type="leaf" n="19">
             <pb facs="https://iiif.archivengine.com/iiif/3/jubhs4si2y8kg4kvd6fqit26d0zi;1" corresp="manuscript_f018"/>
             <p>It were the vilest thing you could say of a true American author<hi rend="bold">.</hi>that he were an American <hi rend="bold">Tompkins.</hi> Call him an American<hi rend="bold">,</hi>
                 and have done<hi rend="bold">;</hi> for you cannot say
@@ -273,11 +271,9 @@
                
                <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/> duly <hi rend="bold">recognise</hi> the meritorious writers that are our own<hi rend="bold">;--</hi>those writers<hi rend="bold">,</hi> who breathe that unshackled<hi rend="bold">,</hi> democratic spirit <hi rend="bold">of Christianity</hi>
                 in all things<hi rend="bold">,</hi>
-               <hi rend="bold">which</hi>now takes the<hi rend="bold">practical</hi> lead in th<hi rend="bold">is</hi> world, though  at the same</p>
-         </div>
-         <div type="leaf" n="20">
+               <hi rend="bold">which</hi>now takes the<hi rend="bold">practical</hi> lead in th<hi rend="bold">is</hi> world, though  at the same
             <pb facs="https://iiif.archivengine.com/iiif/3/lb9oc02cq3tkjcfxhgrfjc5o4bsc;1" corresp="manuscript_f019"/>
-            <p>time led by <hi rend="bold">ourselves-us Americans.</hi> Let us boldly contemn all imitation<hi rend="bold">,</hi> though it comes to us graceful and fragrant as the morning<hi rend="bold">;</hi>And foster all
+            time led by <hi rend="bold">ourselves-us Americans.</hi> Let us boldly contemn all imitation<hi rend="bold">,</hi> though it comes to us graceful and fragrant as the morning<hi rend="bold">;</hi>And foster all
                <hi rend="bold">originality</hi>
                <hi rend="bold">, </hi>though<hi rend="bold">,</hi>
                <hi rend="bold">at first</hi>, it be crabbed and ugly as our own pine knots. And if any of our authors fail<hi rend="bold">,</hi> or seem to fail<hi rend="bold">,</hi>
@@ -300,8 +296,7 @@
                <hi rend="bold">away</hi> inland into his deep and noble nature<hi rend="bold">,</hi> you will hear the far roar of his Niagara. Give not over to future generations the glad duty of acknowledging him for what he is<hi rend="bold">.</hi> Take that joy to yourself, in your own generation<hi rend="bold">;</hi> and so shall he feel those grateful <hi rend="bold">impressions</hi>
                <hi rend="bold">in </hi>him<hi rend="bold">,</hi>
                 that may<hi rend="bold">possibly</hi> prompt him to the full flower of some<hi rend="bold">still</hi> greater achievement in your eyes.</p>
-         </div>
-         <div type="leaf" n="21">
+         
             <pb facs="https://iiif.archivengine.com/iiif/3/yc34nr61zx4wh957jmgwjwyip14v;1" corresp="manuscript_f020"/>
             <p>And by confessing him<hi rend="bold">,</hi> you thereby confess others<hi rend="bold">;</hi> you brace the whole brotherhood<hi rend="bold">. </hi>For genius<hi rend="bold">,</hi>
                 all over the world<hi rend="bold">,</hi> stands hand in hand<hi rend="bold">,</hi> and one shock of recognition runs the whole circle round<hi rend="bold">.</hi>
@@ -332,12 +327,9 @@
                 and it is an honorable thing to <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>
                <hi rend="bold">confess to </hi>what is honorable in others<hi rend="bold">.</hi>
             </p>
-            <p>But I cannot leave my subject yet. No man can read a fine author<hi rend="bold">,</hi> and relish him to his very bones<hi rend="bold">,</hi> while he reads<hi rend="bold">,</hi> without</p>
-         </div>
-         <div type="leaf" n="22">
+            <p>But I cannot leave my subject yet. No man can read a fine author<hi rend="bold">,</hi> and relish him to his very bones<hi rend="bold">,</hi> while he reads<hi rend="bold">,</hi> without
             <pb facs="https://iiif.archivengine.com/iiif/3/gtw9ckc9bomrarkvqgs5f6ifiu5q;1" corresp="manuscript_f021"/>
-            <p/>
-            <p>subsequently fancying to himself some ideal image of the man and his mind<hi rend="bold">.</hi> And if you rightly look for it<hi rend="bold">,</hi> you will almost always find that <hi rend="bold">t</hi>he <hi rend="bold">author</hi> himself has some<hi rend="bold">where</hi>
+            subsequently fancying to himself some ideal image of the man and his mind<hi rend="bold">.</hi> And if you rightly look for it<hi rend="bold">,</hi> you will almost always find that <hi rend="bold">t</hi>he <hi rend="bold">author</hi> himself has some<hi rend="bold">where</hi>
                 furnished you with his own picture<hi rend="bold">.</hi>For poets (whether in prose or verse)<hi rend="bold">,</hi> being painters of Nature<hi rend="bold">,</hi> are like their brethren of the pencil<hi rend="bold">,</hi>
                the true portrait-painters<hi rend="bold">,</hi>
                <hi rend="bold">who</hi>, in the multitude of likenesses to be <hi rend="bold">sketched,</hi> do not <hi rend="bold">invariably</hi>
@@ -371,11 +363,9 @@
                 For I have just been gleaning through the <reg change="#StE" facs="#f021_z004">m</reg>osses<hi rend="bold">,</hi>
                 picking up many things here and there that had previously escaped me<hi rend="bold">.</hi>
                <hi rend="bold">And</hi> I found that but to glean after this man<hi rend="bold">,</hi>
-            </p>
-         </div>
-         <div type="leaf" n="23">
+            
             <pb facs="https://iiif.archivengine.com/iiif/3/podv5fv5co4eixachjioek3yrcvz;1" corresp="manuscript_f022"/>
-            <p>is better than to be in at the harvest of others<hi rend="bold">.</hi> To be frank <hi rend="bold">(</hi>though<hi rend="bold">,</hi> perhaps<hi rend="bold">,</hi> rather foolish<hi rend="bold">)</hi> notwithstanding what I wrote yesterday of these <hi rend="bold">M</hi>osses<hi rend="bold">,</hi> I had not then culled them all<hi rend="bold">;</hi> but had<hi rend="bold">,</hi> nevertheless<hi rend="bold">,</hi> been sufficiently 
+            is better than to be in at the harvest of others<hi rend="bold">.</hi> To be frank <hi rend="bold">(</hi>though<hi rend="bold">,</hi> perhaps<hi rend="bold">,</hi> rather foolish<hi rend="bold">)</hi> notwithstanding what I wrote yesterday of these <hi rend="bold">M</hi>osses<hi rend="bold">,</hi> I had not then culled them all<hi rend="bold">;</hi> but had<hi rend="bold">,</hi> nevertheless<hi rend="bold">,</hi> been sufficiently 
                <hi rend="bold">sensible of the</hi> subtle essence<hi rend="bold">, </hi>
                <hi rend="bold">in them, as to write</hi> as I did<hi rend="bold">.</hi>
                 To what infinite height of loving wonder and admiration I may yet be borne<hi rend="bold">,</hi> when by repeatedly banquetting on these <hi rend="bold">M</hi>osses<hi rend="bold">,</hi> I shall have thoroughly incorporated the<hi rend="bold">ir</hi>
@@ -406,11 +396,9 @@
                   <reg change="#StE" facs="#f022_z012">.</reg>
                </hi> The truth seems to be<hi rend="bold">,</hi> that like many other geniuses<hi rend="bold">,</hi>
                this <hi rend="bold">M</hi>an of <hi rend="bold">M</hi>osses takes great delight in hoodwinking the world<hi rend="bold">,--</hi>at least<hi rend="bold">,</hi> with respect to himself<hi rend="bold">.</hi> Personally<hi rend="bold">,</hi>
-               I dou<hi rend="bold">b</hi>t not<hi rend="bold">,</hi> that he rather prefers to be <hi rend="bold">generally</hi> esteemed but a so-so sort of author<hi rend="bold">;</hi> being willing to</p>
-         </div>
-         <div type="leaf" n="24">
+               I dou<hi rend="bold">b</hi>t not<hi rend="bold">,</hi> that he rather prefers to be <hi rend="bold">generally</hi> esteemed but a so-so sort of author<hi rend="bold">;</hi> being willing to
             <pb facs="https://iiif.archivengine.com/iiif/3/vi19s3tkv669b7034y3lajvmvrb6;1" corresp="manuscript_f023"/>
-            <p>reserve the thorough and acute appreciation of what he is<hi rend="bold">,</hi> to that party <hi rend="bold">most</hi> qualified to judge<hi rend="bold">--</hi>that is<hi rend="bold">,</hi>
+            reserve the thorough and acute appreciation of what he is<hi rend="bold">,</hi> to that party <hi rend="bold">most</hi> qualified to judge<hi rend="bold">--</hi>that is<hi rend="bold">,</hi>
                
                <hi rend="bold">to </hi>himself<hi rend="bold">.</hi> Besides<hi rend="bold">,</hi> at the bottom of their natures<hi rend="bold">,</hi> men like Hawthorne<hi rend="bold">,</hi> in many things<hi rend="bold">,</hi> deem the plaudits of the public such strong presumptive evidence of mediocrity in the object of them<hi rend="bold">,</hi> that it would in some degree render them doubtful of their own powers<hi rend="bold">,</hi> did they hear much and vociferous braying concerning them in the public pastures<hi rend="bold">.</hi> True<hi rend="bold">,</hi> I have been braying myself (if you please to be witty enough<hi rend="bold">,</hi> to have it so) but then I claim to be the first that has so brayed in this particular matter<hi rend="bold">;</hi> and therefore<hi rend="bold">,</hi> while pleading guilty to the charge<hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/> still claim all the merit due to originality.
             </p>
@@ -431,11 +419,9 @@
                <hi rend="bold">,</hi> in every bosom<hi rend="bold">,</hi> the deep mystery of sin<reg change="#StE" facs="#f023_z010">"</reg>
                <hi rend="bold">
                   <reg change="#StE" facs="#f023_z010">.</reg>
-               </hi> And with</p>
-         </div>
-         <div type="leaf" n="25">
+               </hi> And with
             <pb facs="https://iiif.archivengine.com/iiif/3/cn94m6v08x4gs0p1wkmb1h8y5um7;1" corresp="manuscript_f024"/>
-            <p>Young Goodman<hi rend="bold">,</hi> too<hi rend="bold">,</hi> in allegorical pursuit of his Puritan wife<hi rend="bold">,</hi> you cry out in your anguish<hi rend="bold">,--</hi>
+            Young Goodman<hi rend="bold">,</hi> too<hi rend="bold">,</hi> in allegorical pursuit of his Puritan wife<hi rend="bold">,</hi> you cry out in your anguish<hi rend="bold">,--</hi>
             </p>
             <p>
                <hi rend="bold">"</hi>'Faith!<hi rend="bold">'</hi> shouted Goodman Brown, in a voice of agony and desperation; and the echoes of the forest mocked him, crying--
@@ -453,11 +439,9 @@
                <hi rend="bold">perhaps, nothing that equals it. </hi>And the test is this<hi rend="bold">:</hi> read any canto in "The Faery Queen<hi rend="bold">,</hi>" and then read "A Select Party<hi rend="bold">,</hi>" and decide which pleases you the most<hi rend="bold">,--</hi>
                <hi rend="bold">that is, if you are qualified to judge. </hi>Do not be frightened at this<hi rend="bold">;</hi> for when Spencer was alive<hi rend="bold">,</hi> he was thought of very much as Hawthorne is now<hi rend="bold">, --</hi> was generally
                <hi rend="bold">accounted </hi>just such a "gentle" harmless man<hi rend="bold">.</hi> It may be<hi rend="bold">,</hi>
-                that to common eyes<hi rend="bold">,</hi> the sublimity of Hawthorne seems lost in his sweetness<hi rend="bold">, --</hi> as perhaps in this same "Select Party" of his<hi rend="bold">;</hi> for whom<hi rend="bold">,</hi> he has builded so august a dome ofsunset clouds<hi rend="bold">,</hi> and served them on richer plate<hi rend="bold">,</hi> than</p>
-         </div>
-         <div type="leaf" n="26">
+                that to common eyes<hi rend="bold">,</hi> the sublimity of Hawthorne seems lost in his sweetness<hi rend="bold">, --</hi> as perhaps in this same "Select Party" of his<hi rend="bold">;</hi> for whom<hi rend="bold">,</hi> he has builded so august a dome ofsunset clouds<hi rend="bold">,</hi> and served them on richer plate<hi rend="bold">,</hi> than
             <pb facs="https://iiif.archivengine.com/iiif/3/beflhu2ygaj6klte6zkeu3x6bqsn;1" corresp="manuscript_f025"/>
-            <p>Belshazzar's when he banquetted his lords in Babylon<hi rend="bold">.</hi>
+            Belshazzar's when he banquetted his lords in Babylon<hi rend="bold">.</hi>
                
             </p>
             <p>But my <hi rend="bold">chief </hi>business now<hi rend="bold">,</hi> is to point out a particular page in this piece<hi rend="bold">,</hi> having reference to an honoredguest<hi rend="bold">,</hi> who <hi rend="bold">under </hi>the name of "The Master Genius"but in the guise <hi rend="bold">of </hi>"ayoung man of poor attire<hi rend="bold">,</hi>
@@ -469,11 +453,9 @@
             </p>
             <p>And here<hi rend="bold">, </hi>let me throw out another conceit of mine touching this American Shiloh<hi rend="bold">,</hi> or "Master Genius<hi rend="bold">,"</hi>
                 as Hawthorne calls him<hi rend="bold">.</hi> May it not be<hi rend="bold">,</hi> that this commanding mind has not been<hi rend="bold">,</hi> is not<hi rend="bold">,</hi> and never will be<hi rend="bold">, </hi>individually developed in any one man<hi rend="bold">?</hi> And would it<hi rend="bold">,</hi> indeed<hi rend="bold">, </hi>appear so unreasonable to suppose<hi rend="bold">,</hi> that this great fullness and overflowing may be<hi rend="bold">,</hi> or may be destined to be<hi rend="bold">, </hi>shared by a plurality of men of genius<hi rend="bold">?</hi> Surely<hi rend="bold">,</hi> to take the very greatest example on record<hi rend="bold">,</hi> Shakespeare cannotbe regarded as in himself the concretion of all the genius of his time<hi rend="bold">;</hi> nor as so immeasurably beyond Marlow<hi rend="bold">,</hi> Webster<hi rend="bold">,</hi>
-                Ford<hi rend="bold">,</hi> Beaumont<hi rend="bold">,</hi> Jonson<hi rend="bold">,</hi> that those great men can be said to share none of his<hi rend="bold">power?</hi> For one<hi rend="bold">, </hi>I conceive that there were dramatists in Elizabeth's day<hi rend="bold">,</hi> between whom <reg facs="#f025_z026">and </reg>Shakespeare the distance was by no means great<hi rend="bold">.</hi> Let anyone, hitherto little acquainted with those neglected old authors<hi rend="bold">, </hi>for the first time read them thoroughly<hi rend="bold">,</hi> or even read Charles Lamb's Specimens of them<hi rend="bold">,</hi> and he will</p>
-         </div>
-         <div type="leaf" n="27">
+                Ford<hi rend="bold">,</hi> Beaumont<hi rend="bold">,</hi> Jonson<hi rend="bold">,</hi> that those great men can be said to share none of his<hi rend="bold">power?</hi> For one<hi rend="bold">, </hi>I conceive that there were dramatists in Elizabeth's day<hi rend="bold">,</hi> between whom <reg facs="#f025_z026">and </reg>Shakespeare the distance was by no means great<hi rend="bold">.</hi> Let anyone, hitherto little acquainted with those neglected old authors<hi rend="bold">, </hi>for the first time read them thoroughly<hi rend="bold">,</hi> or even read Charles Lamb's Specimens of them<hi rend="bold">,</hi> and he will
             <pb facs="https://iiif.archivengine.com/iiif/3/h5ljn3rxxt4t60beeo1rhb896eum;1" corresp="manuscript_f026"/>
-            <p>be amazed at the wondrous ability of those
+            be amazed at the wondrous ability of those
                <hi rend="bold">Anaks of </hi>men<hi rend="bold">,</hi> and shocked at this renewed example of the fact<hi rend="bold">,</hi> that Fortune has more to do with fame than merit, -- though<hi rend="bold">,</hi> without merit<hi rend="bold">, </hi>lasting fame there can be none<hi rend="bold">.</hi>
                
             </p>
@@ -491,8 +473,7 @@
                </hi>
             </p>
             <p>Once more -- for it is hard to be finite upon an infinite subject, and all <hi rend="bold">subjects </hi>are infinite.</p>
-         </div>
-         <div type="leaf" n="28">
+         
             <pb facs="https://iiif.archivengine.com/iiif/3/detcwspymda1yptc8yvs5rkutp6i;1" corresp="manuscript_f027"/>
             <p> By some people<hi rend="bold">,</hi>this entire 
                <hi rend="bold">scrawl of mine</hi>may be esteemed altogether unnecessary<hi rend="bold">,</hi>
