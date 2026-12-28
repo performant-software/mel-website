@@ -109,6 +109,15 @@
     content: "]";
     color: black;
   }
+  /* Double underline (works on <hi> or any element with rend="double-underline") */
+  [rend~="double-underline"] {
+    text-decoration: underline double;
+  }
+
+  /* Any element with @rend="pencil" rendered in grey (matches your existing #767676) */
+  [rend~="pencil"] {
+    color: #767676;
+  }
   tei-addName {
     /* Empty Rule Set */
   }
