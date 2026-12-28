@@ -47,64 +47,46 @@
    </teiHeader>
    <text>
       <body>
-         <div type="leaf" n="1">
-            <pb facs="https://iiif.archivengine.com/iiif/3/xmvd680rsanz94duuo1e8rx1kn34;1" corresp="manuscript_f000"/>
+         
+           <div><pb facs="https://iiif.archivengine.com/iiif/3/xmvd680rsanz94duuo1e8rx1kn34;1" corresp="manuscript_f000"/>
             
-            <head>Hawthorne and His Mosses,</head>
-            <head>By a Virginian Spending July in Vermont</head>
-            <head>Part I</head>
+            <head type="main">Hawthorne and His Mosses,<lb/>
+            By a Virginian Spending July in Vermont<lb/>
+            Part I</head>
             
             <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/0f9ffb9f-6636-46b1-947a-44355b620144;1" corresp="lw_f000"/>
             <p>A papered chamber in a fine old farm-house -- a mile from any other dwelling, and dipped to the eaves in foliage -- surrounded by mountains, old woods, and Indian ponds, -- this, surely, is the place to write of Hawthorne. Some charm is in this northern air, for love and duty seem both impelling to the task. A man of a deep and noble nature has seized me in this seclusion. His wild, witch voice rings thro' me; or, in softer cadences, I seem to hear it in the songs of the hill-side birds, that sing in the larch trees at my window.</p>
             <p>Would that all excellent books were foundlings, without father or mother, that so it might be, we could glorify them, without including their ostensible authors. Nor would any true man take exception to this; -- least of all, he who writes, -- </p>
-            <p>But more than this. I know not</p>
-         </div>
-         <div type="leaf" n="2">
+            <p>But more than this. I know not
             <pb facs="https://iiif.archivengine.com/iiif/3/e7cleef9aeh4pcqiken45n80g0t2;1" corresp="manuscript_f001"/>
-            <p>what would be the right name to put on the title-page of an excellent book, but this I feel, that the names of all fine authors are fictitious ones, far more so than that of Junius-- simply standing, as they do, for the  mystical, ever-eluding Spirit of all Beauty, which  ubiquitously possesses  men of genius. Purely <reg>imaginative</reg>
+            what would be the right name to put on the title-page of an excellent book, but this I feel, that the names of all fine authors are fictitious ones, far more so than that of Junius-- simply standing, as they do, for the  mystical, ever-eluding Spirit of all Beauty, which  ubiquitously possesses  men of genius. Purely <reg>imaginative</reg>
                <orig>imagina tive</orig> as this fancy may appear, it nevertheless seems to  receive some warrantry from the fact, that on a personal  interview no great author has ever come up to the  idea of his reader. But that dust of which our  bodies are composed, how can it fitly express  the nobler intelligences among us? With reverence be  it spoken, that not even in the case of one deemed  more than man, not even in our Saviour, did his 
 					visible frame betoken anything of the augustness of the nature within.  Else, how could those Jewish eyewitnesses fail to  see heaven in his glance.</p>
-            <p> It is curious, how a man may travel  along a country road, and yet miss the grandest,  or sweetest of prospects, by reason of an intervening  hedge,  so like all other hedges, as in no way  to hint of the  wide landscape beyond. So  has it been with me concerning the enchanting  landscape in the soul of this Hawthorne, this most  excellent Man of Mosses. His "Old Manse" has been  written now four years, but I never read it till a day or two since.. I had seen it in the book-stores --  heard of it often -- even had it recommended to me  by a tasteful friend, as a rare, quiet book, perhaps  too deserving of popularity to be popular. But there are  so many books called "excellent," and so much</p>
-         </div>
-         <div type="leaf" n="3">
-            <pb facs="https://iiif.archivengine.com/iiif/3/ggnleqpnbyc5wjy8hjt6hxasbr0s;1" corresp="manuscript_f002"/>
-            <p>unpopular merit, that amid the thick stir of  other things, the hint of my tasteful friend was  disregarded; and for four years the Mosses on  the old Manse never refreshed me with their  perennial green. It may be, however, that all this  while, the book, like wine, was only improving in  flavor and body. At any rate, it so chanced  that this long procrastination eventuated in a happy  result. At breakfast the other day, a mountain  girl, a cousin of mine, who for the last two weeks  has every morning helped me to strawberries and  raspberries,-- which, likethe roses and pearls in the fairy tale,  seemed to fall into the saucer from those strawberry-  beds her cheeks,-- this delightful creature, this charming  Cherry says to me -- "I see you spend your mornings  in the hay-mow; and yesterday I found there '"Dwight's  Travels in New England'". Now I have something far  better than that,--something more congenial to our  summer on these hills. Take these raspberries, and  then I will give you some moss." -- "Moss"! said I. -- "Yes,  and you must take it to the barn with you, and  good-bye to 'Dwight' ". [With that she left me, and soon returned with a volume, verdantly  bound, and garnished with a curious frontispiece in  green,-- nothing less, than a fragment of real moss  cunningly pressed to a fly-leaf. -- "Why this," said I  spilling my raspberries, "this is the 'Mosses from an  Old Manse'." "Yes" said cousin Cherry "yes, it is that flowery  Hawthorne." --</p>
-            <p>-- "Hawthorne and Mosses" said I "no more:  it is morning: it is July in the country: and I</p>
-         </div>
-         <div type="leaf" n="4">
+            <p> It is curious, how a man may travel  along a country road, and yet miss the grandest,  or sweetest of prospects, by reason of an intervening  hedge,  so like all other hedges, as in no way  to hint of the  wide landscape beyond. So  has it been with me concerning the enchanting  landscape in the soul of this Hawthorne, this most  excellent Man of Mosses. His "Old Manse" has been  written now four years, but I never read it till a day or two since.. I had seen it in the book-stores --  heard of it often -- even had it recommended to me  by a tasteful friend, as a rare, quiet book, perhaps  too deserving of popularity to be popular. But there are  so many books called "excellent," and so much
+            <pb facs="https://iiif.archivengine.com/iiif/3/ggnleqpnbyc5wjy8hjt6hxasbr0s;1" corresp="manuscript_f002"/> unpopular merit, that amid the thick stir of  other things, the hint of my tasteful friend was  disregarded; and for four years the Mosses on  the old Manse never refreshed me with their  perennial green. It may be, however, that all this  while, the book, like wine, was only improving in  flavor and body. At any rate, it so chanced  that this long procrastination eventuated in a happy  result. At breakfast the other day, a mountain  girl, a cousin of mine, who for the last two weeks  has every morning helped me to strawberries and  raspberries,-- which, likethe roses and pearls in the fairy tale,  seemed to fall into the saucer from those strawberry-  beds her cheeks,-- this delightful creature, this charming  Cherry says to me -- "I see you spend your mornings  in the hay-mow; and yesterday I found there '"Dwight's  Travels in New England'". Now I have something far  better than that,--something more congenial to our  summer on these hills. Take these raspberries, and  then I will give you some moss." -- "Moss"! said I. -- "Yes,  and you must take it to the barn with you, and  good-bye to 'Dwight' ". [With that she left me, and soon returned with a volume, verdantly  bound, and garnished with a curious frontispiece in  green,-- nothing less, than a fragment of real moss  cunningly pressed to a fly-leaf. -- "Why this," said I  spilling my raspberries, "this is the 'Mosses from an  Old Manse'." "Yes" said cousin Cherry "yes, it is that flowery  Hawthorne." --</p>
+            <p>-- "Hawthorne and Mosses" said I "no more:  it is morning: it is July in the country: and I
             <pb facs="https://iiif.archivengine.com/iiif/3/3rqminmlhqpu57bfc6sy6nzoooe5;1" corresp="manuscript_f003"/>
-            <p>am off for the barn".</p>
+            am off for the barn".</p>
             <p>Stretched on that new mown clover,  the hill-side breeze blowing over me 
                <hi rend="bold">thro'</hi> the wide barn door, and soothed by the hum of the  bees in the meadows around, how magically  stole over me this <hi rend="bold">Mossy</hi>
                <hi rend="bold">Man</hi>! And how amply,  how bountifully, did he redeem that delicious  promise to his guests in the Old Manse, of whom  it is written -- "Others could give them pleasure,  "<hi rend="bold">or</hi> amusement, or instruction -- these could be  "picked up anywhere -- but it was for me to  "give them rest. Rest, in a life of trouble! What  "better could be done for  weary and  "world-worn spirits? what better could be done  "for anybody, who came within our magic  "circle, than to throw the spell of a magic spirit  "over him?" -- So all that day, <hi rend="bold">half-</hi>buried in the  new clover , I watched this Hawthorne's  "Assyrian dawn, and Paphian sunset and moon- rise, from the summit of our Eastern Hill."</p>
             <p>The soft ravishments of the man spun me round  about in a web of dreams, and when the book was  closed, when the spell was over, this wizard  "dismissed me with but misty reminiscences, as if  I had been dreaming of him"</p>
-            <p>What a mild moonlight of contemplative humor bathes that Old Manse!-- the rich and  rare distilment of a spicy and slowly-oozing heart. No rollicking <hi rend="bold">rudeness,</hi> no gross fun fed on fat dinners,  and bred in the lees of wine,-- but a humor  so spiritually gentle, so high, so deep, and yet</p>
-         </div>
-         <div type="leaf" n="5">
+            <p>What a mild moonlight of contemplative humor bathes that Old Manse!-- the rich and  rare distilment of a spicy and slowly-oozing heart. No rollicking <hi rend="bold">rudeness,</hi> no gross fun fed on fat dinners,  and bred in the lees of wine,-- but a humor  so spiritually gentle, so high, so deep, and yet
             <pb facs="https://iiif.archivengine.com/iiif/3/nczikvd3o0s31r7yantfne359cf2;1" corresp="manuscript_f004"/>
-            <p>so richly  relishable, that it <hi rend="bold">were</hi>
+            so richly  relishable, that it <hi rend="bold">were</hi>
                 hardly  inappropriate in an angel. <hi rend="bold">It</hi> is the  very religion of mirth; for nothing so human  but it may be advanced to that. The orchard of  the <hi rend="bold">Old</hi> Manse seems the visible type of the  fine mind that has described  it. Those  twisted, and contorted old trees, <hi rend="bold"/>
                <hi rend="bold"/>And then, as surrounded  by these grotesque forms, and hushed in the  noon-day repose of this Hawthorne's <hi rend="bold">spell</hi>, how <hi rend="bold">aptly</hi>
                 might the still fall of his ruddy thoughts  into your soul be symbolized by "the thump of  a great apple, in the <hi rend="bold">stillest</hi> afternoon, falling  without a breath of wind, from the mere  necessity of perfect ripeness"<hi rend="bold">!</hi> For no less ripe  than ruddy are the apples of <hi rend="bold">the</hi> thoughts and fancies in  this sweet Man of Mosses. "Buds and Bird-voices"--  What a delicious thing is that!"Will the world  ever be so decayed, that Spring may not renew  its greenness<hi rend="bold">?</hi>"<hi rend="bold">--</hi> And the "Fire-Worship"<hi rend="bold">.</hi> Was ever  the hearth so glorified into an altar before?  The mere title of that piece is better than any  common work in fifty folio volumes. How 
-               <hi rend="bold">exquisite</hi> is this:-- "Nor did it lessen the charm  "of his soft, familiar courtesy and helpfulness,  that the mighty spirit, were opportunity offered  him, would run riot through the peaceful  house, wrap its inmates in his terrible embrace, and leave nothing of them save their whitened</p>
-         </div>
-         <div type="leaf" n="6">
+               <hi rend="bold">exquisite</hi> is this:-- "Nor did it lessen the charm  "of his soft, familiar courtesy and helpfulness,  that the mighty spirit, were opportunity offered  him, would run riot through the peaceful  house, wrap its inmates in his terrible embrace, and leave nothing of them save their whitened
             <pb facs="https://iiif.archivengine.com/iiif/3/lzxgftqgn5dm0tvjmrcber7hzkfq;1" corresp="manuscript_f005"/>
-            <p>bones. This possibility of mad destruction only  made his domestic kindness the more beautiful  and touching. It was so sweet of him, being  endowed with such power, to dwell, day after  day, and one long, lonesome night after  another, on the dusky hearth, only now and then  betraying his wild nature, by thrusting his  red tongue out of the chimney-top! True, he had  done much mischief in the world, and was  pretty certain to do more, but his warm heart  atoned for all<hi rend="bold">;</hi> He was kindly to the race of man."</p>
+            bones. This possibility of mad destruction only  made his domestic kindness the more beautiful  and touching. It was so sweet of him, being  endowed with such power, to dwell, day after  day, and one long, lonesome night after  another, on the dusky hearth, only now and then  betraying his wild nature, by thrusting his  red tongue out of the chimney-top! True, he had  done much mischief in the world, and was  pretty certain to do more, but his warm heart  atoned for all<hi rend="bold">;</hi> He was kindly to the race of man."</p>
             <p>But he has still other apples,  not  quite so ruddy, though full as ripe;--apples, that  have been left to wither on the tree, after the  pleasant autumn gathering is past. The  sketch of "<hi rend="bold">The</hi> Old Apple Dealer is conceived in  the subtlest spirit of sadness; he whose "subdued  and nerveless boyhood prefigured his abortive  prime, which, likewise, contained within itself  the prophecy and image of <hi rend="bold">his</hi> lean and torpid  age" Such <hi rend="bold">touches</hi> as are <hi rend="bold">in</hi> this piece can not  proceed from any common heart. They argue  such a depth of tenderness, such a boundless sym-pathy with <hi rend="bold">all</hi> forms of being, such an omni-present love, that we must needs say, that this  Hawthorne is here almost alone in <hi rend="bold">his</hi>
                <hi rend="bold">generation,</hi>
                 -- at least, in the artistic manifestation of these  things<hi rend="bold">.</hi>
-               <hi rend="bold">Still</hi> more. Such <hi rend="bold">touches</hi> as these,  -- and many, very many <hi rend="bold">similar ones,</hi>, all through his  chapters<hi rend="bold">--</hi>furnish clews, whereby we enter a</p>
-         </div>
-         <div type="leaf" n="7">
+               <hi rend="bold">Still</hi> more. Such <hi rend="bold">touches</hi> as these,  -- and many, very many <hi rend="bold">similar ones,</hi>, all through his  chapters<hi rend="bold">--</hi>furnish clews, whereby we enter a
             <pb facs="https://iiif.archivengine.com/iiif/3/bpzi37scod4htzhoiu1pgi80fia4;1" corresp="manuscript_f006"/>
-            <p>little way into the intricate, profound  heart <hi rend="bold">where</hi> they originated. And we see, that  suffering<hi rend="bold">,</hi> some time or other <hi rend="bold">and in some shape or other, -- </hi>
-               this only can enable any man to depict it in others. All over <hi rend="bold">him,</hi> Hawthorne's <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/54481a01-9717-4045-82f4-20a3528702b3;1" corresp="lw_f001"/> melancholy rests 
-
-               <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/> like an Indian Summer<hi rend="bold">,</hi>
-               <hi rend="bold">which tho' bathing a whole country  in one softness, still reveals the distinctive  hue of </hi>
-               <hi rend="bold">every</hi>
-               <hi rend="bold"> towering hill</hi>, <hi rend="bold">and each </hi>
+            little way into the intricate, profound  heart <hi rend="bold">where</hi> they originated. And we see, that  suffering<hi rend="bold">,</hi> some time or other <hi rend="bold">and in some shape or other, -- </hi>
+               this only can enable any man to depict it in others. All over <hi rend="bold">him,</hi> Hawthorne's <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/54481a01-9717-4045-82f4-20a3528702b3;1" corresp="lw_f001"/> melancholy rests <hi rend="bold"/> like an Indian Summer<hi rend="bold">, which tho' bathing a whole country in one softness, still reveals the distinctive  hue of every towering hill</hi>, <hi rend="bold">and each </hi>
                <hi rend="bold">far-winding vale.</hi>
             </p>
             <p>But it is the least part of genius  that attracts admiration. Where Hawthorne is  known, he seems to be <hi rend="bold">deemed</hi> a pleasant  writer, with a pleasant style, -- a sequestered,  harmless man, from whom any deep and  weighty thing would <hi rend="bold">hardly be anticipated: --</hi>
@@ -113,8 +95,6 @@
                 of <hi rend="bold">these,</hi> a great, deep intellect, which drops down  into <hi rend="bold">the</hi> universe like a <hi rend="bold">plummet</hi>. <hi rend="bold">Or, love</hi> and humor are only the eyes, through which such an intellect  views this world. The great beauty in such a  mind is but the product of its strength. What,  to all readers, can be more charming than the piece entitled "Monsieur du Miroir"<hi rend="bold">;</hi> and to  a <hi rend="bold">reader</hi> at all capable of <hi rend="bold">fully</hi> fathoming it, what, at the  same time, can possess more mystical depth of meaning? <hi rend="bold">-- Yes,</hi>
                <hi rend="bold">there he sits,</hi> and look<hi rend="bold">s</hi> at me, --this "shape of mystery", this "identical Monsieur du Miroir<hi rend="bold">."</hi>
             </p>
-         </div>
-         <div type="leaf" n="8">
             <pb facs="https://iiif.archivengine.com/iiif/3/pqn15ri8iuxomt0c2sw5cque64qr;1" corresp="manuscript_f007"/>
             <p>
                <hi rend="bold">--</hi> "Methinks I should tremble now, were his  wizard power of gliding through all impediments  in search of me, to place him suddenly before  my eyes" How profound, nay appalling, is  the moral evolved by the "Earth's Holocaust"<hi rend="bold">;</hi>
@@ -135,11 +115,9 @@
                <hi rend="bold">black.</hi>
                <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>   But this darkness  but gives more effect to the evermoving dawn,  that forever <hi rend="bold">advances</hi> through it, and <hi rend="bold">circumnavigates</hi>
                 his world. Whether Hawthorne has simply availed  himself of this mystical blackness as a means 
-               <hi rend="bold">to</hi> the wondrous effects he makes it to produce  in his lights and shades; or whether there really  lurks in him, perhaps unknown to himself,  a touch of Puritanic gloom,-- this, I cannot</p>
-         </div>
-         <div type="leaf" n="9">
+               <hi rend="bold">to</hi> the wondrous effects he makes it to produce  in his lights and shades; or whether there really  lurks in him, perhaps unknown to himself,  a touch of Puritanic gloom,-- this, I cannot
             <pb facs="https://iiif.archivengine.com/iiif/3/ufb9co5ub8uviiok2n3t7szm041c;1" corresp="manuscript_f008"/>
-            <p>altogether tell. Certain it is, however, that this great power of blackness in him derives its force from its appeals to that Calvinistic sense of <hi rend="bold">Innate</hi>
+            altogether tell. Certain it is, however, that this great power of blackness in him derives its force from its appeals to that Calvinistic sense of <hi rend="bold">Innate</hi>
                <hi rend="bold">Depravity</hi> and original Sin, from whose visitations, in some shape or other, no deeply thinking mind is always and wholly free. <hi rend="bold">For, in</hi> certain moods, no man can weigh this world, without throwing in something, <hi rend="bold">somehow</hi>
                <hi rend="bold">Original</hi>
                <hi rend="bold">Sin</hi>, to strike the uneven balance. At all events, perhaps no
@@ -149,13 +127,9 @@
                <hi rend="bold">bright</hi> gildings but fringe, and play upon the edges of thunder-clouds<hi rend="bold">.</hi>--  In one word, the world is mistaken in this Nathaniel Hawthorne. He himself must often have smiled at its absurd misconception <hi rend="bold">of him.</hi> He is immeasurably deeper than the plummet of the mere critic. For it is not the <hi rend="bold">brain</hi> that can test such a man; it is only the heart. You cannot come to know greatness by <hi rend="bold">inspecting it;</hi> there is no glimpse to be caught of it, except by intuition; you <hi rend="bold">need not</hi> ring it, you but touch it, and you find it is gold</p>
             <p>     now <hi rend="bold">it is</hi>
                <hi rend="bold">that</hi> blackness in Hawthorne, of which I have spoken, that so fixes and fascinates me. It may be<hi rend="bold">,</hi>
-               <hi rend="bold">nevertheless,</hi> that it is too</p>
-         </div>
-         <div type="leaf" n="10">
-            <p>
+               <hi rend="bold">nevertheless,</hi> that it is too
                <pb facs="https://iiif.archivengine.com/iiif/3/vfoibzwq5rnellr25hhhouxj1ksa;1" corresp="manuscript_f009"/>
-            </p>
-            <p>largely developed in him. Perhaps he doesnot give us a ray of his light for every shade of his <hi rend="bold">dark.</hi> But however this may be, this blackness it is that furnishes the infinite obscure of his back-ground,-- that back-ground, against which Shakespeare plays his grandest conceits, the things that have made for Shakespeare his <hi rend="bold">loftiest, but most circumscribed</hi> renown, as the <hi rend="bold">profoundest</hi>
+            largely developed in him. Perhaps he doesnot give us a ray of his light for every shade of his <hi rend="bold">dark.</hi> But however this may be, this blackness it is that furnishes the infinite obscure of his back-ground,-- that back-ground, against which Shakespeare plays his grandest conceits, the things that have made for Shakespeare his <hi rend="bold">loftiest, but most circumscribed</hi> renown, as the <hi rend="bold">profoundest</hi>
                of thinkers. For by philosophers Shakespeare is not <hi rend="bold">adored</hi> as the great man of tragedy and comedy.--"Off with his head! so much for Buckingham!" this sort of rant, <hi rend="bold">interlined</hi>
                 by <hi rend="bold">an</hi>other hand, bring<hi rend="bold">s</hi> down the house,--those mistaken souls, who dream of Shakespeare as a <hi rend="bold">mere</hi> man of Richard-the-Third humps, and Macbeth daggers. But it is those deep 
                <hi rend="bold">far-away</hi> things in him; those occasional flashings-forth of the intuitive Truth in him; those short, quick probings <hi rend="bold">at</hi> the very axis of reality:-- these are the things that make Shakespeare, Shakes-peare. Through the <hi rend="bold">mouths</hi> of the dark charac-ters of Hamlet, Timon, Lear, and Iago, he craftily says, <hi rend="bold">or </hi>
@@ -163,11 +137,8 @@
                <hi rend="bold"> insinuates</hi> the things, <hi rend="bold">which</hi> we feel to be so terrifically true, that it were all but mad-ness for any good man, in his own propercharacter, to utter, or even hint of them. 
                <hi rend="bold">Tormented</hi> into desperation, Lear the frantic King <hi rend="bold">tears off the mask,</hi>
                
-               <hi rend="bold">and</hi> speaks the sane madness of vital truth. But, as I before said, it is the least part of genius that attracts admiration. And so, </p>
-         </div>
-         <div type="leaf" n="11">
+               <hi rend="bold">and</hi> speaks the sane madness of vital truth. But, as I before said, it is the least part of genius that attracts admiration. And so,
             <pb facs="https://iiif.archivengine.com/iiif/3/fa16p42ls8dw8zq8jwk88m84w6d0;1" corresp="manuscript_f010"/>
-            <p>
                <hi rend="bold">much of the blind, unbridled</hi> admiration that has been heaped upon Shakespeare, has been lavished upon the  least part of him. And few of his endless  commentators and critics seem to have <hi rend="bold">remembered,</hi>
                <hi rend="bold">or even</hi>
                <hi rend="bold">,</hi>
@@ -179,8 +150,6 @@
                <hi rend="bold">,</hi> for the spiritual truth as it is in 
                <hi rend="bold">that</hi> great genius; -- it is<hi rend="bold">,</hi>
                <hi rend="bold">then,</hi> no matter of surprise  that <hi rend="bold">in a contemporaneous age</hi>, Nathaniel Hawthorne is a man, <hi rend="bold">as yet, almost</hi> utterly mistaken among men. Here and there, in some quiet arm-chair in the noisy town, or some deep nook among the <hi rend="bold">noisless</hi> mountains, he may be appreciated for something of what he is.</p>
-         </div>
-         <div type="leaf" n="12">
             <pb facs="https://iiif.archivengine.com/iiif/3/subw65vras3h1lj9cx7dicat8c6g;1" corresp="manuscript_f011"/>
             <p>But unlike Shakespeare, who was forced to <hi rend="bold">the contrary course</hi> by circumstances, Hawthorne <hi rend="bold">(</hi>either from simple disinclination, or else from inaptitude) refrains from all the <hi rend="bold">popularizing noise</hi> and show of broad farce, <hi rend="bold">and</hi> blood-besmeared tragedy; content with the still, rich utterance<hi rend="bold">s</hi> of a great intellect in repose, and which sends few thoughts into circulation, except they be arterialized <hi rend="bold">at</hi> his large warm lungs, and expanded in his honest heart.</p>
             <p>Nor need you fix upon that blackness in him, if it suit you not. Nor, indeed, will all readers discern it, for it is, <hi rend="bold">mostly,</hi>
@@ -188,25 +157,19 @@
             <p>     Some may start to read of Shakespeare and Hawthorne on the same page. They may say, that if an illustration were needed, a lesser light might have sufficed to elucidate this Hawthorne, this <hi rend="bold">small</hi> man of yesterday. But I am not, willingly, one of those, who, as touching Shakespeare at least, exemplify the maxim of Rochefoucault, that "we exalt the reputation of some, in order to depress that of others"<hi rend="bold">;--</hi><note type="editorial">NN could not identify the source of Melville's quote, but there are several editions (mostly from the late 18th century) with that exact translation of the maxim.</note> who, to teach all <hi rend="bold"> noble-souled aspirants</hi> that there is no hope for them, pronounce Shakespeare absolutely unapproachable. 
                <hi rend="bold">But</hi>
                <hi rend="bold">Shakespeare</hi> has been approached. There are minds that have gone as <hi rend="bold">far</hi> as Shakespeare into the universe. And hardly a mortal man, <hi rend="bold">who,</hi>
-               at some time or other, has not felt as great thoughts in him as any you will find in Hamlet. We must not <hi rend="bold">inferentially</hi> malign mankind</p>
-         </div>
-         <div type="leaf" n="13">
+               at some time or other, has not felt as great thoughts in him as any you will find in Hamlet. We must not <hi rend="bold">inferentially</hi> malign mankind
             <pb facs="https://iiif.archivengine.com/iiif/3/tqxxx6fuygdr8ks1xpiiiap4l1sm;1" corresp="manuscript_f012"/>
-            <p>for the sake of any one man, whoever he may be. This is too cheap a purchase of contentment for conscious mediocrity to make. Besides, this absolute and unconditional adoration of Shakespeare has grown to be a part of our Anglo Saxon superstition<hi rend="bold">s</hi>. The <hi rend="bold">T</hi>hirty <hi rend="bold">N</hi>ine articles are now <hi rend="bold">F</hi>orty. Intolerance has come to exist in this matter.</p>
+            for the sake of any one man, whoever he may be. This is too cheap a purchase of contentment for conscious mediocrity to make. Besides, this absolute and unconditional adoration of Shakespeare has grown to be a part of our Anglo Saxon superstition<hi rend="bold">s</hi>. The <hi rend="bold">T</hi>hirty <hi rend="bold">N</hi>ine articles are now <hi rend="bold">F</hi>orty. Intolerance has come to exist in this matter.</p>
             <p>You must believe in Shakespeare<hi rend="bold">'s</hi>
-               <hi rend="bold">unapproachability,</hi> or quit the country. But what sort of a belief is this for an American, a man who is bound to carry republican progress<hi rend="bold">-iveness</hi> into <hi rend="bold">L</hi>itera-ture, as well as into <hi rend="bold">L</hi>ife? Believe me, my friends, that <hi rend="bold">men not very much inferior to</hi> Shakespeare<hi rend="bold">,</hi> are this day being born on the banks of the Ohio.<note type="editorial">As the manuscript hows, HM originally wrote, "Shakespeares are this day being born." NN rejected HM's revision to "men not very much inferior to  Shakespeare" on the grounds that it was a "toning down" of the "nationalistic extravagances" of the original phrase. MEL retains HM's revision because there is no evidence of such pressure (NN <hi rend="italic">Piazza Tales</hi>, p. 668 note at 245.39).</note> And the day will  come, when you shall say who reads a book by an Englishman <hi rend="bold">that is a modern?</hi>     The great mistake seems to be, that even with those Americans who look forward <hi rend="bold">to</hi> the coming of a great <hi rend="bold">literary</hi> genius among us, they somehow fancy he will come in the costume of Queen Elizabeth's day,-- be a writer of dramas founded upon old English history, or the tales of Boccaccio. Whereas, great geniuses are part<hi rend="bold">s</hi> of the times; they themselves are the times; and possess a correspondent coloring. It is of a <hi rend="bold">piece</hi> with <hi rend="bold">t</hi>he Jews, who while their Shiloh was meekly walking in their streets, were still praying for his magnifi-cent coming; looking for him in a chariot, who was already among them on an ass. Nor must we forget, that, in his own life-time, Shakespeare was</p>
-         </div>
-         <div type="leaf" n="14">
-
+               <hi rend="bold">unapproachability,</hi> or quit the country. But what sort of a belief is this for an American, a man who is bound to carry republican progress<hi rend="bold">-iveness</hi> into <hi rend="bold">L</hi>itera-ture, as well as into <hi rend="bold">L</hi>ife? Believe me, my friends, that <hi rend="bold">men not very much inferior to</hi> Shakespeare<hi rend="bold">,</hi> are this day being born on the banks of the Ohio.<note type="editorial">As the manuscript hows, HM originally wrote, "Shakespeares are this day being born." NN rejected HM's revision to "men not very much inferior to  Shakespeare" on the grounds that it was a "toning down" of the "nationalistic extravagances" of the original phrase. MEL retains HM's revision because there is no evidence of such pressure (NN <hi rend="italic">Piazza Tales</hi>, p. 668 note at 245.39).</note> And the day will  come, when you shall say who reads a book by an Englishman <hi rend="bold">that is a modern?</hi>     The great mistake seems to be, that even with those Americans who look forward <hi rend="bold">to</hi> the coming of a great <hi rend="bold">literary</hi> genius among us, they somehow fancy he will come in the costume of Queen Elizabeth's day,-- be a writer of dramas founded upon old English history, or the tales of Boccaccio. Whereas, great geniuses are part<hi rend="bold">s</hi> of the times; they themselves are the times; and possess a correspondent coloring. It is of a <hi rend="bold">piece</hi> with <hi rend="bold">t</hi>he Jews, who while their Shiloh was meekly walking in their streets, were still praying for his magnifi-cent coming; looking for him in a chariot, who was already among them on an ass. Nor must we forget, that, in his own life-time, Shakespeare was
             <pb facs="https://iiif.archivengine.com/iiif/3/a70qqyy5rohe4vi7dcgdzovew0yt;1" corresp="manuscript_f013"/>
-            <p>not Shakespeare, but only Master William Shakespeare  of the <hi rend="bold">shrewd, thriving</hi>, business firm of Condell, Shakespeare and Co., proprietors  of the Globe Theatre in London; <reg change="metatdata#StE" facs="#f013_z008">and </reg>by a  courtly author,  of the name of Chettle, was hooted at, as an "upstart  crow" beautified "with other birds' feathers."<note facs="#f013_z004 #f013_z005 #f013_z006">The quote from Greene's Groatworth, misattributed and slightly misquoted here, marked on p. xv of volume I of Meville's Dramatic works of William Shakespeare. The Literary World retained both errors in its printing.</note> For, mark it well,  imitation is often the first charge brought against real  originality. Why this is so, there is not space <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/0ece8311-c998-4682-8cfa-24441cfbf95f;1" corresp="lw_f002"/> to set forth here. You must  have plenty of sea-room to tell the 
+            not Shakespeare, but only Master William Shakespeare  of the <hi rend="bold">shrewd, thriving</hi>, business firm of Condell, Shakespeare and Co., proprietors  of the Globe Theatre in London; <reg change="metatdata#StE" facs="#f013_z008">and </reg>by a  courtly author,  of the name of Chettle, was hooted at, as an "upstart  crow" beautified "with other birds' feathers."<note facs="#f013_z004 #f013_z005 #f013_z006">The quote from Greene's Groatworth, misattributed and slightly misquoted here, marked on p. xv of volume I of Meville's Dramatic works of William Shakespeare. The Literary World retained both errors in its printing.</note> For, mark it well,  imitation is often the first charge brought against real  originality. Why this is so, there is not space <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/0ece8311-c998-4682-8cfa-24441cfbf95f;1" corresp="lw_f002"/> to set forth here. You must  have plenty of sea-room to tell the 
                <hi rend="bold">Truth</hi> in; especially, when it seems to have an aspect  of newness, as America did in 1492, <reg change="#StE" facs="#f013_z010">tho'</reg> it was then  just as old, and perhaps older than Asia, only 
-               <hi rend="bold">those </hi>sagacious philosophers, the common sailors, had never  seen it before; swearing it was all water <reg change="#StE" facs="#f013_z012">and</reg> moonshine  there. <hi rend="bold">（to be concluded next week)</hi>
-            </p>
-         </div>
-         <div type="leaf" n="15">
+               <hi rend="bold">those </hi>sagacious philosophers, the common sailors, had never  seen it before; swearing it was all water <reg change="#StE" facs="#f013_z012">and</reg> moonshine  there. <hi rend="bold">（to be concluded next week)</hi></p></div>
+            
+         <div>
             <pb facs="https://iiif.archivengine.com/iiif/3/toeyju7juajsg5gs1m4styx9ytrb;1" corresp="manuscript_f014"/>
-            <head>Part II</head>
+            <head type="main">Part II</head>
             <p>
                <hi rend="bold">Hawthorne and His Mosses</hi>
                
@@ -229,11 +192,6 @@
                </hi>he is sure to be surpassed<hi rend="bold">,</hi>
                
                <hi rend="bold">in one hemisphere or the other.</hi>
-               
-               
-               
-               
-               
                 Nor will it <hi rend="bold">at</hi> all do to say<hi rend="bold">,</hi> that the world is getting<hi rend="bold">grey and grizzled</hi>
                <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>
                now<hi rend="bold">,</hi> and has lost that fresh charm which she wore of old<hi rend="bold">,</hi> and by virtue of which the great poets of past times made themselves 
@@ -245,9 +203,7 @@
                The <hi rend="bold">trillionth</hi> part has not yet been said<hi rend="bold">;</hi> and all that has been said<hi rend="bold">,</hi> but <reg change="#StE" facs="#f014_z007 #f014_z008">mul-tiplies</reg> the avenues to what <hi rend="bold">remains</hi> to be said<hi rend="bold">.</hi>
                It is not so much paucity<hi rend="bold">,</hi> as superabundance of material that <hi rend="bold">seems to</hi> incapacitate<hi rend="bold">modern authors.</hi>
             </p>
-         </div>
          
-         <div type="leaf" n="17">
             <pb facs="https://iiif.archivengine.com/iiif/3/56ll5fz0r4cyr22z0eyo4moox70q;1" corresp="manuscript_f016"/>
             <p>Let America then <hi rend="bold">prize</hi> and cherish her 
                <hi rend="bold">writers;</hi>yea<hi rend="bold">,</hi> let her glorify them. They are not  so many in number<hi rend="bold">,</hi> as to exhaust her  good-will<hi rend="bold">.</hi> And while she has good kit<hi rend="bold">h</hi>
@@ -269,17 +225,15 @@
                      <hi rend="bold">praise mediocrity even, in her own children, before she  praises (for everywhere, merit demands acknowledgment from every one)  the best excellence in the children of any other land. Let  her own authors, I say, have the priority of appreciation. I  was much pleased with a hot-headed Carolina cousin of mine,  who once said,--"If there </hi>
                      <hi rend="bold">were
                      no other American to stand  by, in Literature,--why, then, I would stand by Pop Emmons  and his "Fredoniad," and till
-                     a better epic came along,  swear it was not very far behind the "Iliad." Take away  the words, and in spirit he was sound</hi>.</p>
+                     a better epic came along,  swear it was not very far behind the Iliad." Take away  the words, and in spirit he was sound</hi>.</p>
                
             <p>Not that American genius  needs patronage in order to expand. For that 
                <hi rend="bold">explosive</hi> sort of stuff will expand though screwed  up in a vice<hi rend="bold">,</hi> and bur<hi rend="bold">s</hi>t it<hi rend="bold">,</hi> though it were  triple steel. It is for the nation's sake<hi rend="bold">,</hi>
                 and not for her authors' sake<hi rend="bold">,</hi> that I would have America be heedful of the <hi rend="bold">increasing</hi>
 
-                greatness among her <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/a0db8075-3819-4973-b559-c1ff24618ea8;1" corresp="lw_f004"/> writers. <hi rend="bold">For</hi> how great  the shame<hi rend="bold">,</hi> if other nations should be before  her<hi rend="bold">,</hi> in crowning her heroes of the pen. But  this is almost the case now<hi rend="bold">.</hi> American  authors have received more just and  discriminating praise <hi rend="bold">(</hi>however <hi rend="bold">loftily </hi>and ridiculously</p>
-         </div>
-         <div type="leaf" n="18">
+                greatness among her <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/a0db8075-3819-4973-b559-c1ff24618ea8;1" corresp="lw_f004"/> writers. <hi rend="bold">For</hi> how great  the shame<hi rend="bold">,</hi> if other nations should be before  her<hi rend="bold">,</hi> in crowning her heroes of the pen. But  this is almost the case now<hi rend="bold">.</hi> American  authors have received more just and  discriminating praise <hi rend="bold">(</hi>however <hi rend="bold">loftily </hi>and ridiculously
             <pb facs="https://iiif.archivengine.com/iiif/3/gse3zgpoqsmgkvljnp563k65kdw6;1" corresp="manuscript_f017"/>
-            <p>given<hi rend="bold">,</hi>
+            given<hi rend="bold">,</hi>
                <hi rend="bold">in </hi>
                <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>
                <hi rend="bold">certain cases)</hi> even from some Englishmen<hi rend="bold">,</hi> than from <hi rend="bold">their</hi> own countrymen<hi rend="bold">.</hi>
@@ -555,8 +509,7 @@
                <hi rend="bold">in our</hi>
                Literature." -- But even granting all this<hi rend="bold">;</hi> and adding to it, the assumption that the books of Hawthorne have sold by the five-thousand<hi rend="bold">,--</hi> what does <hi rend="bold">that</hi>
                <hi rend="bold">signify?--</hi> They should be sold by the hundred-thousand<hi rend="bold">;</hi> and read by the million<hi rend="bold">;</hi> and admired by every one who is capable of admiration.
-            </p>
-         </div>
+            </p></div>
       </body>
    </text>
 </TEI>
