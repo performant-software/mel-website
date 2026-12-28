@@ -3415,7 +3415,7 @@
                                     hand="#HM" place="above" rend="caret">profoundest</add>  <del change="#StBa"
                         facs="#f009_z009" hand="#HM" rend="single-stroke">deepest &amp; subtlest-</del><lb />of thinkers.
                     For by philosophers Shakespeare is <lb />not <del change="#StBa"
-                        facs="#f009_z012" hand="#HM" rend="single-stroke">aclaimed</del> <metamark
+                        facs="#f009_z012" hand="#HM" rend="single-stroke">admired</del><!-- rev narrative. NN has 'aclaimed' --> <metamark
                         change="#StBa" facs="#f009_z010" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StBa" facs="#f009_z011" hand="#HM"
                         place="above" rend="caret">adored</add> as the great man of tragedy and <lb />comedy.&#x2014;"Off
