@@ -3403,17 +3403,17 @@
                             change="#StBa" facs="#f009_z003" hand="#HM" place="above" rend="caret">dark.</add> <del change="#StBa" facs="#f009_z001" hand="#HM"
                         rend="single-stroke">gloom.</del>
                     But however this may be, this <lb />blackness it is that furnishes the infinite
-                    obscure <lb />of his back-ground,&#x2014; that back-ground, against<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> which
-                    Shakespeare plays his grandest conceits, <lb />the things that have made for
+                    obscure <!-- rev narrative on the possible fill-in-the-blank? --><lb />of his back-ground,&#x2014; that back-ground, against<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> which
+                    <!-- rev narrative on the possible fill-in-the-blank or double-checking spelling of Shakespeare -->Shakespeare plays his grandest conceits, <lb />the things that have made for
                     Shakespeare <lb />his <del change="#StBa" facs="#f009_z004" hand="#HM"
                         rend="single-stroke">unmatched</del> <metamark change="#StBa"
                         facs="#f009_z005" function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f009_z006" hand="#HM" place="above" rend="caret">loftiest,
-                    but most circumscribed</add> renown, as the <del change="#StBa"
-                        facs="#f009_z009" hand="#HM" rend="single-stroke">deepest &amp; subtlest-</del> <metamark
-                        change="#StBa" facs="#f009_z007" function="caret" place="inline"
-                        rend="guideline">^</metamark><add change="#StBa" facs="#f009_z008"
-                        hand="#HM" place="above" rend="caret">profoundest</add> <lb />of thinkers.
+                            but most circumscribed</add> renown, as the  <metamark
+                                change="#StBa" facs="#f009_z007" function="caret" place="inline"
+                                rend="guideline">^</metamark><add change="#StBa" facs="#f009_z008"
+                                    hand="#HM" place="above" rend="caret">profoundest</add>  <del change="#StBa"
+                        facs="#f009_z009" hand="#HM" rend="single-stroke">deepest &amp; subtlest-</del><lb />of thinkers.
                     For by philosophers Shakespeare is <lb />not <del change="#StBa"
                         facs="#f009_z012" hand="#HM" rend="single-stroke">aclaimed</del> <metamark
                         change="#StBa" facs="#f009_z010" function="caret" place="inline"
