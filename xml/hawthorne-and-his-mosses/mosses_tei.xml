@@ -3748,8 +3748,8 @@
                 <p>
                     <add change="#StC" hand="#HM" place="inline">not Shakespeare, but only Master
                         William Shakespeare <lb /> of the <metamark
-                            change="#StC" facs="#f013_z001" function="insertion"
-                            place="inline" rend="caret">^</metamark><add
+                            change="#StC" facs="#f013_z001" function="caret"
+                            place="inline" rend="guideline">^</metamark><add
                             change="#StC" facs="iiifmossesmanifest.json#f013_add-shrewdthriving"
                             hand="#HM" place="above" rend="caret">shrewd, thriving,</add> business
                         firm of Condell, Shakespeare &amp; Co, proprietors <lb /> of the Globe
