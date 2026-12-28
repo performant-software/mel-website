@@ -48,7 +48,7 @@
    <text>
       <body>
          <ab type="shortcuts">
-            <ref target="#part-1">Part I</ref>
+            <ref target="#part-1">Part I</ref><lb/>
             <ref target="#part-2">Part II</ref>
          </ab>
          <div xml:id="part-1"><pb facs="https://iiif.archivengine.com/iiif/3/xmvd680rsanz94duuo1e8rx1kn34;1" corresp="manuscript_f000"/>
