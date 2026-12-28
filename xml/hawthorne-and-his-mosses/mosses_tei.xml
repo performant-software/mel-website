@@ -3797,7 +3797,7 @@
                     place="upper-right">14 1/2</metamark>
                 <head>
                     <metamark change="#StD" facs="#f014_z052" function="title-smallcap"
-                        place="below" rend="underline">[double underline]</metamark>
+                        place="below" rend="underline">=//=</metamark>
                     <add change="#StD" facs="#f014_z054" hand="#ED" place="overleaf" rend="no_caret">Hawthorne
                         and His Mosses<lb /><metamark change="#StD" facs="#f014_z053"
                             function="capitalize" place="below" rend="underline">double underline</metamark>
@@ -3836,7 +3836,7 @@
                     Not a very great deal <lb /> more<add change="#StBa" facs="#f014_z042"
                         hand="#HM" place="inline" rend="no_caret">,</add> and Nathaniel were <metamark
                         change="#StC" facs="#f014_z041" function="insertion"
-                        place="below inline above" rend="caret">caret with guiding line</metamark><add
+                        place="inline" rend="caret">caret with guiding line</metamark><add
                         change="#StC" facs="iiifmossesmanifest.json#f014_z003" hand="#HM"
                         place="above" rend="caret">verily</add> William.</p>
                 <p>This<add change="#StBa" facs="#f014_z040" hand="#HM" place="inline"
