@@ -3830,8 +3830,8 @@
                         change="#StBa" facs="#f014_z043" hand="#HM" place="inline" rend="no_caret">.</add>
                     Not a very great deal <lb /> more<add change="#StBa" facs="#f014_z042"
                         hand="#HM" place="inline" rend="no_caret">,</add> and Nathaniel were <metamark
-                        change="#StC" facs="#f014_z041" function="insertion"
-                        place="inline" rend="caret">caret with guiding line</metamark><add
+                        change="#StC" facs="#f014_z041" function="caret"
+                        place="inline" rend="guideline">^</metamark><add
                         change="#StC" facs="iiifmossesmanifest.json#f014_z003" hand="#HM"
                         place="above" rend="caret">verily</add> William.</p>
                 <p>This<add change="#StBa" facs="#f014_z040" hand="#HM" place="inline"
@@ -3849,8 +3849,8 @@
                     the world time, <reg change="#StE" facs="#f014_z034">&amp;</reg></add>he is sure
                     to be surpassed<add change="#StBa" facs="#f014_z032" hand="#HM" place="inline"
                         rend="no_caret">,<del change="#StE" facs="#f014_z032" hand="#comp">-</del></add> <lb /><metamark
-                        change="#StB" facs="#f014_z036" function="deletion" place="margin left"
-                        rend="x">x</metamark><add change="#StC"
+                        change="#StB" facs="#f014_z036" function="query" place="margin"
+                        rend="pencil">[x]</metamark><add change="#StC"
                         facs="iiifmossesmanifest.json#f014_z005" hand="#HM" place="above"
                         rend="caret">in one hemisphere or the other.</add> <lb /><del change="#StC"
                         facs="iiifmossesmanifest.json#f014_z006" hand="#HM" rend="single-stroke">and
