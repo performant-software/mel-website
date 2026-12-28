@@ -3663,10 +3663,10 @@
                         rend="pencil">13</metamark>
                 </p>
                 <p><metamark change="#StC" facs="#f012_z001" function="compositor-marks"
-                        place="above" rend="pencil">//</metamark>for the sake of any one man,
+                        place="above" rend="pencil">//</metamark><lb/>for the sake of any one man,
                     whoever he <lb />may be. This is too cheap a purchase of contentment <lb />for
                     conscious mediocrity to make. Besides, <lb />this absolute and unconditional
-                    adoration of <lb />Shakespeare has grown to be a part of our <lb />Anglo Saxon
+                    adoration of <lb />Shakespeare has grown to be a part of our <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>Anglo Saxon
                     superstition<add change="#StBa" facs="#f012_z002" hand="#HM" place="inline"
                         rend="no-caret">s</add>. The <del change="#StBa" facs="#f012_z003"
                         hand="#HM" rend="overwritten">t</del><add change="#StBa" facs="#f012_z003"
@@ -3725,7 +3725,7 @@
                     writer of dramas founded upon <lb />old English history, or the tales of
                     Boccaccio. <lb />Whereas, great geniuses are part<add change="#StBa"
                         facs="#f012_z030" hand="#HM" place="inline" rend="no-caret">s</add> of the
-                    times; <lb />they themselves are the times; and possess a <lb />correspondent
+                    times; <lb />they themselves are the times; and possess a <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>correspondent
                     coloring. </p>
                 <p><metamark change="#StBa" facs="#f012_z031" function="close-para" place="inline"
                         rend="guideline">&lt;&#x2014;</metamark>It is of a <del change="#StBa"
