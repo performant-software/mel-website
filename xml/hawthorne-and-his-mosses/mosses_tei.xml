@@ -3845,7 +3845,7 @@
                             rend="single-stroke">in time</del>
                     </add><add
                         change="#StC" facs="#f014_z033" hand="#HM" place="above" rend="caret">give
-                    the world time, <reg change="#StE" facs="#f014_z034">&amp;</reg></add>he is sure
+                    the world time, &amp;</add> he is sure
                     to be surpassed<add change="#StBa" facs="#f014_z032" hand="#HM" place="inline"
                         rend="no_caret">,<del change="#StE" facs="#f014_z032" hand="#comp">-</del></add> <lb /><metamark
                         change="#StB" facs="#f014_z036" function="query" place="margin"
