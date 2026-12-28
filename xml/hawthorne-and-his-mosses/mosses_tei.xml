@@ -3743,13 +3743,13 @@
             <div type="leaf" n="14">
 
                 <pb facs="#f013" />
-                <metamark change="StBa" facs="#f013_z003" function="folio" n="14"
+                <metamark change="StC" facs="#f013_z003" function="folio" n="14"
                     place="upper-right">14</metamark>
                 <p>
                     <add change="#StC" hand="#HM" place="inline">not Shakespeare, but only Master
                         William Shakespeare <lb /> of the <metamark
                             change="#StC" facs="#f013_z001" function="insertion"
-                            place="inline" rend="guideline">^</metamark><add
+                            place="inline" rend="caret guideline">^</metamark><add
                             change="#StC" facs="iiifmossesmanifest.json#f013_add-shrewdthriving"
                             hand="#HM" place="above" rend="caret">shrewd, thriving</add>, business
                         firm of Condell, Shakespeare &amp; Co, proprietors <lb /> of the Globe
@@ -3763,7 +3763,7 @@
                         so, there is not space to set forth here. You must <lb /> have plenty of
                         sea-room to tell the <lb />
 					<del change="StBa" facs="#f013_z009" hand="#HM"
-                            rend="overwritten">truth</del><add change="StBa" facs="#f013_z009"
+                            rend="overwritten">t</del><add change="StBa" facs="#f013_z009"
                             hand="#HM" place="inline"
                             rend="overwritten">Truth</add> in; especially, when it seems to have an
                         aspect <lb /> of newness, as America did in 1492, tho' it was then <lb />
