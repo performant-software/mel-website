@@ -1946,29 +1946,6 @@
     /* Empty Rule Set */
   }
 }
-tei-ab[type="shortcuts"] {
-    position: sticky;
-    top: 0;
-    display: flex;
-    gap: 0.75rem;
-    padding: 0.5rem 0;
-    background: white;
-    border-bottom: 1px solid #ddd;
-    z-index: 10;
-  }
-
-  tei-ab[type="shortcuts"] tei-ref {
-    padding: 0.25rem 0.6rem;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    text-decoration: none;
-    color: #292929;
-    background: #fafafa;
-  }
-
-  tei-ab[type="shortcuts"] tei-ref:hover {
-    background: #eaeaea;
-  }
 
 /* Language attributes can also be set on the page's root or body. */
 html[lang="ar"],
