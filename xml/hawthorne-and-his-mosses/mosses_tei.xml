@@ -3821,8 +3821,8 @@
                         place="inline" rend="no_caret">,</add> <add change="#StBa" facs="#f014_z046"
                         hand="#HM" place="inline" rend="no_caret">I</add> do not <del change="#StB"
                         facs="iiifmossesmanifest.json#f014_z001" hand="#HM" rend="single-stroke">
-                    think</del> ^<add change="#StC" facs="iiifmossesmanifest.json#f014_z002"
-                        hand="#HM" place="above" rend="caret">say that</add> Nathaniel of Salem is a <lb />greater
+                            think</del> <add change="#StC" facs="iiifmossesmanifest.json#f014_z002"
+                                hand="#HM" place="above" rend="caret">say that</add><metamark function="caret" rend="caret" place="inline">^</metamark> Nathaniel of Salem is a <lb />greater
                     than William of Avon<add change="#StBa" facs="#f014_z045" hand="#HM"
                         place="margin" rend="no_caret">,</add> or as great<add change="#StBa"
                         facs="#f014_z044" hand="#HM" place="inline" rend="no_caret">.</add> But <lb />the
