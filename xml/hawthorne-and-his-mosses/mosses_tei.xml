@@ -3583,7 +3583,7 @@
 
             <div type="leaf" n="12">
                 <pb facs="#f011" />
-                <metamark facs="#f011_z000" function="folio" n="12" place="top right" rend="pencil">
+                <metamark facs="#f011_z000" function="folio" n="12" place="upper-right" rend="pencil">
                     12</metamark>
 
                 <p>But unlike Shakespeare, who was forced <lb />to <del change="#StBa"
@@ -3604,7 +3604,7 @@
                         rend="overwritten">&amp;</add> blood-besmeared tragedy; <lb />content with
                     the still, rich utterance<add change="#StBa" facs="#f011_z009" hand="#HM"
                         place="inline" rend="no-caret">s</add> of a <lb />great intellect in repose,
-                    and which sends <lb />few thoughts into circulation, except they be <lb />
+                    and which sends <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>few thoughts into circulation, except they be <lb />
                     arterialized <del change="#StBa" facs="#f011_z010" hand="#HM"
                         rend="single-stroke">in</del> <add change="#StBa" facs="#f011_z011"
                         hand="#HM" place="above" rend="no-caret">at</add> his large warm lungs, and <lb />expanded
@@ -3627,7 +3627,7 @@
                     But I am not, willingly, one of those, who, <lb />as touching Shakespeare at
                     least, exemplify the <lb />maxim of Rochefoucault, that "we exalt the reputation <lb />of
                     some, in order to depress that of others"<add change="#StBa" facs="#f011_z020"
-                        hand="#HM" place="inline" rend="no-caret">;&#x2014;</add> who, to <lb />teach all <del
+                        hand="#HM" place="inline" rend="no-caret">;&#x2014;</add> who, to <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>teach all <del
                         change="#StBa" facs="#f011_z021" hand="#HM" rend="single-stroke">tyros</del> <metamark
                         change="#StBa" facs="#f011_z022" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f011_z024"
@@ -3645,7 +3645,7 @@
                         facs="#f011_z029" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StBa" facs="#f011_z030" hand="#HM" place="above" rend="caret">far</add> <del
                         change="#StBa" facs="#f011_z031" hand="#HM" rend="single-stroke">deep</del>
-                    as Shakespeare into <lb />the universe. And hardly a mortal man, <del
+                    as Shakespeare into <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>the universe. And hardly a mortal man, <del
                         change="#StBa" facs="#f011_z032" hand="#HM" rend="single-stroke">that</del> <add
                         change="#StBa" facs="#f011_z033" hand="#HM" place="above" rend="no-caret">
                     who,</add> <lb />at some time or other, has not felt <del change="#StBa"
@@ -3659,7 +3659,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f012" />
-                    <metamark facs="#f012_z000" function="folio" n="13" place="right top"
+                    <metamark facs="#f012_z000" function="folio" n="13" place="upper-right"
                         rend="pencil">13</metamark>
                 </p>
                 <p><metamark change="#StC" facs="#f012_z001" function="compositor-marks"
