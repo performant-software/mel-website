@@ -200,8 +200,8 @@
 
             <pb facs="https://iiif.archivengine.com/iiif/3/a70qqyy5rohe4vi7dcgdzovew0yt;1" corresp="manuscript_f013"/>
             <p>not Shakespeare, but only Master William Shakespeare <lb/> of the <hi rend="bold">shrewd, thriving</hi>, business firm of Condell, Shakespeare &amp; Co., proprietors <lb/> of the Globe Theatre in London; <reg change="metatdata#StE" facs="#f013_z008">&amp; </reg>by a  courtly author, <lb/> of the name of Chettle, was hooted at, as an "upstart <lb/> crow" beautified "with other birds' feathers."<note facs="#f013_z004 #f013_z005 #f013_z006">The quote from Greene's Groatworth, misattributed and slightly misquoted here, marked on p. xv of volume I of Meville's Dramatic works of William Shakespeare. The Literary World retained both errors in its printing.</note> For, mark it well, <lb/> imitation is often the first charge brought against real <lb/> originality. Why this is so, there is not space <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/0ece8311-c998-4682-8cfa-24441cfbf95f;1" corresp="lw_f002"/> to set forth here. You must <lb/> have plenty of sea-room to tell the <lb/>
-               <hi rend="bold">Truth</hi> in; especially, when it seems to have an aspect <lb/> of newness, as America did in 1492, <reg change="metadata#StE" facs="#f013_z010">tho'</reg> it was then <lb/> just as old, and perhaps older than Asia, only <lb/>
-               <hi rend="bold">those </hi>sagacious philosophers, the common sailors, had never <lb/> seen it before; swearing it was all water <reg change="metadata#StE" facs="#f013_z012">&amp;</reg> moonshine <lb/> there. <hi rend="bold">（to be concluded next week)</hi>
+               <hi rend="bold">Truth</hi> in; especially, when it seems to have an aspect <lb/> of newness, as America did in 1492, <reg change="#StE" facs="#f013_z010">tho'</reg> it was then <lb/> just as old, and perhaps older than Asia, only <lb/>
+               <hi rend="bold">those </hi>sagacious philosophers, the common sailors, had never <lb/> seen it before; swearing it was all water <reg change="#StE" facs="#f013_z012">&amp;</reg> moonshine <lb/> there. <hi rend="bold">（to be concluded next week)</hi>
             </p>
          </div>
          <div type="leaf" n="15">
@@ -222,10 +222,10 @@
             <p>
                <hi rend="bold">Now</hi>
                <hi rend="bold">,</hi>
-               <hi rend="bold">I</hi> do not  ^<hi rend="bold">say that</hi> Nathaniel of Salem is a <lb/>greater than William of Avon<hi rend="bold">,</hi> or as great<hi rend="bold">.</hi> But <lb/>the difference between the two men is by no <lb/>means immeasurable<hi rend="bold">.</hi> Not a very great deal <lb/> more<hi rend="bold">,</hi> and Nathaniel were <hi rend="bold">verily</hi> William.</p>
+               <hi rend="bold">I</hi> do not  <hi rend="bold">say that</hi> Nathaniel of Salem is a <lb/>greater than William of Avon<hi rend="bold">,</hi> or as great<hi rend="bold">.</hi> But <lb/>the difference between the two men is by no <lb/>means immeasurable<hi rend="bold">.</hi> Not a very great deal <lb/> more<hi rend="bold">,</hi> and Nathaniel were <hi rend="bold">verily</hi> William.</p>
             <p>This<hi rend="bold">,</hi> too<hi rend="bold">,</hi> I mean<hi rend="bold">,</hi> that if Shakespeare has <lb/>not been equalled<hi rend="bold">,</hi>
                <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>
-               <hi rend="bold">give the world time, <reg change="metadata#StE" facs="#f014_z034">&amp;</reg>
+               <hi rend="bold">give the world time, <reg change="#StE" facs="#f014_z034">and</reg>
                </hi>he is sure to be surpassed<hi rend="bold">,</hi>
                <lb/>
                <hi rend="bold">in one hemisphere or the other.</hi>
@@ -241,8 +241,8 @@
                <hi rend="bold">.</hi> Not so. the world is as young today<hi rend="bold">,</hi> as when it was <lb/>created<hi rend="bold">;</hi> and th<hi rend="bold">is</hi>
                <hi rend="bold">Vermont</hi> morning dew is as wet to <lb/>
                <hi rend="bold">my</hi> feet<hi rend="bold">,</hi> as Eden's <hi rend="bold">dew</hi> to Adam<hi rend="bold">'s</hi>
-               <hi rend="bold">.</hi> Nor has <lb/>Nature been all over ransacked by our <reg change="metadata#StE" facs="#f014_z015 #f014_z016">progen--<lb/>itors,</reg> so t<hi rend="bold">hat</hi> no new charms and mysteries remain <lb/>for this lat<hi rend="bold">t</hi>er generation to find. Far from it<hi rend="bold">.</hi>
-               <lb/>The <hi rend="bold">trillionth</hi> part has not yet been <lb/>said<hi rend="bold">;</hi> and all that has been said<hi rend="bold">,</hi> but <reg change="metadata#StE" facs="#f014_z007 #f014_z008">mul-<lb/>tiplies</reg> the avenues to what <hi rend="bold">remains</hi> to be said<hi rend="bold">.</hi>
+               <hi rend="bold">.</hi> Nor has <lb/>Nature been all over ransacked by our <reg change="#StE" facs="#f014_z015 #f014_z016">progen--<lb/>itors,</reg> so t<hi rend="bold">hat</hi> no new charms and mysteries remain <lb/>for this lat<hi rend="bold">t</hi>er generation to find. Far from it<hi rend="bold">.</hi>
+               <lb/>The <hi rend="bold">trillionth</hi> part has not yet been <lb/>said<hi rend="bold">;</hi> and all that has been said<hi rend="bold">,</hi> but <reg change="#StE" facs="#f014_z007 #f014_z008">mul-<lb/>tiplies</reg> the avenues to what <hi rend="bold">remains</hi> to be said<hi rend="bold">.</hi>
                <lb/>It is not so much paucity<hi rend="bold">,</hi> as superabundance <lb/>of material that <hi rend="bold">seems to</hi> incapacitate<hi rend="bold">modern authors.</hi>
             </p>
          </div>
@@ -288,9 +288,9 @@
                </hi>recognition<hi rend="bold">,</hi> it is not alway<hi rend="bold">s</hi> with selfish<lb/>motives<hi rend="bold">,</hi> but patriotic ones.</p>
             <p>It is true<hi rend="bold">,</hi> that but few of <hi rend="bold">them</hi>
                <lb/> as yet have <hi rend="bold">evinced </hi>that <hi rend="bold">decided </hi>originality<lb/> which merits great praise<hi rend="bold">.</hi> But that<lb/> graceful  writer<hi rend="bold">,</hi> who perhaps of all<lb/> American<hi rend="bold">s</hi> has received <hi rend="bold">the</hi> most plaudits<lb/> from his own country for his productions<hi rend="bold">,--</hi>that<lb/>
-               <hi rend="bold">very popular <reg change="metadata#StE">&amp; </reg>amiable</hi>writer<hi rend="bold">,</hi> however good<hi rend="bold">,</hi>
+               <hi rend="bold">very popular <reg change="#StE">&amp; </reg>amiable</hi>writer<hi rend="bold">,</hi> however good<hi rend="bold">,</hi>
                <hi rend="bold">
-                  <reg change="metadata#StE">&amp; </reg>self-reliant</hi> in many things<hi rend="bold">,</hi> perhaps<lb/> owes his chief <hi rend="bold">reputation</hi> to the self-acknowledged<lb/>imitation of a<hi rend="bold">foreign</hi>model<hi rend="bold">,</hi> and to the studied avoidance of all topics but smooth <lb/> ones<hi rend="bold">. </hi>But it is bett<hi rend="bold">er</hi> to fail in originality<hi rend="bold">,</hi>
+                  <reg change="#StE">&amp; </reg>self-reliant</hi> in many things<hi rend="bold">,</hi> perhaps<lb/> owes his chief <hi rend="bold">reputation</hi> to the self-acknowledged<lb/>imitation of a<hi rend="bold">foreign</hi>model<hi rend="bold">,</hi> and to the studied avoidance of all topics but smooth <lb/> ones<hi rend="bold">. </hi>But it is bett<hi rend="bold">er</hi> to fail in originality<hi rend="bold">,</hi>
                <lb/> than to <hi rend="bold">succeed</hi> in imitation<hi rend="bold">.</hi>
                <hi rend="bold">H</hi>e who has<lb/> never failed <hi rend="bold">somewhere, </hi> that man can not be great. <hi rend="bold">Failure is the true test of greatness</hi>
                <hi rend="bold">.</hi>
@@ -312,7 +312,7 @@
                <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>
                <hi rend="bold">not meant</hi> that all American writers should<lb/> studiously cleave to <hi rend="bold">nationality </hi>in their<lb/> writings<hi rend="bold">;</hi> only this<hi rend="bold">,</hi> no American writer should<lb/> write like an Englishman<hi rend="bold">,</hi> or a Frenchman<hi rend="bold">;</hi>
                <lb/> let him write like a man<hi rend="bold">,</hi> for then he will be<lb/> sure to write like an American<hi rend="bold">.</hi> Let us<lb/> away with this  leaven of <hi rend="bold">literary</hi>
-               <reg change="metadata#StE" facs="#f018_z041 #f018_z042">flunkey-<lb/>ism</reg> towards England<hi rend="bold">.</hi> If either must play<lb/> the flunkey<hi rend="bold">in this thing,</hi> let England do it<hi rend="bold">,</hi> not us<hi rend="bold">.</hi>
+               <reg change="#StE" facs="#f018_z041 #f018_z042">flunkey-<lb/>ism</reg> towards England<hi rend="bold">.</hi> If either must play<lb/> the flunkey<hi rend="bold">in this thing,</hi> let England do it<hi rend="bold">,</hi> not us<hi rend="bold">.</hi>
                <lb/>
                <lb/>
                <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>. While we are rapidly<lb/> preparing for that <hi rend="bold">political</hi> supremacy<lb/>among <hi rend="bold">the</hi> nations<hi rend="bold">,</hi> which <hi rend="bold">prophetically </hi>awaits <hi rend="bold">us at</hi>
@@ -322,9 +322,9 @@
                <lb/> but no good reason exists now. And all<lb/>that is requisite to amendment in this matter<hi rend="bold">,</hi>
                <lb/> is simply this<hi rend="bold">:</hi> that<hi rend="bold">,</hi>
                <hi rend="bold">while freely acknowledging all excellence, everywhere,</hi> we should refrain from<lb/> unduly <hi rend="bold">lauding</hi>foreign writers<hi rend="bold">,</hi>
-               <reg change="metadata#StE" facs="iiifmossesmanifest.json#f018_z021"/>
+               <reg change="#StE" facs="iiifmossesmanifest.json#f018_z021"/>
                <hi rend="bold">
-                  <reg change="metadata#StE" facs="iiifmossesmanifest.json#f018_z021">&amp;, </reg>at the same time,</hi>
+                  <reg change="#StE" facs="iiifmossesmanifest.json#f018_z021">&amp;, </reg>at the same time,</hi>
                <lb/>
                <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/> duly <hi rend="bold">recognise</hi> the meritorious<lb/> writers that are our own<hi rend="bold">;--</hi>those writers<hi rend="bold">,</hi> who<lb/> breathe that unshackled<hi rend="bold">,</hi> democratic spirit <hi rend="bold">of Christianity</hi>
                <lb/> in all things<hi rend="bold">,</hi>
@@ -365,13 +365,13 @@
                <hi rend="bold">(</hi>for I never saw the<lb/> man<hi rend="bold">; </hi>and in the chances of a quiet <hi rend="bold">plantation</hi> life<hi rend="bold">,</hi>
                <lb/> remote from his haunts<hi rend="bold">,</hi> perhaps never shall<hi rend="bold">)</hi>
                <hi rend="bold">;</hi>
-               <lb/> in <hi rend="bold">treating</hi> of his works<hi rend="bold">,</hi> I say<hi rend="bold">,</hi> I have thus<lb/> far omitted all mention of  his "Twice Told<lb/> Tales<reg change="metadata#StE" facs="#f020_z040">"</reg>
+               <lb/> in <hi rend="bold">treating</hi> of his works<hi rend="bold">,</hi> I say<hi rend="bold">,</hi> I have thus<lb/> far omitted all mention of  his "Twice Told<lb/> Tales<reg change="#StE" facs="#f020_z040">"</reg>
                <hi rend="bold">
-                  <reg change="metadata#StE" facs="#f020_z040">,</reg>
+                  <reg change="#StE" facs="#f020_z040">,</reg>
                </hi>
-               <reg change="metadata#StE" facs="#f020_z040"/>and "Scarlet Letter<reg change="metadata#StE" facs="#f020_z039">"</reg>
+               <reg change="#StE" facs="#f020_z040"/>and "Scarlet Letter<reg change="#StE" facs="#f020_z039">"</reg>
                <hi rend="bold">
-                  <reg change="metadata#StE" facs="#f020_z039">.</reg>
+                  <reg change="#StE" facs="#f020_z039">.</reg>
                </hi> Both are excellent<hi rend="bold">,</hi>
                <lb/> but full of such manifold<hi rend="bold">,</hi>
                <hi rend="bold">strange</hi> and diffu<hi rend="bold">sive</hi>
@@ -396,13 +396,13 @@
                <lb/> furnished you with his own picture<hi rend="bold">.</hi>For<lb/> poets (whether in prose or verse)<hi rend="bold">,</hi> being painters<lb/> of Nature<hi rend="bold">,</hi> are like their brethren of the pencil<hi rend="bold">,</hi>
                <lb/>the true portrait-painters<hi rend="bold">,</hi>
                <hi rend="bold">who</hi>, in the multitude<lb/> of likenesses to be <hi rend="bold">sketched,</hi> do not <hi rend="bold">invariably</hi>
-               <lb/> omit their own<hi rend="bold">;<reg change="metadata#StE" facs="#f021_z033"> &amp; </reg>in all high instances, they paint them</hi>
+               <lb/> omit their own<hi rend="bold">;<reg change="#StE" facs="#f021_z033"> &amp; </reg>in all high instances, they paint them</hi>
                <lb/>
                <hi rend="bold">without any vanity,  though, at times, with a lurking something,</hi>
                <hi rend="bold">take several pages to properly define.</hi>
                <lb/>
             </p>
-            <quote change="metadata#readingNH" facs="#f021_z008" source="Mosses">
+            <quote change="#readingNH" facs="#f021_z008" source="Mosses">
                <p>
                   <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>I submit it<hi rend="bold">,</hi> then<hi rend="bold">,</hi> to those best<lb/> acquainted with the man personally<hi rend="bold">,</hi> whether<lb/> the following is not Nathaniel Hawthorne<hi rend="bold">;--</hi>
                   <lb/>and to himself<hi rend="bold">,</hi> whether something involved in<lb/> it does not express the temper of this mind<hi rend="bold">,</hi>
@@ -414,7 +414,7 @@
                <p>A man now entered, in neglected attire, with the<lb/> aspect of a thinker, but somewhat too rough-hewn and brawny for a scholar<hi rend="bold">.</hi>
                   <lb/> His face was full of sturdy vigor, with some finer and keener<lb/> attribute beneath<hi rend="bold">;</hi> though harsh at first, it was tempered with the glow<lb/> of a large, warm heart, which had force enough to heat his powerful<lb/> intellect through and through. He advanced to the Intelligencer, and<lb/> looked at him with a glance of such stern sincerity, that<lb/> perhaps few secrets were beyond its scope.</p>
                <p>
-                  <lb/>"<reg change="metadata#StE" facs="#f021_z009">"I seek for Truth",</reg> said he."<lb/>
+                  <lb/>"<reg change="#StE" facs="#f021_z009">"I seek for Truth",</reg> said he."<lb/>
                </p>
                <p>
                   <hi rend="bold">x x x x x x</hi>
@@ -423,7 +423,7 @@
             </quote>
             <p>Twenty-four hours have elapsed since writing the<lb/> foregoing. I have just returned from the hay mow<hi rend="bold">,</hi>
                <lb/> charged more and more with love and admiration of Hawthorne<hi rend="bold">.</hi>
-               <lb/> For I have just been gleaning through the <reg change="metadata#StE" facs="#f021_z004">m</reg>osses<hi rend="bold">,</hi>
+               <lb/> For I have just been gleaning through the <reg change="#StE" facs="#f021_z004">m</reg>osses<hi rend="bold">,</hi>
                <lb/> picking up many things here and there that had previously<lb/> escaped me<hi rend="bold">.</hi>
                <hi rend="bold">And</hi> I found that but to glean after this man<hi rend="bold">,</hi>
             </p>
@@ -434,31 +434,31 @@
                <hi rend="bold">sensible of the</hi> subtle essence<hi rend="bold">, </hi>
                <hi rend="bold">in them, as to write</hi> as I did<hi rend="bold">.</hi>
                <lb/> To what infinite height of loving wonder and admiration<lb/> I may yet be borne<hi rend="bold">,</hi> when by repeatedly banquetting on<lb/> these <hi rend="bold">M</hi>osses<hi rend="bold">,</hi> I shall have thoroughly incorporated the<hi rend="bold">ir</hi>
-               <lb/> whole stuff into my being<hi rend="bold">,</hi>--that<hi rend="bold">,</hi> I can not tell<hi rend="bold">.</hi> But<lb/> already I feel that this Hawthorne has dropped <reg change="metadata#StE" facs="#f022_z049 #f022_z050">ger-<lb/>minous</reg> seeds into my soul<hi rend="bold">.</hi> He expands and deepens<lb/> down<hi rend="bold">,</hi> the more I contemplate him<hi rend="bold">;</hi> and further<hi rend="bold">,</hi> and <lb/>further<hi rend="bold">,</hi> shoots his strong New-England roots into<hi rend="bold">the hot soil</hi>
+               <lb/> whole stuff into my being<hi rend="bold">,</hi>--that<hi rend="bold">,</hi> I can not tell<hi rend="bold">.</hi> But<lb/> already I feel that this Hawthorne has dropped <reg change="#StE" facs="#f022_z049 #f022_z050">ger-<lb/>minous</reg> seeds into my soul<hi rend="bold">.</hi> He expands and deepens<lb/> down<hi rend="bold">,</hi> the more I contemplate him<hi rend="bold">;</hi> and further<hi rend="bold">,</hi> and <lb/>further<hi rend="bold">,</hi> shoots his strong New-England roots into<hi rend="bold">the hot soil</hi>
                <hi rend="bold">of</hi>
                <hi rend="bold"> my Southern soul.</hi>
                <hi rend="bold">.</hi>
             </p>
             <p>By careful <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>reference to the <hi rend="bold">"</hi>Table of Contents<hi rend="bold">
-                  <reg change="metadata#StE" facs="#f022_z036">",</reg>
+                  <reg change="#StE" facs="#f022_z036">",</reg>
                </hi> I now <lb/>find<hi rend="bold">,</hi> that I have gone through all the sketches<hi rend="bold">;</hi>
-               <hi rend="bold">but</hi> that <lb/>when I yeterday wrote<hi rend="bold">,</hi> I had not at all read two <lb/>particular pieces<hi rend="bold">,</hi> to which I now desire to call special <lb/>attention<hi rend="bold">,--</hi>"A Select Party<reg change="metadata#StE" facs="#f022_z028">"</reg>
+               <hi rend="bold">but</hi> that <lb/>when I yeterday wrote<hi rend="bold">,</hi> I had not at all read two <lb/>particular pieces<hi rend="bold">,</hi> to which I now desire to call special <lb/>attention<hi rend="bold">,--</hi>"A Select Party<reg change="#StE" facs="#f022_z028">"</reg>
                <hi rend="bold">
-                  <reg change="metadata#StE" facs="#f022_z028">,</reg>
-               </hi> and "Young Goodman Brown<reg change="metadata#StE" facs="#f022_z027">"</reg>
+                  <reg change="#StE" facs="#f022_z028">,</reg>
+               </hi> and "Young Goodman Brown<reg change="#StE" facs="#f022_z027">"</reg>
                <hi rend="bold">
-                  <reg change="metadata#StE" facs="#f022_z027">.</reg>
+                  <reg change="#StE" facs="#f022_z027">.</reg>
                </hi>
                <lb/>
                <hi rend="bold">Here,</hi> be it said to all those whom this poor fugitive <lb/>scrawl of mine may tempt to the purusal of the "Mosses<hi rend="bold">,</hi>" <lb/>that they must on no account suffer themselves to be <lb/>trifled with<hi rend="bold">,</hi> disappointed<hi rend="bold">,</hi>
                <hi rend="bold">or</hi> deceived by the <lb/>
                <hi rend="bold">t</hi>riviality of many of the titles to these Sketches<hi rend="bold">.</hi> For <lb/>in more than one instance<hi rend="bold">,</hi> the title utterly belies <lb/>the piece<hi rend="bold">.</hi> It is as if rustic demjohns containing the <lb/>very best and <hi rend="bold">costliest </hi>of <hi rend="bold">F</hi>alernian and Tokay<hi rend="bold">,</hi>
-               <lb/>were labeled "Cider<reg change="metadata#StE" facs="#f022_z014">"</reg>
+               <lb/>were labeled "Cider<reg change="#StE" facs="#f022_z014">"</reg>
                <hi rend="bold">
-                  <reg change="metadata#StE" facs="#f022_z014">,</reg>
-               </hi> "Perry<hi rend="bold">,</hi>" and "Elder-berry Wine<reg change="metadata#StE" facs="#f022_z012">"</reg>
+                  <reg change="#StE" facs="#f022_z014">,</reg>
+               </hi> "Perry<hi rend="bold">,</hi>" and "Elder-berry Wine<reg change="#StE" facs="#f022_z012">"</reg>
                <hi rend="bold">
-                  <reg change="metadata#StE" facs="#f022_z012">.</reg>
+                  <reg change="#StE" facs="#f022_z012">.</reg>
                </hi> The<lb/> truth seems to be<hi rend="bold">,</hi> that like many other geniuses<hi rend="bold">,</hi>
                <lb/>this <hi rend="bold">M</hi>an of <hi rend="bold">M</hi>osses takes great delight in hoodwinking <lb/>the world<hi rend="bold">,--</hi>at least<hi rend="bold">,</hi> with respect to himself<hi rend="bold">.</hi> Personally<hi rend="bold">,</hi>
                <lb/>I dou<hi rend="bold">b</hi>t not<hi rend="bold">,</hi> that he rather prefers to be <hi rend="bold">generally</hi> esteemed but <lb/>a so-so sort of author<hi rend="bold">;</hi> being willing to</p>
