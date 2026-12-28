@@ -644,19 +644,14 @@
     /* Empty Rule Set */
   }
   /* Need head with TEI parent to distinguish from HTML head */
-  tei-head[rend~="center"] {
+  tei-head {
     display: block;
-    text-align: center;
-    text-indent: 0;
-    font-size: 150%;
+    font-size: 18pt; /* 150% of your 12pt tei-p size, independent of parent container size */
+    font-family: Georgia, serif;
   }
   tei-head[type="sub-head"] {
     display: block;
     font-size: 100%;
-  }
-  tei-head[type="main"] {
-    display: block;
-    font-size: 150%;
   }
   tei-body > tei-head {
     font-size: 150%;
