@@ -3398,7 +3398,7 @@
                     <metamark facs="#f009_z000" function="folio" n="9" place="upper-right">10</metamark>
                 </p>
                 <p>largely developed in him. Perhaps he does<lb />not give us a ray of his light for
-                    every shade <lb />of his <metamark change="#StBa" facs="#f009_z002"
+                    every shade <lb />of <del rend="overwritten">t</del><add rend="overwritten" hand="#ESM" place="inline">his</add> <metamark change="#StBa" facs="#f009_z002"
                         function="caret" place="inline" rend="guideline">^</metamark><del change="#StBa" facs="#f009_z001" hand="#HM"
                         rend="single-stroke">gloom.</del> <add
                         change="#StBa" facs="#f009_z003" hand="#HM" place="above" rend="caret">dark.</add>
