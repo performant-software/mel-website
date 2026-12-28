@@ -3796,9 +3796,9 @@
                 <metamark change="#StD" facs="#f014_z055" function="folio" n="14-2"
                     place="upper-right">14 1/2</metamark>
                 <head type="main" rend="center">
-                    <add change="#StD" facs="#f014_z054" hand="#ED" place="overleaf" rend="no_caret">Hawthorne
-                        and His Mosses<lb />
-                        By a Virginian Spending July in Vermont
+                    <add change="#StD" facs="#f014_z054" hand="#ED" place="overleaf" rend="no_caret"><hi rend="double-underline">Hawthorne
+                        and His Mosses</hi><lb />
+                        <hi rend="double-underline">By a Virginian Spending July in Vermont</hi>
                         <lb/></add>
                     <add facs="#f014_z049" type="compositorial" hand="#comp" place="inline">McIntyre</add></head>
                     <head type="sub-head" rend="center"><add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
