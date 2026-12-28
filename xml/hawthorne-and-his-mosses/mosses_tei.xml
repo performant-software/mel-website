@@ -3801,7 +3801,7 @@
                         <hi rend="double-underline">By a Virginian Spending July in Vermont</hi>
                         <lb/></add><lb />
                     </head>
-                <head type="sub-head" rend="center"><add facs="#f014_z049" type="compositorial" hand="#comp" place="inline">McIntyre</add><lb/>
+                <head type="sub-head" rend="center"><add facs="#f014_z049" type="compositorial" hand="#comp" place="margin">McIntyre</add><lb/>
                     <add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
                         [</add>
                     <add change="#StD" facs="#f014_z054" hand="#ED" place="inline" rend="no_caret"><del
