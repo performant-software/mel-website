@@ -169,19 +169,10 @@
             
          <div>
             <pb facs="https://iiif.archivengine.com/iiif/3/toeyju7juajsg5gs1m4styx9ytrb;1" corresp="manuscript_f014"/>
-            <head type="main">Part II</head>
-            <p>
-               <hi rend="bold">Hawthorne and His Mosses</hi>
-               
-               <hi rend="bold"> By a Virginian Spending July in Vermont</hi>
-               
-               <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold"/>
-               <hi rend="bold">[</hi>
-               <hi rend="bold">concluded from the last number.</hi>
-               <hi rend="bold">]</hi>
+            <head type="main">Part II<lb/>Hawthorne and His Mosses</head>
+            <head type="sub-head">By a Virginian Spending July in Vermont
+               [concluded from the last number.]</head>
                <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/348fa8a5-9db2-41f6-8e36-a177b6b45833;1" corresp="lw_f003"/>
-               
-            </p>
             <p>
                <hi rend="bold">Now</hi>
                <hi rend="bold">,</hi>
