@@ -3798,9 +3798,8 @@
                 <head rend="main">
                     <add change="#StD" facs="#f014_z054" hand="#ED" place="overleaf" rend="no_caret"><hi rend="double-underline">Hawthorne
                         and His Mosses</hi><lb />
-                        By a Virginian Spending July in Vermont
-                        <lb/><metamark change="#StD" facs="#f014_z052" function="title-smallcap"
-                            place="below" rend="underline">=//=</metamark></add></head>
+                        <hi rend="double-underline">By a Virginian Spending July in Vermont</hi>
+                        <lb/></add></head>
                     
                     <head type="subhead" rend="center"><add change="#StE" facs="#f014_z051" hand="#comp" place="inline" rend="no_caret">
                         [</add>
