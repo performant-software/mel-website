@@ -3484,24 +3484,24 @@
                     </del><add change="#StBa"
                         facs="#f010_z007" hand="#HM" place="inline" rend="no-caret">,</add> <lb />that
                     the immediate products of a great mind <lb /> are not so great, as that
-                    undeveloped, <metamark change="#StBa" facs="#f010_z008" function="caret"
-                        place="inline" rend="guideline">^</metamark><add change="#StBa"
+                    undeveloped, <metamark change="#StC" facs="#f010_z008" function="caret"
+                        place="inline" rend="guideline">^</metamark><add change="#StC"
                         facs="#f010_z009" hand="#HM" place="above" rend="caret">(&amp; sometimes
                     undevelopable)</add> yet <lb /> <del change="#StBa" facs="#f010_z010" hand="#HM"
-                        rend="single-stroke">divinely</del> dimly-discern<del change="#StBa"
+                        rend="single-stroke">divinely</del><!-- did ESM delete this or HM in the process of revising? --> dimly-discern<del change="#StC"
                         facs="#f010_z012" hand="#HM" rend="multi-stroke">ed</del><metamark
                         change="#StBa" facs="#f010_z011" function="caret" place="inline"
-                        rend="guideline">^</metamark><add change="#StBa" facs="#f010_z012"
+                        rend="guideline">^</metamark><add change="#StC" facs="#f010_z012"
                         hand="#HM" place="above" rend="caret">able</add> greatness, to which <lb /> <del
-                        change="#StBa" facs="#f010_z013" hand="#HM" rend="single-stroke">they</del> <metamark
-                        change="#StBa" facs="#f010_z014" function="caret" place="inline"
-                        rend="guideline">^</metamark><add change="#StBa" facs="#f010_z015"
+                        change="#StC" facs="#f010_z013" hand="#HM" rend="single-stroke">they</del> <metamark
+                        change="#StC" facs="#f010_z014" function="caret" place="inline"
+                        rend="guideline">^</metamark><add change="#StC" facs="#f010_z015"
                         hand="#HM" place="above" rend="caret">these immediate products</add> are but
                     the infallible indices. In Shakespeare's <lb /> tomb lies infinitely more than <del
-                        change="#StBa" facs="#f010_z016" hand="#HM" rend="multi-stroke">he</del> <metamark
-                        change="#StBa" facs="#f010_z017" function="caret" place="inline"
-                        rend="caret">^</metamark><add change="#StBa" facs="#f010_z018" hand="#HM"
-                        place="above" rend="caret">Shakspeare</add> ever wrote. <lb /> And if I
+                        change="#StC" facs="#f010_z016" hand="#HM" rend="multi-stroke">he</del> <metamark
+                        change="#StC" facs="#f010_z017" function="caret" place="inline"
+                        rend="caret">^</metamark><add change="#StC" facs="#f010_z018" hand="#HM"
+                        place="above" rend="caret">Shakspeare</add> ever wrote. <lb /> <del rend="overwritten" hand="#HM">a</del><add hand="#HM" type="overwritten" rend="no_caret" place="inline">A</add>nd if I
                     magnify Shakespeare, it is not so much <lb /> for what he did<del change="#StBa"
                         facs="#f010_z019" hand="#HM" rend="overwritten">,</del> <metamark
                         change="#StBa" facs="#f010_z019" function="caret" place="inline"
@@ -3511,11 +3511,11 @@
                         rend="no-caret">,</add> <metamark change="#StBa" facs="#f010_z022"
                         function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f010_z023" hand="#HM" place="above" rend="caret">or
-                    refrained from doing.</add> For in this world of lies, Truth is <add
-                        change="#StBa" facs="#f010_z025" hand="#HM" place="above" rend="caret">
-                    forced</add> <del change="#StBa" facs="#f010_z024" hand="#HM"
+                    refrained from doing.</add> For in this <add place="inspace" hand="#ESM">world of lies,</add><!-- rev narrative... there are other possibilities --> Truth is <add
+                        change="#StC" facs="#f010_z025" hand="#HM" place="above" rend="caret">
+                    forced</add> <del change="#StC" facs="#f010_z024" hand="#HM"
                         rend="single-stroke">found</del> to <lb /> fly like a scared white doe in
-                    the woodlands; <lb /> and only by cunning glimpses will she reveal <lb />
+                    <retrace>the</retrace> woodlands; <lb /> and only by cunning glimpses will she reveal <lb />
                     herself, as in Shakespeare and other <metamark change="#StBa" facs="#f010_z026"
                         function="caret" place="inline" rend="guideline">^</metamark><add
                         change="#StBa" facs="#f010_z027" hand="#HM" place="above" rend="caret">
