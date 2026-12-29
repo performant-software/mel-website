@@ -3557,15 +3557,15 @@
                         facs="#f010_z047" hand="#HM" place="above" rend="caret">then,</add> no
                     matter of surprise <lb /> that <del change="#StBa" facs="#f010_z048" hand="#HM"
                         rend="single-stroke">
-                        <add change="#StBa" facs="#f010_z048" hand="#StBa" place="above"
-                            rend="no-caret">a lesser man like</add>
-                    </del>&#x2800;&#x2800;<del
-                        change="#StBa" facs="#f010_z049" hand="#HM" rend="single-stroke">
-                        <add change="#StBa" facs="#f010_z049" hand="#HM" place="margin"
-                            rend="no-caret">in a day like this</add>
+                        <add change="#StBa" facs="#f010_z048" hand="#StC" place="above"
+                            rend="no_caret">a lesser man like</add>
+                    </del>&#x2800;<del
+                        change="#StC" facs="#f010_z049" hand="#HM" rend="single-stroke">
+                        <add change="#StC" facs="#f010_z049" hand="#HM" place="above"
+                            rend="no_caret">in a day like this</add>
                     </del> <metamark
                         change="#StBa" facs="#f010_z051" function="caret" place="inline"
-                        rend="guideline">^</metamark><add change="#StBa" facs="#f010_z050"
+                        rend="guideline">^</metamark><add change="#StC" facs="#f010_z050"
                         hand="#HM" place="margin" rend="caret">in a contemporaneous age</add>,
                     Nathaniel Hawthorne is a man, <metamark change="#StBa" facs="#f010_z053"
                         function="caret" place="inline" rend="guideline">^</metamark><add
