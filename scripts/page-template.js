@@ -13,9 +13,9 @@ function renderTOC(toc) {
 const pageTemplate = function renderPage(chapter, toc, editionTitle, tl_leaf, iiif, MSPath, envs ) {
     const togglesHTML = chapter.id === 'mosses_mel'
         ? `<div class="variant-toggles" role="group" aria-label="Toggle annotations">
-                <label><input type="checkbox" id="toggle-app" checked> Show variants (LW)</label>
-                <label><input type="checkbox" id="toggle-choice" checked> Show MS regularizations</label>
-                <label><input type="checkbox" id="toggle-note" checked> Show editorial notes</label>
+                <label rend="center"><input type="checkbox" id="toggle-app" checked> Show variants (LW)</label>
+                <label rend="center"><input type="checkbox" id="toggle-choice" checked> Show MS regularizations</label>
+                <label rend="center"><input type="checkbox" id="toggle-note" checked> Show editorial notes</label>
             </div>`
         : ''
 
