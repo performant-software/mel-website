@@ -47,13 +47,13 @@
    <text>
       <body>
          <div xml:id="part-1">
-            <pb facs="https://iiif.archivengine.com/iiif/3/xmvd680rsanz94duuo1e8rx1kn34;1" corresp="manuscript_f000"/>
-            
+            <pb facs="https://iiif.archivengine.com/iiif/3/xmvd680rsanz94duuo1e8rx1kn34;1" corresp="manuscript_f000"/><lb/>
+            <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/0f9ffb9f-6636-46b1-947a-44355b620144;1" corresp="lw_f000"/>
             <head type="main">Hawthorne and His Mosses,</head>
             <head type="sub-head">By a Virginian Spending July in Vermont<lb/>
                (Part I)</head>
             
-            <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/0f9ffb9f-6636-46b1-947a-44355b620144;1" corresp="lw_f000"/>
+            
             <p>A papered chamber in a fine old farm-house &#x2014; a mile from any other dwelling, and dipped to the eaves in foliage &#x2014; surrounded by mountains, old woods, and Indian ponds, &#x2014; this, surely, is the place to write of Hawthorne. Some charm is in this northern air, for love and duty seem both impelling to the task. A man of a deep and noble nature has seized me in this seclusion. His wild, witch voice rings thro' me; or, in softer cadences, I seem to hear it in the songs of the hill-side birds, that sing in the larch trees at my window.</p>
             <p>Would that all excellent books were foundlings, without father or mother, that so it might be, we could glorify them, without including their ostensible authors. Nor would any true man take exception to this; &#x2014; least of all, he who writes, &#x2014; "When the Artist rises high enough toachieve the Beautiful, the symbol by which he makes itperceptible to mortal senses becomes of little value in hiseyes, while his spirit possesses itself in the enjoyment of the reality."</p>
             <p>But more than this. I know not
