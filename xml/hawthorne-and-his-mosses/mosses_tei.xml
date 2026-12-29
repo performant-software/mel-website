@@ -1851,7 +1851,7 @@
             <div type="leaf" n="20">
                 <pb facs="#f019" />
 
-                <p>time led by <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold">ourselves-us
+                <p>time led by <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold">ourselves&#x2014;us
                     Americans.</hi> Let us boldly contemn all <lb />imitation<hi
                         xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold">,</hi> though it comes
                     to us graceful and<lb /> fragrant as the morning<hi
@@ -1936,7 +1936,7 @@
                     that joy to<lb /> yourself, in your own generation<hi
                         xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold">;</hi> and so shall<lb />
                     he feel those grateful <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold">
-                    impressions</hi>
+                    impulses</hi>
                     <hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold">in </hi>
                     him<hi xmlns:tei="http://www.tei-c.org/ns/1.0" rend="bold">,</hi>
                     <lb /> that may<hi
@@ -4709,7 +4709,7 @@
                         change="#StC" facs="iiifmossesmanifest.json#f019_z000"
                         hand="#HM" rend="single-stroke">us</del> <add change="#StC"
                         facs="iiifmossesmanifest.json#f019_z001" hand="#HM" place="above"
-                        rend="caret">ourselves-us Americans.</add> Let us boldly contemn all <lb />
+                        rend="caret">ourselves&#x2014;us Americans.</add> Let us boldly contemn all <lb />
                     imitation<add change="#StBa" facs="#f019_z061" hand="#HM"
                         place="inline" rend="no_caret">,</add> though it comes to us graceful and<lb /><metamark
                         change="#StB" facs="#f019_z060" function="correction"
@@ -4843,8 +4843,7 @@
                     yourself, in your own generation<add change="#StBa" facs="#f019_z005"
                         hand="#HM" place="inline" rend="no_caret">;</add> and so shall<lb />
                     he feel those grateful <metamark change="#StC" facs="#f019_z004"
-                        function="caret" place="below inline above" rend="caret">caret with
-                    guiding line</metamark><add change="#StC"
+                        function="caret" place="inline" rend="guideline">^</metamark><add change="#StC"
                         facs="iiifmossesmanifest.json#f019_z015" hand="#HM" place="above"
                         rend="caret">impulses</add><del change="#StC"
                         facs="iiifmossesmanifest.json#f019_z014" hand="#HM"
