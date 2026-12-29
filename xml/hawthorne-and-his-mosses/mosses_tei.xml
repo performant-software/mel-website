@@ -3093,8 +3093,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f006" />
-                    <metamark facs="#f006_z000" function="folio" n="7" place="upper-right"
-                        rend="pencil">7</metamark>
+                    <metamark facs="#f006_z000" function="folio" n="7" place="upper-right">7</metamark>
                 </p>
                 <p>little way into the intricate, profound <lb /> heart <metamark change="#StBa"
                         facs="#f006_z001" function="caret" place="inline" rend="guideline">^</metamark><add
@@ -3308,8 +3307,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f008" />
-                    <metamark facs="#f008_z000" function="folio" n="9" place="upper-right"
-                        rend="pencil">9</metamark>
+                    <metamark facs="#f008_z000" function="folio" n="9" place="upper-right">9</metamark>
                 </p>
                 <p>altogether tell. Certain it is, however, that<lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>this great power of blackness <!-- revision narrative? we cannot tell if there was a blank but the x was there for a reason -->
                     in him derives<lb /> its force from its appeals to that Calvinistic<lb /> sense
@@ -3473,7 +3471,7 @@
                         change="#StBa" facs="#f010_z001" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f010_z002"
                         hand="#HM" place="above" rend="caret">much of the blind, unbridled</add>
-                    admiration that has been heaped <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark><!-- note sure what the query is for, maybe sp of "Shakespeare"? -->upon Shakespeare, has been lavished upon
+                    admiration that has been heaped <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark><!-- note sure what the query is for, maybe sp of "Shakespeare"? --> upon Shakespeare, has been lavished upon
                     the <lb /> least part of him. And few of his endless <lb /> commentators &amp;
                     critics seem to have <metamark change="#StBa" facs="#f010_z005" function="caret"
                         place="inline" rend="guideline">^</metamark><add change="#StC"
@@ -3569,7 +3567,7 @@
                         hand="#HM" place="margin" rend="caret">in a contemporaneous age</add>,
                     Nathaniel Hawthorne is a man, <metamark change="#StBa" facs="#f010_z053"
                         function="caret" place="inline" rend="guideline">^</metamark><add
-                        change="#StBa" facs="#f010_z052" hand="#HM" place="above" rend="caret">as
+                        change="#StC" facs="#f010_z052" hand="#HM" place="above" rend="caret">as
                             yet, almost</add> utterly <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> mistaken <add
                                 change="#StBa" hand="#ESM" place="inspace" rend="blank-filling">among men.</add> Here &amp; there, in some <lb />quiet
                     arm-chair in the noisy town, or some <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> deep nook among the <add
@@ -3579,7 +3577,7 @@
 
             <div type="leaf" n="12">
                 <pb facs="#f011" />
-                <metamark facs="#f011_z000" function="folio" n="12" place="upper-right" rend="pencil">
+                <metamark facs="#f011_z000" function="folio" n="12" place="upper-right">
                     12</metamark>
 
                 <p>But unlike Shakespeare, who was forced <lb />to <del change="#StBa"
