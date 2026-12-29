@@ -41,6 +41,11 @@
   tei-choice tei-orig:after {
     content: "]";
   }
+  /* Literary World <orig resp="#lw"> overrides [MS: */
+  tei-choice tei-orig[resp="#lw"]:before,
+  tei-choice tei-orig[data-tei-resp="#lw"]:before {
+    content: " [LW: ";
+  }
   /* language support */
   tei-choice tei-abbr + tei-expan:after,
   tei-choice tei-expan + tei-abbr:after,
