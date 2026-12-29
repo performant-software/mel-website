@@ -3467,17 +3467,16 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f010" />
-                    <metamark facs="#f010_z003" function="folio" n="11" place="upper-right"
-                        rend="pencil">11</metamark>
+                    <metamark facs="#f010_z003" function="folio" n="11" place="upper-right">11</metamark>
                 </p>
                 <p><del change="#StBa" facs="#f010_z000" hand="#HM" rend="single-stroke">snobbish</del> <metamark
                         change="#StBa" facs="#f010_z001" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f010_z002"
                         hand="#HM" place="above" rend="caret">much of the blind, unbridled</add>
-                    admiration that has been heaped <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>upon Shakespeare, has been lavished upon
+                    admiration that has been heaped <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark><!-- note sure what the query is for, maybe sp of "Shakespeare"? -->upon Shakespeare, has been lavished upon
                     the <lb /> least part of him. And few of his endless <lb /> commentators &amp;
                     critics seem to have <metamark change="#StBa" facs="#f010_z005" function="caret"
-                        place="inline" rend="guideline">^</metamark> <add change="#StBa"
+                        place="inline" rend="guideline">^</metamark><add change="#StC"
                         facs="#f010_z006" hand="#HM" place="above" rend="caret">remembered,</add> <add
                         change="#StBa" facs="#f010_z007" hand="#HM" place="above" rend="no-caret">or
                     even</add> <del change="#StBa" facs="#f010_z004" hand="#HM" rend="strikethrough">
