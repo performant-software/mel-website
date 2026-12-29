@@ -34,6 +34,25 @@
   tei-choice tei-corr + tei-sic:before {
     content: " (";
   }
+  /* Default <orig> (manuscript reading) */
+  tei-choice tei-orig:before {
+    content: " [MS: ";
+  }
+  tei-choice tei-orig:after {
+    content: "]";
+  }
+
+  /* Literary World <orig resp="#lw"> overrides the MS: label */
+  tei-choice tei-orig[resp="#lw"]:before,
+  tei-choice tei-reg + tei-orig[resp="#lw"]:before {
+    content: " [LW: ";
+  }
+
+  /* Empty <orig resp="#lw"/> (when LW omits punctuation/text present in MEL) */
+  tei-choice tei-orig[resp="#lw"]:empty:before,
+  tei-choice tei-reg + tei-orig[resp="#lw"]:empty:before {
+    content: " [LW: omitted";
+  }
   /* language support */
   tei-choice tei-abbr + tei-expan:after,
   tei-choice tei-expan + tei-abbr:after,
