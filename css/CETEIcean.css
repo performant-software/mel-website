@@ -2024,3 +2024,14 @@ html {
   font-family: Georgia, serif;
   font-size: 0.95rem;
 }
+body.hide-choice tei-choice > tei-corr,
+body.hide-choice tei-choice > tei-expan {
+  text-decoration: none !important;
+  border-bottom: none !important;
+  color: inherit !important;
+  cursor: auto !important;
+}
+
+body.hide-note tei-note {
+  display: none !important;
+}

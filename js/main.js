@@ -56,32 +56,48 @@ function initNotes() {
         }
     }
 
+    // detect any inline tei-note elements rendered visibly on the page
+    const visibleNoteEls = Array.from(document.querySelectorAll('#content tei-note'))
+        .filter(el => el.getClientRects().length > 0)
+
     // create popup tooltips for choice elements
+    // supports orig/reg, sic/corr, and abbr/expan pairs
+    const choicePairs = [
+        { alt: 'tei-orig', main: 'tei-reg', defaultLabel: 'MS' },
+        { alt: 'tei-sic', main: 'tei-corr', defaultLabel: 'Sic' },
+        { alt: 'tei-abbr', main: 'tei-expan', defaultLabel: 'Abbr' }
+    ]
     const teiChoiceEls = document.getElementsByTagName('tei-choice')
     for (const teiChoiceEl of teiChoiceEls) {
-        const teiOrigEl = teiChoiceEl.getElementsByTagName('tei-orig')[0]
-        const teiRegEl = teiChoiceEl.getElementsByTagName('tei-reg')[0]
-        if (!teiOrigEl || !teiRegEl) continue
+        let altEl, mainEl, defaultLabel
+        for (const pair of choicePairs) {
+            const candidateAlt = teiChoiceEl.querySelector(`:scope > ${pair.alt}`)
+            const candidateMain = teiChoiceEl.querySelector(`:scope > ${pair.main}`)
+            if (candidateAlt && candidateMain) {
+                altEl = candidateAlt
+                mainEl = candidateMain
+                defaultLabel = pair.defaultLabel
+                break
+            }
+        }
+        if (!altEl || !mainEl) continue
 
-        // display reg inline and hide orig
-        teiOrigEl.style.display = 'none'
+        // display main reading inline and hide alternate reading
+        altEl.style.display = 'none'
 
-        const resp = (teiOrigEl.getAttribute('resp') || teiOrigEl.getAttribute('data-tei-resp') || '')
+        const resp = (altEl.getAttribute('resp') || altEl.getAttribute('data-tei-resp') || '')
             .replace(/^#/, '')
             .toUpperCase()
-        const label = resp === 'LW' ? 'LW' : resp === 'NN' ? 'NN' : 'MS'
+        const label = resp === 'LW' ? 'LW' : resp === 'NN' ? 'NN' : defaultLabel
 
         const instance = tippy(teiChoiceEl, {
-            content: () => {
-                // content of tooltip is the orig
-                return `<i>${label}:</i> ${teiOrigEl.innerHTML}`
-            },
+            content: () => `<i>${label}:</i> ${altEl.innerHTML}`,
             allowHTML: true,
             interactive: true,
             theme: 'light-border'
         })
         choiceTippies.push(instance)
-        choiceEls.push(teiRegEl)
+        choiceEls.push(mainEl)
     }
 
     // create popup tooltips for app elements
@@ -116,10 +132,17 @@ function initNotes() {
         appEls.push(mainEl)
     }
 
-    // wire up checkboxes to toggle tooltips and inline styling together
-    const bindToggle = (checkboxId, bodyClass, instances, styledEls, activeStyle) => {
+    // wire up checkboxes to toggle tooltips and inline styling;
+    // hide any checkbox whose element type isn't present on this page
+    const bindToggle = (checkboxId, bodyClass, instances, styledEls, activeStyle, extraCount = 0) => {
         const checkbox = document.getElementById(checkboxId)
         if (!checkbox) return
+
+        if (instances.length === 0 && styledEls.length === 0 && extraCount === 0) {
+            const label = checkbox.closest('label')
+            if (label) label.style.display = 'none'
+            return
+        }
 
         const applyState = () => {
             const show = checkbox.checked
@@ -160,7 +183,15 @@ function initNotes() {
     const variantStyle = { textDecoration: 'underline', color: '#5f0000' }
     bindToggle('toggle-app', 'hide-app', appTippies, appEls, variantStyle)
     bindToggle('toggle-choice', 'hide-choice', choiceTippies, choiceEls, variantStyle)
-    bindToggle('toggle-note', 'hide-note', noteTippies, noteEls, null)
+    bindToggle('toggle-note', 'hide-note', noteTippies, noteEls, null, visibleNoteEls.length)
+
+    // hide the entire toggle bar if the page has no toggleable annotations
+    const toggleBar = document.querySelector('.variant-toggles')
+    if (toggleBar) {
+        const hasVisibleToggle = Array.from(toggleBar.querySelectorAll('label'))
+            .some(label => label.style.display !== 'none')
+        if (!hasVisibleToggle) toggleBar.style.display = 'none'
+    }
 }
 
 function createImageWindow(anchorID, url) {
