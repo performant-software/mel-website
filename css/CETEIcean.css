@@ -2013,10 +2013,9 @@ html {
 }
 .variant-toggles {
   display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin-top: 1.25rem;
-  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
   padding: 0.6rem 0.9rem;
   border: 1px solid #d9d9d9;
   border-radius: 6px;
