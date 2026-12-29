@@ -3559,7 +3559,7 @@
                         rend="single-stroke">
                         <add change="#StBa" facs="#f010_z048" hand="#StBa" place="above"
                             rend="no-caret">a lesser man like</add>
-                    </del>  <del
+                    </del>&#x2800;&#x2800;<del
                         change="#StBa" facs="#f010_z049" hand="#HM" rend="single-stroke">
                         <add change="#StBa" facs="#f010_z049" hand="#HM" place="margin"
                             rend="no-caret">in a day like this</add>
