@@ -1,51 +1,58 @@
-
 function initNotes() {
 
     let nextID = 0
     const nextWindowAnchorID = () => nextID++
 
+    const noteTippies = []
+    const noteEls = []
+    const choiceTippies = []
+    const choiceEls = []
+    const appTippies = []
+    const appEls = []
+
     // add loadInfoWindow callbacks
     const teiRefEls = document.getElementsByTagName('tei-ref')
-    for( const teiRefEl of teiRefEls ) {
+    for (const teiRefEl of teiRefEls) {
         const type = teiRefEl.getAttribute('type')
-        if( type === 'reference' ) {
+        if (type === 'reference') {
             const target = teiRefEl.getAttribute('target')
             const anchorID = nextWindowAnchorID()
-            teiRefEl.setAttribute("data-window-anchor", anchorID )
+            teiRefEl.setAttribute("data-window-anchor", anchorID)
+            teiRefEl.setAttribute("onclick", `window.open("${target}", "_blank")`)
+        } else if (type === 'external-link') {
+            const target = teiRefEl.getAttribute('target')
             teiRefEl.setAttribute("onclick", `window.open("${target}", "_blank")`)
         }
-        else if( type === 'external-link') {
-          const target = teiRefEl.getAttribute('target')
-          teiRefEl.setAttribute("onclick", `window.open("${target}", "_blank")`)
-        }
-
     }
 
     // create callbacks for tei-name
     const teiNameEls = document.getElementsByTagName('tei-name')
-    for( const teiNameEl of teiNameEls ) {
+    for (const teiNameEl of teiNameEls) {
         const target = teiNameEl.getAttribute('ref')
         const anchorID = nextWindowAnchorID()
-        teiNameEl.setAttribute("data-window-anchor", anchorID )
+        teiNameEl.setAttribute("data-window-anchor", anchorID)
         teiNameEl.setAttribute("onclick", `loadInfoWindow("${target}",${anchorID})`)
     }
 
-    // for tei-ref that are not references, create a popup tooltip
+    // for tei-ref that are not references or external links, create a popup tooltip
     // that displays the associated tei-note
-    for( const teiRefEl of teiRefEls ) {
+    for (const teiRefEl of teiRefEls) {
         const type = teiRefEl.getAttribute('type')
-        if( type !== 'reference' ) {
-            tippy( teiRefEl, {
+        if (type !== 'reference' && type !== 'external-link') {
+            const instance = tippy(teiRefEl, {
                 content: (reference) => {
-                    const id = reference.getAttribute('target').slice(1)
-                    const note = document.getElementById(id)
-                    return note.innerHTML
+                    const target = reference.getAttribute('target')
+                    if (!target || !target.startsWith('#')) return ''
+                    const note = document.getElementById(target.slice(1))
+                    return note ? note.innerHTML : ''
                 },
                 allowHTML: true,
                 maxWidth: 500,
                 interactive: true,
                 theme: 'light-border'
             })
+            noteTippies.push(instance)
+            noteEls.push(teiRefEl)
         }
     }
 
@@ -58,15 +65,13 @@ function initNotes() {
 
         // display reg inline and hide orig
         teiOrigEl.style.display = 'none'
-        teiRegEl.style.textDecoration = 'underline'
-        teiRegEl.style.color = '#5f0000'
 
         const resp = (teiOrigEl.getAttribute('resp') || teiOrigEl.getAttribute('data-tei-resp') || '')
             .replace(/^#/, '')
             .toUpperCase()
         const label = resp === 'LW' ? 'LW' : resp === 'NN' ? 'NN' : 'MS'
 
-        tippy(teiChoiceEl, {
+        const instance = tippy(teiChoiceEl, {
             content: () => {
                 // content of tooltip is the orig
                 return `<i>${label}:</i> ${teiOrigEl.innerHTML}`
@@ -75,10 +80,11 @@ function initNotes() {
             interactive: true,
             theme: 'light-border'
         })
+        choiceTippies.push(instance)
+        choiceEls.push(teiRegEl)
     }
-}
 
-// create popup tooltips for app elements
+    // create popup tooltips for app elements
     const teiAppEls = document.getElementsByTagName('tei-app')
     for (const teiAppEl of teiAppEls) {
         const mainEl =
@@ -90,10 +96,8 @@ function initNotes() {
 
         // display main reading inline and hide alternate readings
         altRdgs.forEach(rdg => { rdg.style.display = 'none' })
-        mainEl.style.textDecoration = 'underline'
-        mainEl.style.color = '#5f0000'
 
-        tippy(teiAppEl, {
+        const instance = tippy(teiAppEl, {
             content: () => altRdgs.map(rdg => {
                 const rawWit = rdg.getAttribute('wit') || rdg.getAttribute('data-tei-wit') || ''
                 const label = rawWit
@@ -108,7 +112,56 @@ function initNotes() {
             interactive: true,
             theme: 'light-border'
         })
+        appTippies.push(instance)
+        appEls.push(mainEl)
     }
+
+    // wire up checkboxes to toggle tooltips and inline styling together
+    const bindToggle = (checkboxId, bodyClass, instances, styledEls, activeStyle) => {
+        const checkbox = document.getElementById(checkboxId)
+        if (!checkbox) return
+
+        const applyState = () => {
+            const show = checkbox.checked
+            document.body.classList.toggle(bodyClass, !show)
+            for (const inst of instances) {
+                if (show) {
+                    inst.enable()
+                } else {
+                    inst.hide()
+                    inst.disable()
+                }
+            }
+            for (const el of styledEls) {
+                if (show) {
+                    if (activeStyle) {
+                        el.style.setProperty('text-decoration', activeStyle.textDecoration)
+                        el.style.setProperty('color', activeStyle.color)
+                        el.style.setProperty('cursor', 'pointer')
+                    } else {
+                        el.style.removeProperty('text-decoration')
+                        el.style.removeProperty('border-bottom')
+                        el.style.removeProperty('color')
+                        el.style.removeProperty('cursor')
+                    }
+                } else {
+                    el.style.setProperty('text-decoration', 'none', 'important')
+                    el.style.setProperty('border-bottom', 'none', 'important')
+                    el.style.setProperty('color', 'inherit', 'important')
+                    el.style.setProperty('cursor', 'auto', 'important')
+                }
+            }
+        }
+
+        checkbox.addEventListener('change', applyState)
+        applyState()
+    }
+
+    const variantStyle = { textDecoration: 'underline', color: '#5f0000' }
+    bindToggle('toggle-app', 'hide-app', appTippies, appEls, variantStyle)
+    bindToggle('toggle-choice', 'hide-choice', choiceTippies, choiceEls, variantStyle)
+    bindToggle('toggle-note', 'hide-note', noteTippies, noteEls, null)
+}
 
 function createImageWindow(anchorID, url) {
     const imageWindowContent = `
