@@ -2011,3 +2011,16 @@ html {
   background-color: white;
   color: #292929;
 }
+.variant-toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  margin-bottom: 1rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  background: #fafafa;
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+}
