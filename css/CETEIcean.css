@@ -52,6 +52,15 @@
   tei-choice tei-orig[resp="#lw"]:empty:before,
   tei-choice tei-reg + tei-orig[resp="#lw"]:empty:before {
     content: " [LW: omitted";
+  }
+  tei-app tei-rdg[wit="#lw"]:before {
+  content: " [LW: ";
+}
+tei-app tei-rdg[wit="#lw"]:empty:before {
+  content: " [LW: omitted";
+}
+tei-app tei-rdg[wit="#lw"]:after {
+  content: "]";
 }
   /* language support */
   tei-choice tei-abbr + tei-expan:after,
