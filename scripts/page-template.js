@@ -29,7 +29,7 @@ const pageTemplate = function renderPage(chapter, toc, editionTitle, tl_leaf, ii
                 <p><a href="/editions.html">Melville Electronic Library</a> >> ${editionTitle}</p>
             </div>
             <div id="table-of-contents">
-                <h2>Chapters</h2>
+                <h2>Table of Contents</h2>
                 ${ renderTOC(toc)}     
             </div>
             <div id="content">${chapter.content}</div>
