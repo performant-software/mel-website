@@ -2899,7 +2899,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f003" />
-                    <metamark place="upper-right" function="folio" n="4" facs="#f003_z000">4</metamark>
+                    <metamark place="upper-left" function="folio" n="4" facs="#f003_z000">4</metamark>
                 </p>
                 <p>am off for the barn<add cert="low" resp="#NN" hand="#HM">".</add> <add type="compositorial" change="#comp">/</add></p>
                 <p><metamark function="query" rend="pencil">[x]</metamark> <add type="compositorial" change="#comp">Alexander</add>  Stretched on that new mown clover<add change="#StC" facs="#f003_z005"
