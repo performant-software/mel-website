@@ -30,13 +30,15 @@ const pageTemplate = function renderPage(chapter, toc, editionTitle, tl_leaf, ii
             <div id="table-of-contents">
                 <h2>Table of Contents</h2>
                 ${ renderTOC(toc)}
+            </div>
+            <div id="content">
                 <div class="variant-toggles" role="group" aria-label="Toggle annotations">
                     <label><input type="checkbox" id="toggle-app" checked> Show variants</label>
                     <label><input type="checkbox" id="toggle-choice" checked> Show regularizations</label>
                     <label><input type="checkbox" id="toggle-note" checked> Show editorial notes</label>
                 </div>
+                ${chapter.content}
             </div>
-            <div id="content">${chapter.content}</div>
             <div id="thumbnail-margin"></div>                    
             <div id="footer"></div>
         </div>
