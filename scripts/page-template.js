@@ -1,4 +1,3 @@
-
 function renderTOC(toc) {
     const listItems = []
     for( const entry of toc ) {
@@ -12,6 +11,14 @@ function renderTOC(toc) {
 }
 
 const pageTemplate = function renderPage(chapter, toc, editionTitle, tl_leaf, iiif, MSPath, envs ) {
+    const togglesHTML = chapter.id === 'mosses_mel'
+        ? `<div class="variant-toggles" role="group" aria-label="Toggle annotations">
+                <label><input type="checkbox" id="toggle-app" checked> Show variants (LW)</label>
+                <label><input type="checkbox" id="toggle-choice" checked> Show MS regularizations</label>
+                <label><input type="checkbox" id="toggle-note" checked> Show editorial notes</label>
+            </div>`
+        : ''
+
     return `<!DOCTYPE html>
     <html>
     <head>
@@ -27,6 +34,7 @@ const pageTemplate = function renderPage(chapter, toc, editionTitle, tl_leaf, ii
             <div id="header">
                 <h1>Melville Electronic Library</h1>
                 <p><a href="/editions.html">Melville Electronic Library</a> >> ${editionTitle}</p>
+                ${togglesHTML}
             </div>
             <div id="table-of-contents">
                 <h2>Table of Contents</h2>
