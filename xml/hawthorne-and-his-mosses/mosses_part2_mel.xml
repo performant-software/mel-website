@@ -54,9 +54,9 @@
          <div xml:id="part-2">
             <pb facs="https://iiif.archivengine.com/iiif/3/toeyju7juajsg5gs1m4styx9ytrb;1" corresp="manuscript_f014"/>
             <pb facs="https://iiif-cloud-production.herokuapp.com/public/resources/348fa8a5-9db2-41f6-8e36-a177b6b45833;1" corresp="lw_f003"/>
-            <head type="main"><app type="accidental"><lem wit="#mel">Hawthorne and His Mosses</lem><rdg wit="#lw">HAWTHORNE AND HIS MOSSES.</rdg></app></head>
+            <head type="main"><app type="accidental"><lem wit="#mel">Hawthorne and His Mosses,</lem><rdg wit="#lw">HAWTHORNE AND HIS MOSSES.</rdg></app></head>
             <lb/>
-            <head type="sub-head"><app type="accidental"><lem wit="#mel">By a Virginian Spending July in Vermont</lem><rdg wit="#lw"><hi rend="small-caps">by a virginian spending july in vermont</hi>.</rdg></app><lb/>
+            <head type="sub-head"><app type="accidental"><lem wit="#mel">By a Virginian Spending July in Vermont.</lem><rdg wit="#lw"><hi rend="small-caps">by a virginian spending july in vermont</hi>.</rdg></app><lb/>
                <app type="substantive"><lem wit="#mel">[<hi rend="italic">Concluded</hi>]</lem><rdg wit="#lw">[<hi rend="italic">Concluded from the last number.</hi>]</rdg></app></head>
             <p>
                <hi rend="bold">Now</hi><hi rend="bold">,</hi> <hi rend="bold">I</hi> do not <hi rend="bold">say that</hi> Nathaniel of Salem is a greater than William of Avon<hi rend="bold">,</hi> or as great<hi rend="bold">.</hi> But the difference between the two men is by no means immeasurable<hi rend="bold">.</hi> Not a very great deal more<hi rend="bold">,</hi> and Nathaniel were <hi rend="bold">verily</hi> William.</p>
