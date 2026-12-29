@@ -3823,7 +3823,7 @@
                             think</del> <add change="#StC" facs="iiifmossesmanifest.json#f014_z002"
                                 hand="#HM" place="above" rend="caret">say that</add><metamark function="caret" rend="caret" place="inline">^</metamark> Nathaniel of Salem is a <lb />greater
                     than William of Avon<add change="#StBa" facs="#f014_z045" hand="#HM"
-                        place="margin" rend="no_caret">,</add> or as great<add change="#StBa"
+                        place="inline" rend="no_caret">,</add> or as great<add change="#StBa"
                         facs="#f014_z044" hand="#HM" place="inline" rend="no_caret">.</add> But <lb />the
                     difference between the two men is by no <lb />means immeasurable<add
                         change="#StBa" facs="#f014_z043" hand="#HM" place="inline" rend="no_caret">.</add>
