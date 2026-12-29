@@ -51,17 +51,25 @@ function initNotes() {
 
     // create popup tooltips for choice elements
     const teiChoiceEls = document.getElementsByTagName('tei-choice')
-    for( const teiChoiceEl of teiChoiceEls ) {
+    for (const teiChoiceEl of teiChoiceEls) {
         const teiOrigEl = teiChoiceEl.getElementsByTagName('tei-orig')[0]
         const teiRegEl = teiChoiceEl.getElementsByTagName('tei-reg')[0]
+        if (!teiOrigEl || !teiRegEl) continue
+
         // display reg inline and hide orig
         teiOrigEl.style.display = 'none'
         teiRegEl.style.textDecoration = 'underline'
         teiRegEl.style.color = '#5f0000'
-        tippy( teiChoiceEl, {
+
+        const resp = (teiOrigEl.getAttribute('resp') || teiOrigEl.getAttribute('data-tei-resp') || '')
+            .replace(/^#/, '')
+            .toUpperCase()
+        const label = resp === 'LW' ? 'LW' : resp === 'NN' ? 'NN' : 'MS'
+
+        tippy(teiChoiceEl, {
             content: () => {
                 // content of tooltip is the orig
-                return `<i>MS:</i> ${teiOrigEl.innerHTML}`
+                return `<i>${label}:</i> ${teiOrigEl.innerHTML}`
             },
             allowHTML: true,
             interactive: true,
