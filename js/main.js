@@ -78,6 +78,38 @@ function initNotes() {
     }
 }
 
+// create popup tooltips for app elements
+    const teiAppEls = document.getElementsByTagName('tei-app')
+    for (const teiAppEl of teiAppEls) {
+        const mainEl =
+            teiAppEl.querySelector(':scope > tei-lem') ||
+            teiAppEl.querySelector(':scope > tei-rdg[wit~="#mel"], :scope > tei-rdg[data-tei-wit~="#mel"]')
+        const altRdgs = Array.from(teiAppEl.querySelectorAll(':scope > tei-rdg'))
+            .filter(el => el !== mainEl)
+        if (!mainEl || altRdgs.length === 0) continue
+
+        // display main reading inline and hide alternate readings
+        altRdgs.forEach(rdg => { rdg.style.display = 'none' })
+        mainEl.style.textDecoration = 'underline'
+        mainEl.style.color = '#5f0000'
+
+        tippy(teiAppEl, {
+            content: () => altRdgs.map(rdg => {
+                const rawWit = rdg.getAttribute('wit') || rdg.getAttribute('data-tei-wit') || ''
+                const label = rawWit
+                    .trim()
+                    .split(/\s+/)
+                    .filter(Boolean)
+                    .map(w => w.replace(/^#/, '').toUpperCase())
+                    .join(', ') || 'MS'
+                return `<i>${label}:</i> ${rdg.innerHTML}`
+            }).join('<br>'),
+            allowHTML: true,
+            interactive: true,
+            theme: 'light-border'
+        })
+    }
+
 function createImageWindow(anchorID, url) {
     const imageWindowContent = `
         <img src="${url}"/>

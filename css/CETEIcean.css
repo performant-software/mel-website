@@ -916,6 +916,12 @@ tei-hi[rend~="small-caps"] {
   }
   tei-app[data-tei-type=inline] tei-lem {
   }
+  tei-app {
+  content: "" !important;
+}
+tei-app tei-rdg {
+  content: "" !important;
+}
   tei-lg {
     display: block;
     margin-top: 1em;
