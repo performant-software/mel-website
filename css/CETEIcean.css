@@ -2014,7 +2014,7 @@ html {
 .variant-toggles {
   display: flex;
   flex-wrap: wrap;
-  gap: 2rem;
+  gap: 1.5rem;
   margin-bottom: 1.5rem;
   padding: 0.6rem 0.9rem;
   border: 1px solid #d9d9d9;
