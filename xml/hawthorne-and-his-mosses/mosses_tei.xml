@@ -3600,7 +3600,7 @@
                         rend="overwritten">&amp;</add> blood-besmeared tragedy; <lb />content with
                     the still, rich utterance<add change="#StBa" facs="#f011_z009" hand="#HM"
                         place="inline" rend="no-caret">s</add> of a <lb />great intellect in repose,
-                    and which sends <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> few thoughts into circulation, except they be <lb />
+                    <!-- create a note for "and which" -->and which sends <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> few thoughts into circulation, except they be <lb />
                     arterialized <del change="#StBa" facs="#f011_z010" hand="#HM"
                         rend="single-stroke">in</del> <add change="#StBa" facs="#f011_z011"
                         hand="#HM" place="above" rend="no-caret">at</add> his large warm lungs, and <lb />expanded
