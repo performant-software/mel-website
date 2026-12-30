@@ -3593,7 +3593,7 @@
                             change="#StBa" facs="#f011_z006" function="caret" place="inline"
                             rend="caret">^</metamark><add change="#StBa" facs="#f011_z007" hand="#HM"
                                 place="above" rend="caret">popularizing</add> <del
-                        change="#StBa" facs="#f011_z005" hand="#HM" rend="single-stroke">woos[?]</del> <add change="#StC" facs="#f011_z007" hand="#HM"
+                        change="#StBa" facs="#f011_z005" hand="#HM" rend="single-stroke" cert="medium">woos</del> <add change="#StC" facs="#f011_z007" hand="#HM"
                                 place="above" rend="no_caret">noise</add><!-- rev narr needed for woos/noise --> and show of <lb />broad
                     farce, <del change="#StBa" facs="#f011_z008" hand="#HM" rend="overwritten">or</del> <add
                         change="#StBa" facs="#f011_z008" hand="#HM" place="inline"
