@@ -3641,7 +3641,7 @@
                         facs="#f011_z029" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StC" facs="#f011_z030" hand="#HM" place="above" rend="caret">far</add> <del
                         change="#StC" facs="#f011_z031" hand="#HM" rend="single-stroke">deep</del>
-                    as Shakespeare into <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>the universe. And hardly a mortal man, <del
+                    as Shakespeare into <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> the <add place="inspace" change="#StBa" hand="#ESM" rend="blank-filling">universe</add>. And hardly a mortal man, <del
                         change="#StC" facs="#f011_z032" hand="#HM" rend="single-stroke">that</del> <add
                         change="#StC" facs="#f011_z033" hand="#HM" place="above" rend="no-caret">
                     who,</add> <lb />at some time or other, has not felt <del change="#StC"
