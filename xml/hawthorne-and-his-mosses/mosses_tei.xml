@@ -3644,8 +3644,8 @@
                     as Shakespeare into <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark> the <add place="inspace" change="#StBa" hand="#ESM" rend="blank-filling">universe</add>. And hardly a mortal man, <del
                         change="#StC" facs="#f011_z032" hand="#HM" rend="single-stroke">that</del> <add
                         change="#StC" facs="#f011_z033" hand="#HM" place="above" rend="no-caret">
-                    who,</add> <lb />at some time or other, has not felt <del change="#StC"
-                        facs="#f011_z034" hand="#HM" rend="multi-stroke">at some</del><lb />as great
+                    who,</add> <lb />at some time or other, has not felt <del change="#StBa"
+                        facs="#f011_z034" hand="#ESM" rend="multi-stroke">at some</del><lb />as great
                     thoughts in him as any you will find <lb />in Hamlet. We must not <metamark
                         change="#StC" facs="#f011_z035" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StC" facs="#f011_z036" hand="#HM"
