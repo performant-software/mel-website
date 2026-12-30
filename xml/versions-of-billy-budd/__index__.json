@@ -3,6 +3,7 @@
     "tl_leaf": true,
     "iiif": true,
     "chapters": [
+        "editors-note.xml",
         "dedication.xml",
         "chapter-1.xml",
         "chapter-2.xml",
@@ -37,7 +38,6 @@
         "billy-in-the-darbies.xml",
         "draft-chapter.xml",
         "draft-preface.xml",
-        "blank-versos.xml",
-        "editors-note.xml"
+        "blank-versos.xml"
     ]
 }

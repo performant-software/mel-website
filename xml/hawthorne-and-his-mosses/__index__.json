@@ -3,6 +3,7 @@
     "tl_leaf": true,
     "iiif": true,
     "chapters": [
+        "editors-note.xml",
         "mosses_mel.xml",
         "mosses_part2_mel.xml"
     ]

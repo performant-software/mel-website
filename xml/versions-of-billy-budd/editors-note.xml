@@ -3,7 +3,7 @@
 		<teiHeader>
 		<fileDesc>
 			<titleStmt>
-			<title>EDITORS' NOTE</title>
+			<title>Editors' Note</title>
 
 
 
@@ -24,10 +24,11 @@
 
 					<p><hi rend="bold">EDITORS</hi></p>
 					<p>John Bryant, Wyn Kelley, and Christopher Ohge</p>
-					<p><hi rend="bold">TECHNOLOGY CONSULTANTS</hi></p>
-					<p>Nick Laiacona and Brian Ferris (programming), and Kevin Pechin (web management)</p>
-					<p><hi rend="bold">EDITORIAL ASSOCIATES</hi> </p>
+					
+				<p><hi rend="bold">ASSOCIATE EDITORS</hi> </p>
 					<p>Dawn Coleman, Kristen Mattern, Tony McGowan, Joseph Meyer, Steven Olsen-Smith, Stephen Sill, and John Wenke</p>
+				<p><hi rend="bold">TECHNOLOGY CONSULTANTS</hi></p>
+				<p>Nick Laiacona and Brian Ferris (programming), and Kevin Pechin (web management)</p>
 					<p><hi rend="bold">EDITORIAL CONSULTANTS</hi> </p>
 				<p>Les Harrison, David Kaminski, Wesley Raabe, Haskell Springer, Lewis Ulman</p>
 				<p>Project XML data is available at <ref type="external-link" target="https://github.com/performant-software/mel-website/tree/master/xml/versions-of-billy-budd">https://github.com/performant-software/mel-website/tree/master/xml/versions-of-billy-budd</ref></p>
