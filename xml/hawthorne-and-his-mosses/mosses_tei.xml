@@ -3580,15 +3580,16 @@
                 <metamark facs="#f011_z000" function="folio" n="12" place="upper-right">
                     12</metamark>
 
-                <p>But unlike Shakespeare, who was forced <lb />to <del change="#StBa"
+                <p>But unlike Shakespeare, who was forced <lb />to <del change="#StC"
                         facs="#f011_z001" hand="#HM" rend="multi-stroke">it</del> <metamark
-                        change="#StBa" facs="#f011_z002" function="caret" place="inline"
+                        change="#StC" facs="#f011_z002" function="caret" place="inline"
                         rend="guideline">^</metamark><add change="#StBa" facs="#f011_z003"
                         hand="#HM" place="above" rend="caret">the contrary course</add> by
                     circumstances, Hawthorne <del change="#StBa" facs="#f011_z004" hand="#HM"
-                        rend="overwritten">,</del><add change="#StBa" facs="#f011_z004" hand="#HM"
+                        rend="overwritten">,</del><add change="#StC" facs="#f011_z004" hand="#HM"
                         place="inline" rend="overwritten">(</add>either from <lb />simple
-                    disinclination, or else from inaptitude) <lb />refrains from all the <del
+                    disinclination, or else from inaptitude<add change="#StC" facs="#f011_z004" hand="#HM"
+                        place="inline" rend="no_caret">)</add> <lb />refrains from all the <del
                         change="#StBa" facs="#f011_z005" hand="#HM" rend="single-stroke">roar[?]</del> <metamark
                         change="#StBa" facs="#f011_z006" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StBa" facs="#f011_z007" hand="#HM"
