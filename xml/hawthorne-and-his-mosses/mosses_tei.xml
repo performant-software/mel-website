@@ -3886,7 +3886,7 @@
                         place="inline" rend="no_caret">;</add> and th<add change="#StC"
                         facs="#f014_z022" hand="#HM" place="inline" rend="no_caret">is</add><metamark
                         change="#StC" facs="#f014_z021" function="caret"
-                        place="below inline above" rend="caret">^</metamark> <add
+                        place="inline" rend="caret">^</metamark> <add
                         change="#StC" facs="iiifmossesmanifest.json#f014_z016" hand="#HM"
                         place="above" rend="caret">Vermont</add> morning dew is as wet to <lb /><del
                         change="#StC" facs="iiifmossesmanifest.json#f014_z017" hand="#HM"
@@ -3978,7 +3978,7 @@
                         place="margin left" rend="x">x</metamark>     <metamark change="#StC"
                         facs="#f016_z018" function="break" place="inline" rend="bracket">[</metamark>Let
                     America then <metamark change="#StC" facs="#f016_z019"
-                        function="caret" place="below inline above" rend="caret">^</metamark><add
+                        function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StB" facs="iiifmossesmanifest.json#f016_add-prize"
                         hand="#HM" place="above">prize</add> <del change="#StB"
                         facs="iiifmossesmanifest.json#f016_delete-prize" hand="#HM">praise</del> and
@@ -4007,20 +4007,18 @@
                         rend="no_caret">.</add> For believe it or not <lb /> England<add
                         change="#StBa" facs="#f016_z031" hand="#HM" place="inline"
                         rend="no_caret">,</add> <metamark change="#StC" facs="#f016_z032"
-                        function="caret" place="below inline above" rend="caret">caret with
-                    guiding line</metamark><add change="#StC"
+                        function="caret" place="inline" rend="caret">^</metamark><add change="#StC"
                         facs="iiifmossesmanifest.json#f016_add-afterallisinmanythings" hand="#HM"
                         place="above">after all, is, in many things</add>, <del
                         change="#StC" facs="iiifmossesmanifest.json#f016_delete-is"
                         hand="#HM">is</del> <metamark change="#StC" facs="#f016_z033"
-                        function="caret" place="below inline above" rend="caret">caret with
-                    guiding line</metamark>an alien to us. China has more <lb /> <add
+                        function="caret" place="inline" rend="caret">^</metamark>an alien to us. China has more <lb /> <add
                         change="#StC" facs="iiifmossesmanifest.json#f016_add-bowels"
                         hand="#HM" place="left margin" rend="no_caret">bowels</add> <del
                         change="#StC" facs="iiifmossesmanifest.json#f016_delete-bowels"
                         hand="#HM" rend="multi-stroke">bonds</del> of <metamark
                         change="#StC" facs="#f016_z034" function="caret"
-                        place="below inline above" rend="caret">^</metamark><add
+                        place="inline" rend="caret">^</metamark><add
                         change="#StC" facs="iiifmossesmanifest.json#f016_add-real"
                         hand="#HM" place="above" rend="caret">real</add> love for us than she. But
                     even <lb /> <metamark change="#StB" facs="#f016_z035" function="change"
@@ -4110,7 +4108,7 @@
                         facs="iiifmossesmanifest.json#f016_delete-s6" hand="#HM">s</del><del
                         change="#StC" facs="#f016_z074" hand="#HM" rend="single-stroke">
                         <metamark change="#StC" facs="#f016_z048" function="caret"
-                            place="below inline above" rend="caret">^</metamark>
+                            place="inline" rend="caret">^</metamark>
                     </del><add
                         change="#StC" facs="#f016_z047" hand="#HM" place="above"
                         rend="caret"><del change="#StC" facs="#f016_z074" hand="#HM"
@@ -4121,7 +4119,7 @@
                         rend="single-stroke">those</del> <lb /> <del change="#StC"
                         facs="iiifmossesmanifest.json#f016_delete-thelliad" hand="#HM"
                         rend="single-stroke">these, <metamark change="#StC"
-                            facs="#f016_z050" function="caret" place="below inline above"
+                            facs="#f016_z050" function="caret" place="inline"
                             rend="caret">^</metamark></del><add change="#StC"
                         facs="iiifmossesmanifest.json#f016_add-andothersoflikecalibre" hand="#HM"
                         place="above" rend="caret">
@@ -4209,9 +4207,9 @@
                         change="#StC" facs="iiifmossesmanifest.json#f016_add-laid-sentence"
                         hand="#HM" place="above" rend="no_caret">"If</add> <metamark
                         change="#StC" facs="#f016_z066" function="caret"
-                        place="below inline above margin" rend="caret">^</metamark><add>there were
+                        place="inline margin" rend="caret">^</metamark><add>there were
                     no <metamark change="#StC" facs="#f016_z065" function="caret"
-                            place="below inline above" rend="caret">^</metamark></add><add
+                            place="inline" rend="caret">^</metamark></add><add
                         change="#StC"
                         facs="iiifmossesmanifest.json#f016_add-delete-otheramerican" hand="#HM"
                         place="below" rend="caret">
@@ -4326,7 +4324,7 @@
                         place="above top margin" rend="caret">There are hardly five critics in
                     America, and several of them are asleep.</add> <metamark change="#StC"
                         facs="#f017_z059" function="caret" place="inline above top margin"
-                        rend="caret">caret with guidelines</metamark><del change="#StC"
+                        rend="caret">^s</metamark><del change="#StC"
                         facs="iiifmossesmanifest.json-1653993449226#f017_z005" hand="#HM"
                         rend="single-stroke">And</del> <add change="#StC" facs="#f017_z056"
                         hand="#HM" place="inline" rend="no_caret">A</add>s for<lb />
@@ -4376,13 +4374,12 @@
                         hand="#HM" place="above" rend="caret">very popular <reg
                             change="#StE">&amp; </reg>amiable</add> <metamark
                         change="#StC" facs="#f017_z039" function="caret"
-                        place="below inline above" rend="caret">^</metamark>
+                        place="inline" rend="caret">^</metamark>
                     writer<add change="#StBa" facs="#f017_z038" hand="#HM"
                         place="inline" rend="no_caret">,</add> however good<add
                         change="#StBa" facs="#f017_z036" hand="#HM" place="inline"
                         rend="no_caret">,</add> <metamark change="#StC" facs="#f017_z037"
-                        function="caret" place="below inline above" rend="caret">caret with
-                    guiding line</metamark><add change="#StC"
+                        function="caret" place="inline" rend="caret">^</metamark><add change="#StC"
                         facs="iiifmossesmanifest.json-1653993449226#f017_z013" hand="#HM"
                         place="above" rend="caret"><reg change="#StE">&amp; </reg>
                     self-reliant</add> in many things<add change="#StBa" facs="#f017_z035"
@@ -4425,13 +4422,13 @@
                     never failed <add change="#StC"
                         facs="iiifmossesmanifest.json-1653993449226#f017_z023" hand="#HM"
                         place="above" rend="caret">somewhere, </add><metamark change="#StC"
-                        facs="#f017_z022" function="#HM" place="below inline above"
+                        facs="#f017_z022" function="#HM" place="inline"
                         rend="caret">caret with guding line</metamark> that man can not be great. <add
                         change="#StC" facs="iiifmossesmanifest.json-1653993449226#f017_z023"
                         hand="#HM" place="above" rend="caret">Failure is the true test of
                     greatness</add><add change="#StBa" facs="#f017_z020" hand="#HM"
                         place="inline" rend="caret">.</add><metamark change="#StC"
-                        facs="#f017_z021" function="caret" place="below inline above"
+                        facs="#f017_z021" function="caret" place="inline"
                         rend="caret" /><lb /> <add change="#StBa" facs="#f017_z019"
                         hand="#ESM" place="inline">A</add>nd <del change="#StBa"
                         facs="#f017_z027" hand="#ESM" rend="single-stroke">and</del> <add
@@ -4457,7 +4454,7 @@
                         place="inline" rend="no_caret">,</add> that<add change="#StBa"
                         facs="#f017_z012" hand="#HM" place="inline" rend="no_caret">,</add> <metamark
                         change="#StC" facs="#f017_z011" function="caret"
-                        place="below inline above" rend="caret">^</metamark><add
+                        place="inline" rend="caret">^</metamark><add
                         change="#StC" facs="iiifmossesmanifest.json-1653993449226#f017_z029"
                         hand="#HM" place="above" rend="caret">in that case,</add> he knows
                     them to<lb /> be small<add change="#StBa" facs="#f017_z010"
@@ -4472,7 +4469,7 @@
                         change="#StC" facs="iiifmossesmanifest.json-1653993449226#f017_z030"
                         hand="#HM" rend="single-stroke">of primers </del>that know their <metamark
                         change="#StC" facs="#f017_z005" function="caret"
-                        place="below inline above" rend="caret">^</metamark><del
+                        place="inline" rend="caret">^</metamark><del
                         change="#StC" facs="iiifmossesmanifest.json-1653993449226#f017_z031"
                         hand="#HM" rend="single-stroke">places.</del> <add
                         change="#StC" facs="iiifmossesmanifest.json-1653993449226#f017_z032"
@@ -4507,8 +4504,7 @@
                     </add><corr
                         change="#StC" facs="#f018_z057" rend="print"></corr>that he were<lb />
                     an American <metamark change="#StC" facs="#f018_z056"
-                        function="caret" place="below inline above" rend="caret">caret with
-                    guding line</metamark><del change="#StC"
+                        function="caret" place="inline" rend="guideline">^</metamark><del change="#StC"
                         facs="iiifmossesmanifest.json#f018_z000" hand="#HM"
                         rend="single-stroke">Milton</del> <add change="#StC"
                         facs="iiifmossesmanifest.json#f018_z001" hand="#HM" place="above"
@@ -4623,8 +4619,7 @@
                         hand="#HM" place="inline" rend="no_caret">:</add> that<add
                         change="#StBa" facs="#f018_z015" hand="#HM" place="inline"
                         rend="no_caret">,</add> <metamark change="#StC" facs="#f018_z017"
-                        function="caret" place="inline above" rend="caret">caret with guiding
-                    line</metamark><add change="#StC"
+                        function="caret" place="inline" rend="guideline">^</metamark><add change="#StC"
                         facs="iiifmossesmanifest.json#f018_z017" hand="#HM" place="above"
                         rend="caret">while freely acknowledging all excellence, everywhere,</add> we
                     should refrain from<lb /> unduly <del change="#StC"
@@ -4635,7 +4630,7 @@
                         function="caret" place="inline" rend="caret">^</metamark>foreign
                     writers<add change="#StBa" facs="#f018_z012" hand="#HM"
                         place="inline" rend="no_caret">,</add> <metamark change="#StC"
-                        facs="#f018_z013" function="caret" place="below inline above"
+                        facs="#f018_z013" function="caret" place="inline"
                         rend="caret">^</metamark><del change="#StB"
                         facs="iiifmossesmanifest.json#f018_z019" hand="#HM"
                         rend="single-stroke">with our</del><reg change="#StE"
@@ -4653,7 +4648,7 @@
                         change="#StC" facs="iiifmossesmanifest.json#f018_z024"
                         hand="#HM" rend="single-stroke">and</del> duly <metamark
                         change="#StC" facs="#f018_z011" function="caret"
-                        place="below inline above" rend="caret">^</metamark><del
+                        place="inline" rend="caret">^</metamark><del
                         change="#StC" facs="iiifmossesmanifest.json#f018_z025"
                         hand="#HM" rend="single-stroke">rewarding</del> <add
                         change="#StC" facs="iiifmossesmanifest.json#f018_z026"
@@ -4699,7 +4694,7 @@
                 </p>
                 <p><metamark change="#StB" facs="#f019_z063" place="margin left" rend="x">x</metamark>time
                     led by <metamark change="#StC" facs="#f019_z062" function="caret"
-                        place="below inline above" rend="caret">^</metamark><del
+                        place="inline" rend="caret">^</metamark><del
                         change="#StC" facs="iiifmossesmanifest.json#f019_z000"
                         hand="#HM" rend="single-stroke">us</del> <add change="#StC"
                         facs="iiifmossesmanifest.json#f019_z001" hand="#HM" place="above"
@@ -4716,19 +4711,18 @@
                         hand="#HM" place="inline" rend="no_caret">, </add>though<add
                         change="#StBa" facs="#f019_z054" hand="#HM" place="inline"
                         rend="no_caret">,</add> <metamark change="#StC" facs="#f019_z055"
-                        function="caret" place="below inline above" rend="caret">caret with
-                    guiding line</metamark><add change="#StB"
+                        function="caret" place="inline" rend="guideline">^</metamark><add change="#StB"
                         facs="iiifmossesmanifest.json#f019_z002" hand="#HM" place="above"
                         rend="caret">at first</add>, it be crabbed and ugly as our<lb /> own pine
                     knots. And if any of our authors<lb /> fail<add change="#StBa"
                         facs="#f019_z053" hand="#HM" place="inline" rend="no_caret">,</add>
                     or seem to fail<add change="#StBa" facs="#f019_z050" hand="#HM"
                         place="inline" rend="no_caret">,</add> <metamark change="#StC"
-                        facs="#f019_z051" function="caret" place="below inline above"
+                        facs="#f019_z051" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StC"
                         facs="iiifmossesmanifest.json#f019_z003" hand="#HM" place="above"
                         rend="caret">then, in the words of my</add> <metamark change="#StC"
-                        facs="#f019_z052" function="caret" place="below inline above"
+                        facs="#f019_z052" function="caret" place="inline"
                         rend="caret">^ and circle</metamark><add
                         change="#StC" facs="iiifmossesmanifest.json#f019_z003"
                         hand="#HM" place="above" rend="caret">enthusiastic Carolina cousin,</add>
@@ -4799,8 +4793,7 @@
                         place="inspace" rend="no_caret">.</add> <add change="#StBa"
                         facs="#f019_z016" hand="#HM" place="inline" rend="no_caret">T</add>he
                     smell of your<metamark change="#StC" facs="#f019_z015"
-                        function="caret" place="below inline above" rend="no_caret">caret with
-                    guiding line</metamark> <del change="#StC"
+                        function="caret" place="inline" rend="guideline">^</metamark> <del change="#StC"
                         facs="iiifmossesmanifest.json#f019_z006" hand="#HM"
                         rend="single-stroke">birches</del> <add change="#StC"
                         facs="iiifmossesmanifest.json#f019_z007" hand="#HM" place="above"
@@ -4899,7 +4892,7 @@
                         facs="#f020_z045" hand="#HM" place="inspace" rend="no_caret">)</add> <add
                         change="#StE" facs="#f020_z045" hand="#comp" place="inline"
                         rend="no_caret">;</add><lb /> in <metamark change="#StC"
-                        facs="#f020_z044" function="caret" place="below inline above"
+                        facs="#f020_z044" function="caret" place="inline"
                         rend="caret">^</metamark><del change="#StC"
                         facs="#f020_z043" hand="#HM" rend="single-stroke">touching</del> <add
                         change="#StC" facs="iiifmossesmanifest.json#f020_z002"
@@ -4923,8 +4916,7 @@
                         hand="#HM" place="margin" rend="no_caret">,</add><lb /> but full of
                     such manifold<add change="#StBa" facs="#f020_z036" hand="#HM"
                         place="inline">,</add> <metamark change="#StC" facs="#f020_z037"
-                        function="caret" place="below inline above" rend="caret">caret with
-                    guiding line</metamark><add change="#StB"
+                        function="caret" place="inline" rend="guideline">^</metamark><add change="#StB"
                         facs="iiifmossesmanifest.json#f020_z004" hand="#HM" place="above"
                         rend="caret">strange</add> and diffu<add change="#StBa"
                         facs="#f020_z035" hand="#ESM" place="inline" rend="no_caret">sive</add><lb />
@@ -4959,8 +4951,7 @@
                     that</del><lb /> But I am content to leave Hawthorne to<lb /> himself<add
                         change="#StBa" facs="#f020_z023" hand="#HM" place="inline"
                         rend="no_caret">,</add> <metamark change="#StC" facs="#f020_z024"
-                        function="caret" place="inline above" rend="caret">caret with guiding
-                    line</metamark><add change="#StC"
+                        function="caret" place="inline" rend="guideline">^</metamark><add change="#StC"
                         facs="iiifmossesmanifest.json#f020_z009" hand="#HM" place="above"
                         rend="caret">and to the infallible finding of posterity;</add> and however
                     great may be the praise<lb /> I have bestowed upon him<add
@@ -4992,8 +4983,7 @@
                         hand="#ESM" place="margin left" rend="no_caret">it</add><add
                         change="#StBa" facs="#f020_z008" hand="#HM" place="inline"
                         rend="no_caret">,</add> <metamark change="#StC" facs="#f020_z007"
-                        function="#HM" place="below inline above" rend="caret">caret with
-                    guiding line</metamark><add change="#StB"
+                        function="#HM" place="inline" rend="guideline">^</metamark><add change="#StB"
                         facs="iiifmossesmanifest.json#f020_z012" hand="#HM" place="above"
                         rend="caret">this</add> is relieved by utterance; and warm<add
                         change="#StBa" facs="#f020_z006" hand="#HM" place="inline"
@@ -5186,7 +5176,7 @@
                         place="inline" rend="no_caret">, </add><del change="#StC"
                         facs="iiifmossesmanifest.json#f022_z003" hand="#HM"
                         rend="single-stroke">to stream forth</del> <metamark change="#StC"
-                        facs="#f022_z062" function="caret" place="below inline above"
+                        facs="#f022_z062" function="caret" place="inline"
                         rend="caret">^</metamark><add change="#StC"
                         facs="iiifmossesmanifest.json#f022_z004" hand="#HM" place="above"
                         rend="caret">in them, as to write</add> as I did<add change="#StBa"
@@ -5217,7 +5207,7 @@
                         rend="no_caret">,</add> and <lb />further<add change="#StBa"
                         facs="#f022_z044" hand="#HM" place="inspace" rend="no_caret">,</add>
                     shoots his strong New-England roots into<metamark change="#StC"
-                        facs="#f022_z041" function="caret" place="below inline above"
+                        facs="#f022_z041" function="caret" place="inline"
                         rend="caret">^</metamark> <del change="#StC"
                         facs="iiifmossesmanifest.json#f022_z006" hand="#HM"
                         rend="single-stroke">soul</del> <add change="#StC"
@@ -5600,12 +5590,12 @@
                     >
                     surpasses</add>
 					<metamark change="#StC" facs="#f024_z008" function="caret"
-                        place="below inline above" rend="caret">^</metamark>
+                        place="inline" rend="caret">^</metamark>
                     it<add change="#StBa" facs="#f024_z044" hand="#HM" place="inline"
                         rend="no_caret">,</add>
 					<metamark change="#StC" facs="#f024_z007"
                         function="caret"
-                        place="below inline above" rend="caret">caret with guideline</metamark><add
+                        place="inline" rend="caret">^</metamark><add
                         change="#StC" facs="#f024_z006" hand="#HM" place="above" rend="caret"
                     >perhaps,
                     nothing that equals it. </add>And the test is this<add
@@ -5626,7 +5616,7 @@
                     pleases you the most<add change="#StBa" facs="#f024_z005"
                         hand="#f024_z005" place="inline" rend="no-caret">,&#x2014;</add><metamark
                         change="#StC" facs="#f024_z004" function="caret"
-                        place="below inline above" rend="caret">caret with guideline</metamark>
+                        place="inline" rend="caret">^</metamark>
 					<add
                         change="#StC" facs="#f024_z003" hand="#HM" place="above" rend="caret">that
                     is, if you are qualified to judge. </add>Do not be frightened<lb /> at this<add
@@ -5746,7 +5736,7 @@
                         change="#StC" facs="#f025_z005" hand="#HM" place="above" rend="caret"
                     >man</add><metamark
                         change="#StC" facs="#f025_z006" function="caret"
-                        place="below inline above" rend="caret">caret with guideline</metamark>like
+                        place="inline" rend="caret">^</metamark>like
                     me<add change="#StBa" facs="#f025_z053" hand="#HM" place="inline"
                         rend="no_caret">.</add></p>
                 <p>And here<add change="#StBa" facs="#f025_z052" hand="#HM" place="inline"
@@ -5873,7 +5863,7 @@
                         facs="#f026_z015" hand="#HM" place="above" rend="caret">ramblingly</add>
 					<metamark
                         change="#StC" facs="#f026_z017" function="caret" place="inline"
-                        rend="caret">caret with guideline</metamark>expressed yesterday<add
+                        rend="caret">^</metamark>expressed yesterday<add
                         change="#StBa" facs="#f026_z047" hand="#HM" place="inline" rend="no_caret">,
                     </add>in reference to him<lb />self<add change="#StBa" facs="#f026_z046"
                         hand="#HM" place="inline" rend="no_caret">.</add> Gainsay it who will<add
@@ -5950,7 +5940,7 @@
                     heaven.<lb /></add></p>
                 <p>Once more &#x2014; for it is hard to be finite<lb /> upon an infinite subject, and all <metamark
                         change="#StC" facs="#f026_z002" function="caret" place="inline"
-                        rend="caret">caret with guideline</metamark><add change="#StC"
+                        rend="caret">^</metamark><add change="#StC"
                         facs="#f026_z001" hand="#HM" place="above" rend="caret">subjects </add><del
                         change="#StC" facs="#f026_z000" hand="#HM" rend="single-stroke">things
                     </del>are infinite.</p>
@@ -5970,7 +5960,7 @@
                         change="#StC" facs="#f027_z015" hand="#HM" rend="strikethrough">dissertation </del><add
                         change="#StC" facs="#f027_z016" hand="#HM" place="above" rend="caret">scrawl
                     of mine</add> <metamark change="#StC" facs="#f027_z017" function="caret"
-                        place="below inline above" rend="caret">^</metamark>may
+                        place="inline" rend="caret">^</metamark>may
                     be esteemed altogether unnecessary<add change="#StBa" facs="#f027_z025"
                         hand="#HM" place="inline" rend="no_caret">,</add> <lb />inasmuch<add
                         change="#StBa" facs="#f027_z024" hand="#HM" place="inline" rend="no_caret">, </add>"as
