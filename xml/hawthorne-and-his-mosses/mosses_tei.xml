@@ -3653,8 +3653,7 @@
             <div type="leaf">
                 <p>
                     <pb facs="#f012" />
-                    <metamark facs="#f012_z000" function="folio" n="13" place="upper-right"
-                        rend="pencil">13</metamark>
+                    <metamark facs="#f012_z000" function="folio" n="13" place="upper-right">13</metamark>
                 </p>
                 <p><metamark change="#StC" facs="#f012_z001" function="compositor-marks"
                         place="above" rend="pencil">//</metamark><lb/>for the sake of any one man,
@@ -4549,8 +4548,7 @@
                         rend="single-stroke">Bostonian</del> leaven of <add change="#StB"
                         facs="iiifmossesmanifest.json#f018_z008" hand="#ESM" place="above"
                         rend="caret">literary</add> <metamark change="#StC" facs="#f018_z043"
-                        function="caret" place="inline" rend="caret">^</metamark><reg
-                        change="#StE" facs="#f018_z041 #f018_z042">flunkey-<lb />ism</reg>
+                        function="caret" place="inline" rend="caret">^</metamark>flunkey-<lb />ism
                     towards England<add change="#StBa" facs="#f018_z040" hand="#HM"
                         place="inspace" rend="no_caret">.</add> If either must play<lb /> the
                     flunkey<metamark change="#StC" facs="#f018_z038" function="caret"

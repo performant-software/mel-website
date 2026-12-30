@@ -675,7 +675,8 @@
   }
   tei-head[type="sub-head"] {
     display: block;
-    font-size: 100%;
+    font-size: 14pt;
+    font-family: Georgia, serif;
   }
   tei-body > tei-head {
     font-size: 150%;
