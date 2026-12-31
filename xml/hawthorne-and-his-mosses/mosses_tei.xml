@@ -3658,7 +3658,7 @@
                     <metamark facs="#f012_z000" function="folio" n="13" place="upper-right">13</metamark>
                 </p>
                 <p><metamark change="#StC" facs="#f012_z001" function="compositor-marks"
-                        place="above" rend="pencil">//</metamark><lb/>for the sake of any one man,
+                        place="margin above" rend="pencil">[<hi rend="italic">compositor marks</hi>: //]</metamark><lb/>for the sake of any one man,
                     whoever he <lb />may be. This is too cheap a purchase of contentment <lb />for
                     conscious mediocrity to make. Besides, <lb />this absolute and unconditional
                     adoration of <lb />Shakespeare has grown to be a part of our <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>Anglo Saxon
