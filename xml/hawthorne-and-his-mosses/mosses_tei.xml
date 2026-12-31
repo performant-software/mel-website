@@ -3671,8 +3671,8 @@
                         rend="overwritten">N</add>ine articles are <lb />now <del change="#StBa"
                         facs="#f012_z005" hand="#HM" rend="overwritten">f</del><add change="#StBa"
                         facs="#f012_z005" hand="#HM" place="inline" rend="overwritten">F</add>orty.
-                    Intolerance has come to exist in <lb />this matter. <add
-                        facs="#f012_z007" resp="#comp" type="compositorial" place="margin" rend="pencil">Lyman</add> <metamark change="#StC"
+                    Intolerance has come to exist in <lb /><add
+                        facs="#f012_z007" resp="#comp" type="compositorial" place="margin" rend="pencil">Lyman</add> this matter. <metamark change="#StC"
                         facs="#f012_z006" function="new-para" place="inline" rend="pencil">[</metamark> You must
                     believe in Shakespeare<add change="#StBa" facs="#f012_z008" hand="#HM"
                         place="inline" rend="no-caret">'s</add> <metamark change="#StBa"
