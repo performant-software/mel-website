@@ -1427,6 +1427,21 @@ tei-app tei-rdg {
     vertical-align: baseline;
     line-height: inherit;
   }
+  /* any element with place="margin" (add, note, del, fw, seg, hi, metamark mid-line, etc.),
+     including data-tei-place and compound left-margin values */
+  .transcriptContent :is(tei-add, tei-note, tei-del, tei-fw, tei-seg, tei-hi, tei-metamark)[place*="margin" i]:not([place*="right" i]),
+  .transcriptContent :is(tei-add, tei-note, tei-del, tei-fw, tei-seg, tei-hi, tei-metamark)[data-tei-place*="margin" i]:not([data-tei-place*="right" i]) {
+    display: inline-block;
+    position: absolute;
+    left: -52px;
+    width: 44px;
+    margin-left: 0;
+    text-align: right;
+    vertical-align: baseline;
+    line-height: inherit;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
   /* folio numbers: top right corner of each leaf's transcription */
   .transcriptContent .surface {
     position: relative;
@@ -1750,7 +1765,7 @@ tei-app tei-rdg {
     /* doesn't seem to be part of tei 5 */
   }
   tei-subc {
-    /* Empty Set Rule */
+    /* Empty Rule Set */
   }
   tei-subst {
     /* Empty Set Rule */
@@ -1765,7 +1780,7 @@ tei-app tei-rdg {
     /* not sure on this one, seems like we should indicate somehow. Is there a standard way to do this? */
   }
   tei-support {
-    /* Empty Set Rule */
+    /* Empty Rule Set */
   }
   tei-supportDesc {
     /* do nothing with or maybe block */
@@ -1774,7 +1789,7 @@ tei-app tei-rdg {
     /* choice */
   }
   tei-surname {
-    /* Empty Set Rule */
+    /* Empty Rule Set */
   }
   tei-surplus {
   }
@@ -1790,10 +1805,10 @@ tei-app tei-rdg {
     /*Empty Rule Set */
   }
   tei-syll {
-    /* Empty Set Rule */
+    /* Empty Rule Set */
   }
   tei-symbol {
-    /* Empty Set Rule */
+    /* Empty Rule Set */
   }
   /* t */
   tei-TEI {
