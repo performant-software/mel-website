@@ -314,6 +314,20 @@ tr:last-child td {
     background-color: rgba(26, 24, 21, 0.78);
     word-spacing: 12px;
   }
+  .brand-sub2 {
+    display: inherit;
+    margin: 0;
+    padding: 0 0 26px;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.65);
+    font-family: "Cagliostro", sans-serif;
+    font-size: 1em;
+    font-weight: 200;
+    letter-spacing: 3px;
+    color: #c9a25e;
+    background-color: rgba(26, 24, 21, 0.78);
+    word-spacing: 12px;
+  }
 
   .top-divider {
     margin-top: 0;
