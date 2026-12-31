@@ -287,7 +287,7 @@ tr:last-child td {
   .brand {
     display: inherit;
     margin: 0;
-    padding: 24px 0 8px;
+    padding: 20px 0 6px;
     text-align: center;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
     font-family: "Cagliostro", sans-serif;
@@ -309,10 +309,10 @@ tr:last-child td {
     font-family: "Cagliostro", sans-serif;
     font-size: 2em;
     font-weight: 200;
-    letter-spacing: 1.5px;
+    letter-spacing: 1px;
     color: #c9a25e;
     background-color: rgba(26, 24, 21, 0.78);
-    word-spacing: 12px;
+    word-spacing: 10px;
   }
   .brand-sub2 {
     display: inherit;
@@ -326,7 +326,7 @@ tr:last-child td {
     letter-spacing: 1px;
     color: #c9a25e;
     background-color: rgba(26, 24, 21, 0.78);
-    word-spacing: 12px;
+    word-spacing: 10px;
   }
 
   .top-divider {
