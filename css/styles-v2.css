@@ -297,7 +297,7 @@ tr:last-child td {
     line-height: normal;
     color: #f4f0e8;
     background-color: rgba(26, 24, 21, 0.78);
-    word-spacing: 15px;
+    word-spacing: 10px;
   }
 
   .brand-sub {
@@ -309,7 +309,7 @@ tr:last-child td {
     font-family: "Cagliostro", sans-serif;
     font-size: 2em;
     font-weight: 200;
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
     color: #c9a25e;
     background-color: rgba(26, 24, 21, 0.78);
     word-spacing: 12px;
@@ -323,7 +323,7 @@ tr:last-child td {
     font-family: "Cagliostro", sans-serif;
     font-size: 1.5em;
     font-weight: 200;
-    letter-spacing: 2px;
+    letter-spacing: 1px;
     color: #c9a25e;
     background-color: rgba(26, 24, 21, 0.78);
     word-spacing: 12px;
