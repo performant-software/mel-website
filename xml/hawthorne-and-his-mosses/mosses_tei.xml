@@ -3658,7 +3658,7 @@
                     <metamark facs="#f012_z000" function="folio" n="13" place="upper-right">13</metamark>
                 </p>
                 <p><metamark change="#StC" facs="#f012_z001" function="compositor-marks"
-                        place="margin above" rend="pencil">[//]</metamark><lb/>for the sake of any one man,
+                        place="margin" rend="pencil">  [//]</metamark><lb/>for the sake of any one man,
                     whoever he <lb />may be. This is too cheap a purchase of contentment <lb />for
                     conscious mediocrity to make. Besides, <lb />this absolute and unconditional
                     adoration of <lb />Shakespeare has grown to be a part of our <lb /><metamark place="margin" function="query" rend="pencil">[x]</metamark>Anglo Saxon
@@ -3724,7 +3724,7 @@
                     coloring. </p>
                 <p><metamark change="#StBa" facs="#f012_z031" function="close-para" place="inline"
                         rend="guideline">&lt;&#x2014;</metamark>It is of a <del change="#StBa"
-                        facs="#f012_z032" hand="#HM" rend="overwritten">peice</del><add
+                        facs="#f012_z032" hand="#HM" rend="overwritten">peice</del> <add
                         change="#StBa" facs="#f012_z032" hand="#HM" place="inline"
                         rend="overwritten">piece</add> with <del change="#StBa" facs="#f012_z033"
                         hand="#HM" rend="overwritten">J</del><add change="#StBa" facs="#f012_z033"
