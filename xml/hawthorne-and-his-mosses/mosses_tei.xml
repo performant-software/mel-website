@@ -3133,7 +3133,7 @@
                                 facs="#f006_z017" hand="#HM" rend="overwritten">or</del></add> <metamark
                         change="#StBa" facs="#f006_z016" function="caret" place="inline"
                         rend="arrow">^</metamark><add change="#StBa" facs="#f006_z017"
-                        hand="#HM" place="margin" rend="bubble">&amp; each </add><add change="#StBa"
+                        hand="#HM" place="above" rend="bubble">&amp; each </add><add change="#StBa"
                         facs="#f006_z017" hand="#HM" place="inline" rend="no-caret">far-winding
                     vale.</add></p>
                 <p><metamark change="#StBa" facs="#f006_z018" function="para-break" place="inline"
