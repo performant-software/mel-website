@@ -3134,7 +3134,7 @@
                         change="#StBa" facs="#f006_z016" function="caret" place="inline"
                         rend="arrow">^</metamark><add change="#StBa" facs="#f006_z017"
                         hand="#HM" place="margin" rend="bubble">&amp; each </add><add change="#StBa"
-                        facs="#f006_z017" hand="#HM" place="margin" rend="no-caret">far-winding
+                        facs="#f006_z017" hand="#HM" place="inline" rend="no-caret">far-winding
                     vale.</add></p>
                 <p><metamark change="#StBa" facs="#f006_z018" function="para-break" place="inline"
                         rend="bracket">[</metamark>But it is the least part of genius <lb /> that
@@ -3188,8 +3188,8 @@
                     reader</add> <del change="#StBa" facs="#f006_z046" hand="#ESM"
                         rend="strikethrough">reader</del> at all capable of <add place="inspace" hand="#ESM"><metamark change="#StBa"
                         facs="#f006_z049" function="caret" place="inline" rend="caret">^</metamark><add
-                        change="#StBa" facs="#f006_z050" hand="#HM" place="above" rend="caret">fully</add> </add><!-- rev narrative for adding 'fully', adding Shakespearean word -->
-                    fathoming it, what, at the <lb /> same time, can possess more mystical depth <lb /><metamark function="query" rend="pencil">[x]</metamark> of
+                        change="#StBa" facs="#f006_z050" hand="#HM" place="above" rend="caret">fully</add> <!-- rev narrative for adding 'fully', adding Shakespearean word -->
+                            fathoming</add> it, what, at the <lb /> same time, can possess more mystical depth <lb /><metamark function="query" rend="pencil">[x]</metamark> of
                     meaning? <add change="#StBa" facs="#f006_z051" hand="#HM" place="inline"
                         rend="no-caret">&#x2014;</add> Yes, <add change="#StBa" facs="#f006_z052"
                         hand="#ESM" place="inspace" rend="blank-filling">there he sits,</add> and
@@ -3227,11 +3227,11 @@
                     after another, &amp; by an admirably graduated, <metamark change="#StBa"
                         facs="#f007_z014" function="caret" place="inline" rend="caret">^</metamark><add
                         change="#StBa" facs="#f007_z013" hand="#HM" place="above" rend="caret">growing</add>
-                        comprehensiveness;</add><lb/><add change="#StBa" facs="#f007_z011" hand="#HM" place="inline"
+                        comprehensiveness;</add><lb/><add change="#StBa" facs="#f007_z011" hand="#HM" place="margin"
                             rend="no-caret">forms,</add> are<add change="#StBa" facs="#f007_z013"
                                 hand="#HM" place="inline" rend="caret">,</add><metamark change="#StBa"
                                     facs="#f007_z012" function="caret" rend="insertion-line" corresp="#long-add-1">^</metamark> thrown into the allegorical fire, till, <add
-                        change="#StBa" facs="#f007_z015" hand="#HM" place="margin" rend="no-caret">at
+                        change="#StBa" facs="#f007_z015" hand="#HM" place="inline" rend="no-caret">at
                     length,</add> <lb /> <del change="#StBa" facs="#f007_z016" hand="#HM"
                         rend="strikethrough">gradually</del> nothing is left but the all-<lb />engendering
                     heart of man; which remaining <lb /> still unconsumed, the great conflagration
@@ -3673,7 +3673,7 @@
                         facs="#f012_z005" hand="#HM" place="inline" rend="overwritten">F</add>orty.
                     Intolerance has come to exist in <lb /><add
                         facs="#f012_z007" resp="#comp" type="compositorial" place="margin" rend="pencil">Lyman</add> this matter. <metamark change="#StC"
-                        facs="#f012_z006" function="new-para" place="inline" rend="pencil">[</metamark>You must
+                        facs="#f012_z006" function="new-para" place="inline" rend="pencil">[</metamark>fYou must
                     believe in Shakespeare<add change="#StBa" facs="#f012_z008" hand="#HM"
                         place="inline" rend="no-caret">'s</add> <metamark change="#StBa"
                         facs="#f012_z009" function="caret" place="inline" rend="guideline">^</metamark><add
